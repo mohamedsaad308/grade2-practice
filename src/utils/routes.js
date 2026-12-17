@@ -10,13 +10,14 @@ export function buildHomeRoute(termId = DEFAULT_TERM_ID) {
   return `#/${validTerm}`;
 }
 
-export function buildSubjectRoute(termId, subjectId) {
+export function buildSubjectRoute(termId, subjectId, sectionKey = null) {
   const validTerm = getTermById(termId)?.id || DEFAULT_TERM_ID;
   if (!subjectId || subjectId === 'review') {
     return `#/${validTerm}/review`;
   }
   const canonical = canonicalizeSubjectId(validTerm, subjectId);
-  return `#/${validTerm}/${canonical}`;
+  const query = sectionKey ? `?section=${encodeURIComponent(sectionKey)}` : '';
+  return `#/${validTerm}/${canonical}${query}`;
 }
 
 export function buildTopicRoute(termId, subjectId, topicId, level = 1) {
@@ -137,11 +138,13 @@ export function resolveRoute(rawHash, fallbackTermId = DEFAULT_TERM_ID) {
 
     // Subject topic list: /#/<term>/<subject>
     if (segments.length === 2) {
-      const expectedCanonicalHash = second !== canonicalSubj ? `#/${matchedTerm.id}/${canonicalSubj}` : null;
+      const sectionParam = searchParams.get('section');
+      const expectedCanonicalHash = second !== canonicalSubj ? `#/${matchedTerm.id}/${canonicalSubj}${querySuffix}` : null;
       return {
         view: 'subject',
         termId: matchedTerm.id,
         subjectId: canonicalSubj,
+        ...(sectionParam ? { section: sectionParam } : {}),
         redirectTo: expectedCanonicalHash
       };
     }

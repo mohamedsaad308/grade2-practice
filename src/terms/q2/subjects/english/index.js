@@ -1,8 +1,17 @@
 import revisionSheetData from './content/revision_sheet.json';
+import practiceQuestionsData from './content/practice_questions.json';
 import { shuffle } from '../../../../utils/mathHelpers.js';
 import { getItemOutcomes, getCurrentPlayer } from '../../../../player/playerStorage.js';
 
 const REVISION_SHEET_CATEGORIES = ['verb_agreement', 'proper_nouns', 'fill_blanks', 'noun_types'];
+const PRACTICE_QUESTIONS_CATEGORIES = [
+  'spelling',
+  'phonics',
+  'vocab_sets_1_2',
+  'vocab_3_and_strategy',
+  'grammar_sv',
+  'grammar_nouns'
+];
 
 function sortByAdaptive(items, explicitPlayerId = null, termId = 'q2') {
   const playerId = explicitPlayerId || getCurrentPlayer()?.id;
@@ -63,14 +72,15 @@ function selectAdaptiveQuizQuestions(quizConfig, categories, explicitPlayerId = 
   const chosen = [];
   const chosenIds = new Set();
 
-  // Guarantee at least 2 questions from each category
+  // Guarantee at least 1-2 questions from each category while staying within 10 total
+  const perCategory = Math.max(1, Math.min(2, Math.floor(10 / Math.max(1, categories.length))));
   for (const cat of categories) {
     const catPool = sortByAdaptive(
       allQuestions.filter((q) => q.category === cat),
       explicitPlayerId,
       termId
     );
-    const picks = catPool.slice(0, 2);
+    const picks = catPool.slice(0, perCategory);
     for (const q of picks) {
       chosen.push(q);
       chosenIds.add(q.id);
@@ -106,14 +116,19 @@ export function selectRevisionSheetQuizQuestions(quizConfig, explicitPlayerId = 
   return selectAdaptiveQuizQuestions(quizConfig, REVISION_SHEET_CATEGORIES, explicitPlayerId, termId);
 }
 
+export function selectPracticeQuestionsQuizQuestions(quizConfig, explicitPlayerId = null, termId = 'q2') {
+  return selectAdaptiveQuizQuestions(quizConfig, PRACTICE_QUESTIONS_CATEGORIES, explicitPlayerId, termId);
+}
+
 /**
  * Helper to turn structured revision JSON into clickable Q2 English
  * worksheet practice & quiz topics.
  */
-function buildSectionTopics(sectionData, quizSelector, practiceLabelFallback = null) {
+function buildSectionTopics(sectionData, quizSelector, practiceLabelFallback = null, defaultSectionIcon = '📋') {
   const weekId = sectionData.weekId || 'q2_revision_sheet';
   const weekTitle = sectionData.weekTitle || 'Q2 Revision Sheet';
   const weekSubtitle = sectionData.weekSubtitle || '';
+  const sectionIcon = sectionData.sectionIcon || defaultSectionIcon;
 
   const topics = [];
 
@@ -128,6 +143,7 @@ function buildSectionTopics(sectionData, quizSelector, practiceLabelFallback = n
         weekId,
         weekTitle,
         weekSubtitle,
+        sectionIcon,
         mode: 'practice',
         ...(practice.practiceLabel || practiceLabelFallback
           ? { practiceLabel: practice.practiceLabel || practiceLabelFallback }
@@ -154,6 +170,7 @@ function buildSectionTopics(sectionData, quizSelector, practiceLabelFallback = n
       weekId,
       weekTitle,
       weekSubtitle,
+      sectionIcon,
       mode: 'quiz',
       title: quiz.title,
       icon: quiz.icon || '🏆',
@@ -172,12 +189,16 @@ function buildSectionTopics(sectionData, quizSelector, practiceLabelFallback = n
 }
 
 export function createRevisionSheetTopics(data = revisionSheetData) {
-  return buildSectionTopics(data, selectRevisionSheetQuizQuestions, 'Q2 Revision Sheet');
+  return buildSectionTopics(data, selectRevisionSheetQuizQuestions, 'Q2 Revision Sheet', '📋');
+}
+
+export function createPracticeQuestionsTopics(data = practiceQuestionsData) {
+  return buildSectionTopics(data, selectPracticeQuestionsQuizQuestions, 'Q2 Practice Questions', '📘');
 }
 
 /**
  * Q2 English Subject
- * Active with Q2 Revision Sheet!
+ * Opens to a two-section picker: Q2 Revision Sheet & Q2 Practice Questions!
  */
 export default {
   id: 'english',
@@ -185,8 +206,10 @@ export default {
   icon: '📚',
   color: '#EC4899',
   lightColor: '#FDF2F8',
-  description: 'Q2 Revision Sheet — Verb Agreement, Proper Nouns, Vocabulary & Identifying Nouns!',
+  sectionPicker: true,
+  description: 'Pick a Q2 English section: Q2 Revision Sheet or Q2 Practice Questions!',
   topics: [
-    ...createRevisionSheetTopics(revisionSheetData)
+    ...createRevisionSheetTopics(revisionSheetData),
+    ...createPracticeQuestionsTopics(practiceQuestionsData)
   ]
 };

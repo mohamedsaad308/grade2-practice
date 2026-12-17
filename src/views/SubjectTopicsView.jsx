@@ -1,4 +1,4 @@
-import React, { useState } from 'react';
+import React, { useState, useEffect } from 'react';
 import { isSubjectActive } from '../terms/index.js';
 import { getPlayerTermStats } from '../player/playerStorage.js';
 import Mascot from '../components/Mascot.jsx';
@@ -8,6 +8,8 @@ export default function SubjectTopicsView({
   player,
   term,
   subject,
+  initialSectionKey = null,
+  onSelectSection = null,
   onBackToTerm,
   onStartTopic,
   soundEnabled = true
@@ -18,6 +20,11 @@ export default function SubjectTopicsView({
     math_order_desc: 1,
     math_order_asc: 1
   });
+  const [selectedSectionKey, setSelectedSectionKey] = useState(initialSectionKey || null);
+
+  useEffect(() => {
+    setSelectedSectionKey(initialSectionKey || null);
+  }, [subject?.id, initialSectionKey]);
 
   if (!term || !subject) {
     return (
@@ -125,6 +132,7 @@ export default function SubjectTopicsView({
           key,
           title: t.weekTitle || '',
           subtitle: t.weekSubtitle || '',
+          icon: t.sectionIcon || t.icon || '📂',
           topics: []
         };
         topicGroups.push(group);
@@ -132,25 +140,57 @@ export default function SubjectTopicsView({
       group.topics.push(t);
     });
   } else {
-    topicGroups.push({ key: 'all', title: '', subtitle: '', topics: subject.topics });
+    topicGroups.push({ key: 'all', title: '', subtitle: '', icon: subject.icon || '📂', topics: subject.topics });
   }
 
+  const useSectionPicker = Boolean(subject.sectionPicker) && topicGroups.length > 1;
+  const activeGroup = useSectionPicker && selectedSectionKey
+    ? topicGroups.find((g) => g.key === selectedSectionKey) || null
+    : null;
+
+  const handleOpenSection = (sectionKey) => {
+    playPop(soundEnabled);
+    setSelectedSectionKey(sectionKey);
+    if (typeof onSelectSection === 'function') {
+      onSelectSection(sectionKey);
+    }
+  };
+
+  const handleBackToSections = () => {
+    playPop(soundEnabled);
+    setSelectedSectionKey(null);
+    if (typeof onSelectSection === 'function') {
+      onSelectSection(null);
+    }
+  };
+
+  const visibleGroups = useSectionPicker ? (activeGroup ? [activeGroup] : []) : topicGroups;
   let runningIndex = 0;
 
   return (
     <div className="subject-topics-view-container">
       {/* Top Navigation & Term Context */}
       <div className="subject-view-top-bar">
-        <button
-          type="button"
-          className="back-to-term-btn"
-          onClick={() => {
-            playPop(soundEnabled);
-            onBackToTerm(term.id);
-          }}
-        >
-          ⬅ Back to {term.shortName} Subjects
-        </button>
+        {useSectionPicker && activeGroup ? (
+          <button
+            type="button"
+            className="back-to-term-btn"
+            onClick={handleBackToSections}
+          >
+            ⬅ All {subject.title} Sections
+          </button>
+        ) : (
+          <button
+            type="button"
+            className="back-to-term-btn"
+            onClick={() => {
+              playPop(soundEnabled);
+              onBackToTerm(term.id);
+            }}
+          >
+            ⬅ Back to {term.shortName} Subjects
+          </button>
+        )}
         <span className="term-context-pill">{term.shortName} • {term.title}</span>
       </div>
 
@@ -162,18 +202,71 @@ export default function SubjectTopicsView({
           '--subject-tint': subject.lightColor || '#EEF2FF'
         }}
       >
-        <div className="subject-list-icon">{subject.icon}</div>
+        <div className="subject-list-icon">{activeGroup ? activeGroup.icon : subject.icon}</div>
         <div className="subject-list-text">
-          <h1>{subject.title} Topics</h1>
-          <p>{subject.description}</p>
+          <h1>{activeGroup ? activeGroup.title : `${subject.title} Topics`}</h1>
+          <p>{activeGroup ? (activeGroup.subtitle || subject.description) : subject.description}</p>
         </div>
       </section>
 
-      {/* Topics Grid (grouped by week if defined) */}
+      {/* Section Picker Screen (when subject has multiple sections and none is opened yet) */}
+      {useSectionPicker && !activeGroup && (
+        <section className="topics-section section-picker-view" aria-label={`${subject.title} Sections`}>
+          <div className="week-group-header">
+            <span className="week-group-badge">📚 Choose a Section</span>
+            <p className="week-group-subtitle">Pick a section below to see its worksheets and quizzes!</p>
+          </div>
+
+          <div className="topics-grid section-picker-grid">
+            {topicGroups.map((group, idx) => {
+              const totalSolved = group.topics.reduce((acc, t) => {
+                const st = termStats?.topicStats?.[t.id];
+                return acc + (st?.firstTryWins || 0) + (st?.secondTryWins || 0);
+              }, 0);
+
+              return (
+                <div
+                  key={group.key}
+                  className="topic-card section-picker-card"
+                  data-section-card={group.key}
+                >
+                  <div className="topic-card-header">
+                    <div className="topic-card-icon-box section-card-icon-box">{group.icon}</div>
+                    <div className="topic-card-title-group">
+                      <span className="topic-number-label">Section {idx + 1}</span>
+                      <h3 className="topic-card-title">{group.title}</h3>
+                    </div>
+                  </div>
+
+                  {group.subtitle && <p className="topic-card-desc">{group.subtitle}</p>}
+
+                  <div className="topic-card-footer">
+                    <span className="topic-attempts-count">
+                      {totalSolved > 0
+                        ? `✨ ${totalSolved} solved • ${group.topics.length} activities`
+                        : `${group.topics.length} worksheets & quiz`}
+                    </span>
+                    <button
+                      type="button"
+                      className="topic-start-btn"
+                      onClick={() => handleOpenSection(group.key)}
+                    >
+                      Open Section ▶
+                    </button>
+                  </div>
+                </div>
+              );
+            })}
+          </div>
+        </section>
+      )}
+
+      {/* Topics Grid (shown for single-section subjects or inside selected section) */}
+      {(!useSectionPicker || activeGroup) && (
       <section className="topics-section" aria-label={`${subject.title} Practice Topics`}>
-        {topicGroups.map((group) => (
+        {visibleGroups.map((group) => (
           <div key={group.key} className={group.title ? 'week-group-section' : ''}>
-            {group.title && (
+            {group.title && !activeGroup && (
               <div className="week-group-header">
                 <span className="week-group-badge">📅 {group.title}</span>
                 {group.subtitle && <p className="week-group-subtitle">{group.subtitle}</p>}
@@ -260,6 +353,7 @@ export default function SubjectTopicsView({
           </div>
         ))}
       </section>
+      )}
     </div>
   );
 }

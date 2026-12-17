@@ -1,0 +1,2596 @@
+{
+  "weekId": "q2_practice_questions",
+  "weekTitle": "Q2 Practice Questions",
+  "weekSubtitle": "2nd Quarter Practice Pack — Spelling, Phonics, Vocabulary (3 Sets), Context Clues, Multiple-Meaning Words & Grammar",
+  "sectionIcon": "📘",
+  "practices": [
+    {
+      "id": "q2_pq_practice_spelling",
+      "category": "spelling",
+      "practiceLabel": "Part 1 • Spelling",
+      "title": "Part 1: Spelling (k, ck, Blends & Clues)",
+      "icon": "✏️",
+      "description": "Practice spelling words, k vs ck rule, unscrambling letters, and reading word clues!",
+      "hint": "Short vowel right before /k/ uses ck (truck, black). After a consonant or long vowel + silent e, use k (milk, smoke)!",
+      "questionCount": 10
+    },
+    {
+      "id": "q2_pq_practice_phonics",
+      "category": "phonics",
+      "practiceLabel": "Part 2 • Phonics",
+      "title": "Part 2: Phonics (CVC/CVCC, Blends & Syllables)",
+      "icon": "🔤",
+      "description": "Practice CVC vs CVCC sorting, final blends, dividing words into syllables, ck words, and phonics sentences!",
+      "hint": "Count vowel and consonant letters for CVC vs CVCC, and split syllables between middle consonants (bas/ket)!",
+      "questionCount": 10
+    },
+    {
+      "id": "q2_pq_practice_vocab_1_2",
+      "category": "vocab_sets_1_2",
+      "practiceLabel": "Part 3 • Vocabulary Sets 1 & 2",
+      "title": "Part 3A: Vocabulary Sets 1 & 2",
+      "icon": "🧠",
+      "description": "Practice Set 1 (ace, agency, business, confidently, eagerly, located, mystery, seeps) & Set 2 (greedy, invited, musical, plead, scoots, screams, scurries, shove)!",
+      "hint": "Read each clue carefully and picture what the vocabulary word means in real life!",
+      "questionCount": 10
+    },
+    {
+      "id": "q2_pq_practice_vocab_3_strategy",
+      "category": "vocab_3_and_strategy",
+      "practiceLabel": "Parts 3B & 4 • Set 3 & Strategy",
+      "title": "Parts 3B & 4: Vocab Set 3, Context Clues & Multiple-Meaning",
+      "icon": "💡",
+      "description": "Practice Set 3 True/False & blanks (clue, cozy, disturb, pause, rattled, sense, steaming, tackled), Context Clues, and Multiple-Meaning words!",
+      "hint": "Look at the other words around an underlined word for context clues, and test one word in BOTH sentences!",
+      "questionCount": 10
+    },
+    {
+      "id": "q2_pq_practice_grammar_sv",
+      "category": "grammar_sv",
+      "practiceLabel": "Part 5A • Verb Agreement",
+      "title": "Part 5A: Grammar — Subject-Verb Agreement",
+      "icon": "⚖️",
+      "description": "Practice choosing verbs, adding -es (watches, fixes, catches, teaches), spotting ✓/✗, and fixing wrong sentences!",
+      "hint": "He, She, It → add -s or -es (after s, sh, ch, tch, z, x). I, You, We, They → base verb without -s!",
+      "questionCount": 10
+    },
+    {
+      "id": "q2_pq_practice_grammar_nouns",
+      "category": "grammar_nouns",
+      "practiceLabel": "Part 5B • Nouns & Proper Nouns",
+      "title": "Part 5B: Grammar — Nouns & Proper Nouns",
+      "icon": "🏷️",
+      "description": "Practice identifying People, Places, Animals, and Things, sorting nouns, and capitalizing Proper Nouns!",
+      "hint": "Common nouns name any person, place, animal, or thing; Proper nouns name special names and start with a capital letter!",
+      "questionCount": 10
+    }
+  ],
+  "quiz": {
+    "id": "q2_pq_final_quiz",
+    "title": "Q2 Practice Questions Final Quiz",
+    "icon": "🏆",
+    "description": "Answer 10 mixed questions across Spelling, Phonics, Vocabulary Sets 1–3, Context Clues, Multiple-Meaning Words, and Grammar!",
+    "hint": "Read each sentence carefully and listen to the clue before tapping your answer!",
+    "questions": [
+      {
+        "id": "q2-pq-sp-a01",
+        "category": "spelling",
+        "instruction": "Choose the correctly spelled word:",
+        "text": "Which word is spelled correctly?",
+        "speechText": "Which word is spelled correctly for truck?",
+        "options": [
+          "truck",
+          "truk",
+          "truc"
+        ],
+        "answer": "truck",
+        "hint": "Short vowel u at the end of a one-syllable word uses ck!",
+        "explanation": "truck is spelled with ck after the short u sound."
+      },
+      {
+        "id": "q2-pq-sp-a02",
+        "category": "spelling",
+        "instruction": "Choose the correctly spelled word:",
+        "text": "Which word is spelled correctly?",
+        "speechText": "Which word is spelled correctly for black?",
+        "options": [
+          "black",
+          "blak",
+          "blac"
+        ],
+        "answer": "black",
+        "hint": "Short vowel a at the end uses ck!",
+        "explanation": "black is spelled b-l-a-c-k."
+      },
+      {
+        "id": "q2-pq-sp-a03",
+        "category": "spelling",
+        "instruction": "Choose the correctly spelled word:",
+        "text": "Which word is spelled correctly?",
+        "speechText": "Which word is spelled correctly for milk?",
+        "options": [
+          "milk",
+          "milck",
+          "melk"
+        ],
+        "answer": "milk",
+        "hint": "When a consonant like l comes before the /k/ sound, use k (not ck)!",
+        "explanation": "milk has the final blend l-k, so it uses k."
+      },
+      {
+        "id": "q2-pq-sp-a04",
+        "category": "spelling",
+        "instruction": "Choose the correctly spelled word:",
+        "text": "Which word is spelled correctly?",
+        "speechText": "Which word is spelled correctly for rock?",
+        "options": [
+          "rock",
+          "rok",
+          "roc"
+        ],
+        "answer": "rock",
+        "hint": "Short vowel o right before /k/ uses ck!",
+        "explanation": "rock is spelled r-o-c-k."
+      },
+      {
+        "id": "q2-pq-sp-a05",
+        "category": "spelling",
+        "instruction": "Choose the correctly spelled word:",
+        "text": "Which word is spelled correctly?",
+        "speechText": "Which word is spelled correctly for trick?",
+        "options": [
+          "trick",
+          "trik",
+          "tric"
+        ],
+        "answer": "trick",
+        "hint": "Short vowel i right before /k/ uses ck!",
+        "explanation": "trick is spelled t-r-i-c-k."
+      },
+      {
+        "id": "q2-pq-sp-a06",
+        "category": "spelling",
+        "instruction": "Choose the correctly spelled word:",
+        "text": "Which word is spelled correctly?",
+        "speechText": "Which word is spelled correctly for camp?",
+        "options": [
+          "camp",
+          "kamp",
+          "cammp"
+        ],
+        "answer": "camp",
+        "hint": "The /k/ sound before a in camp is spelled with c.",
+        "explanation": "camp is spelled c-a-m-p."
+      },
+      {
+        "id": "q2-pq-sp-a07",
+        "category": "spelling",
+        "instruction": "Choose the correctly spelled word:",
+        "text": "Which word is spelled correctly?",
+        "speechText": "Which word is spelled correctly for stamp?",
+        "options": [
+          "stamp",
+          "stam",
+          "stmp"
+        ],
+        "answer": "stamp",
+        "hint": "Listen to the final mp blend: s-t-a-m-p.",
+        "explanation": "stamp is spelled s-t-a-m-p."
+      },
+      {
+        "id": "q2-pq-sp-a08",
+        "category": "spelling",
+        "instruction": "Choose the correctly spelled word:",
+        "text": "Which word is spelled correctly?",
+        "speechText": "Which word is spelled correctly for drink?",
+        "options": [
+          "drink",
+          "drinck",
+          "drnk"
+        ],
+        "answer": "drink",
+        "hint": "After n, the /k/ sound uses k (never ck)!",
+        "explanation": "drink ends with the n-k blend, spelled d-r-i-n-k."
+      },
+      {
+        "id": "q2-pq-sp-b01",
+        "category": "spelling",
+        "instruction": "Fill in the missing letter(s) — k or ck:",
+        "text": "ne___ (neck)",
+        "speechText": "Choose k or c k to complete the word neck.",
+        "options": [
+          "ck",
+          "k",
+          "c"
+        ],
+        "answer": "ck",
+        "hint": "Short e sound right before /k/ uses ck!",
+        "explanation": "neck ends with ck after the short e vowel."
+      },
+      {
+        "id": "q2-pq-sp-b02",
+        "category": "spelling",
+        "instruction": "Fill in the missing letter(s) — k or ck:",
+        "text": "as___",
+        "speechText": "Choose k or c k to complete the word ask.",
+        "options": [
+          "k",
+          "ck",
+          "c"
+        ],
+        "answer": "k",
+        "hint": "There is an s before the /k/ sound, so use just k!",
+        "explanation": "ask uses k because the consonant s comes before /k/."
+      },
+      {
+        "id": "q2-pq-sp-b03",
+        "category": "spelling",
+        "instruction": "Fill in the missing letter(s) — k or ck:",
+        "text": "des___",
+        "speechText": "Choose k or c k to complete the word desk.",
+        "options": [
+          "k",
+          "ck",
+          "c"
+        ],
+        "answer": "k",
+        "hint": "There is an s before /k/, so use just k!",
+        "explanation": "desk ends with s-k, using just k."
+      },
+      {
+        "id": "q2-pq-sp-b04",
+        "category": "spelling",
+        "instruction": "Fill in the missing letter(s) — k or ck:",
+        "text": "tri___",
+        "speechText": "Choose k or c k to complete the word trick.",
+        "options": [
+          "ck",
+          "k",
+          "c"
+        ],
+        "answer": "ck",
+        "hint": "Short i vowel right before /k/ uses ck!",
+        "explanation": "trick uses ck after the short i vowel."
+      },
+      {
+        "id": "q2-pq-sp-b05",
+        "category": "spelling",
+        "instruction": "Fill in the missing letter(s) — k or ck:",
+        "text": "smo___e",
+        "speechText": "Choose k or c k to complete the word smoke.",
+        "options": [
+          "k",
+          "ck",
+          "c"
+        ],
+        "answer": "k",
+        "hint": "Long o vowel with silent e at the end uses just k!",
+        "explanation": "smoke has a long o + silent e, so it uses k."
+      },
+      {
+        "id": "q2-pq-sp-b06",
+        "category": "spelling",
+        "instruction": "Fill in the missing letter(s) — k or ck:",
+        "text": "bla___",
+        "speechText": "Choose k or c k to complete the word black.",
+        "options": [
+          "ck",
+          "k",
+          "c"
+        ],
+        "answer": "ck",
+        "hint": "Short a vowel right before /k/ uses ck!",
+        "explanation": "black uses ck after the short a vowel."
+      },
+      {
+        "id": "q2-pq-sp-b07",
+        "category": "spelling",
+        "instruction": "Fill in the missing letter(s) — k or ck:",
+        "text": "ki___",
+        "speechText": "Choose k or c k to complete the word kick.",
+        "options": [
+          "ck",
+          "k",
+          "c"
+        ],
+        "answer": "ck",
+        "hint": "Short i vowel right before /k/ uses ck!",
+        "explanation": "kick uses ck after the short i vowel."
+      },
+      {
+        "id": "q2-pq-sp-b08",
+        "category": "spelling",
+        "instruction": "Fill in the missing letter(s) — k or ck:",
+        "text": "la___e",
+        "speechText": "Choose k or c k to complete the word lake.",
+        "options": [
+          "k",
+          "ck",
+          "c"
+        ],
+        "answer": "k",
+        "hint": "Long a vowel with silent e at the end uses just k!",
+        "explanation": "lake has a long a + silent e, so it uses k."
+      },
+      {
+        "id": "q2-pq-sp-c01",
+        "category": "spelling",
+        "instruction": "Unscramble the letters to make the Spelling Word:",
+        "text": "tnex → ___",
+        "speechText": "Unscramble the letters t, n, e, x to make a spelling word.",
+        "options": [
+          "next",
+          "tent",
+          "nest",
+          "text"
+        ],
+        "answer": "next",
+        "hint": "It means coming right after!",
+        "explanation": "t-n-e-x unscrambles to next."
+      },
+      {
+        "id": "q2-pq-sp-c02",
+        "category": "spelling",
+        "instruction": "Unscramble the letters to make the Spelling Word:",
+        "text": "mpac → ___",
+        "speechText": "Unscramble the letters m, p, a, c to make a spelling word.",
+        "options": [
+          "camp",
+          "lamp",
+          "clap",
+          "damp"
+        ],
+        "answer": "camp",
+        "hint": "You sleep in a tent when you go to...",
+        "explanation": "m-p-a-c unscrambles to camp."
+      },
+      {
+        "id": "q2-pq-sp-c03",
+        "category": "spelling",
+        "instruction": "Unscramble the letters to make the Spelling Word:",
+        "text": "tnuh → ___",
+        "speechText": "Unscramble the letters t, n, u, h to make a spelling word.",
+        "options": [
+          "hunt",
+          "hurt",
+          "hand",
+          "hush"
+        ],
+        "answer": "hunt",
+        "hint": "Starts with h and ends with nt — to search for something!",
+        "explanation": "t-n-u-h unscrambles to hunt."
+      },
+      {
+        "id": "q2-pq-sp-c04",
+        "category": "spelling",
+        "instruction": "Unscramble the letters to make the Spelling Word:",
+        "text": "gnol → ___",
+        "speechText": "Unscramble the letters g, n, o, l to make a spelling word.",
+        "options": [
+          "long",
+          "song",
+          "lung",
+          "gong"
+        ],
+        "answer": "long",
+        "hint": "The opposite of short!",
+        "explanation": "g-n-o-l unscrambles to long."
+      },
+      {
+        "id": "q2-pq-sp-c05",
+        "category": "spelling",
+        "instruction": "Unscramble the letters to make the Spelling Word:",
+        "text": "gbirn → ___",
+        "speechText": "Unscramble the letters g, b, i, r, n to make a spelling word.",
+        "options": [
+          "bring",
+          "brick",
+          "blink",
+          "sting"
+        ],
+        "answer": "bring",
+        "hint": "Starts with br — to carry something with you!",
+        "explanation": "g-b-i-r-n unscrambles to bring."
+      },
+      {
+        "id": "q2-pq-sp-c06",
+        "category": "spelling",
+        "instruction": "Unscramble the letters to make the Spelling Word:",
+        "text": "kdirn → ___",
+        "speechText": "Unscramble the letters k, d, i, r, n to make a spelling word.",
+        "options": [
+          "drink",
+          "drank",
+          "brick",
+          "blink"
+        ],
+        "answer": "drink",
+        "hint": "Starts with dr — what you do with water or juice!",
+        "explanation": "k-d-i-r-n unscrambles to drink."
+      },
+      {
+        "id": "q2-pq-sp-d01",
+        "category": "spelling",
+        "instruction": "Read the clue and choose the Spelling Word:",
+        "text": "You do this with your voice to make a song.",
+        "options": [
+          "sing",
+          "stamp",
+          "desk",
+          "stand"
+        ],
+        "answer": "sing",
+        "hint": "Use your voice for a song!",
+        "explanation": "sing means to make music or a song with your voice."
+      },
+      {
+        "id": "q2-pq-sp-d02",
+        "category": "spelling",
+        "instruction": "Read the clue and choose the Spelling Word:",
+        "text": "You put this on a letter before you mail it.",
+        "options": [
+          "stamp",
+          "sank",
+          "truck",
+          "sing"
+        ],
+        "answer": "stamp",
+        "hint": "A small sticker you place on the corner of an envelope.",
+        "explanation": "You put a stamp on a letter before mailing it."
+      },
+      {
+        "id": "q2-pq-sp-d03",
+        "category": "spelling",
+        "instruction": "Read the clue and choose the Spelling Word:",
+        "text": "A big vehicle that carries heavy things.",
+        "options": [
+          "truck",
+          "desk",
+          "stand",
+          "sank"
+        ],
+        "answer": "truck",
+        "hint": "Big vehicle on the road with wheels.",
+        "explanation": "A truck is a big vehicle that carries heavy things."
+      },
+      {
+        "id": "q2-pq-sp-d04",
+        "category": "spelling",
+        "instruction": "Read the clue and choose the Spelling Word:",
+        "text": "You sit at this in class to write.",
+        "options": [
+          "desk",
+          "stamp",
+          "truck",
+          "sing"
+        ],
+        "answer": "desk",
+        "hint": "Classroom furniture where you keep books and write.",
+        "explanation": "You sit at your desk in class to write."
+      },
+      {
+        "id": "q2-pq-sp-d05",
+        "category": "spelling",
+        "instruction": "Read the clue and choose the Spelling Word:",
+        "text": "The toy boat went under the water. It ___ .",
+        "options": [
+          "sank",
+          "stand",
+          "sing",
+          "truck"
+        ],
+        "answer": "sank",
+        "hint": "Past tense of sink — went down underwater.",
+        "explanation": "sank means went down under the water."
+      },
+      {
+        "id": "q2-pq-sp-d06",
+        "category": "spelling",
+        "instruction": "Read the clue and choose the Spelling Word:",
+        "text": "Do not sit. Please ___ up.",
+        "options": [
+          "stand",
+          "sank",
+          "desk",
+          "stamp"
+        ],
+        "answer": "stand",
+        "hint": "The opposite of sit down!",
+        "explanation": "stand up means to rise onto your feet."
+      },
+      {
+        "id": "q2-pq-sp-e01",
+        "category": "spelling",
+        "instruction": "Choose the sentence that uses the Spelling Word correctly:",
+        "text": "Which sentence uses the word \"truck\" correctly?",
+        "options": [
+          "The big red truck carried heavy boxes.",
+          "I truck my homework in the sky.",
+          "Please truck the soup with a spoon."
+        ],
+        "answer": "The big red truck carried heavy boxes.",
+        "hint": "A truck is a vehicle that carries things.",
+        "explanation": "A truck carries heavy boxes!"
+      },
+      {
+        "id": "q2-pq-sp-e02",
+        "category": "spelling",
+        "instruction": "Choose the sentence that uses the Spelling Word correctly:",
+        "text": "Which sentence uses the word \"stamp\" correctly?",
+        "options": [
+          "Mom put a stamp on the letter before mailing it.",
+          "I ate a sweet chocolate stamp for lunch.",
+          "The fish stamp in the ocean."
+        ],
+        "answer": "Mom put a stamp on the letter before mailing it.",
+        "hint": "A stamp goes on mail or letters.",
+        "explanation": "You stick a stamp on a letter to mail it!"
+      },
+      {
+        "id": "q2-pq-ph-a01",
+        "category": "phonics",
+        "instruction": "Is this word CVC or CVCC?",
+        "text": "Sort the word: cat",
+        "options": [
+          "CVC",
+          "CVCC",
+          "CCVC"
+        ],
+        "answer": "CVC",
+        "hint": "c (consonant) - a (vowel) - t (consonant).",
+        "explanation": "cat has 3 sounds: Consonant-Vowel-Consonant (CVC)."
+      },
+      {
+        "id": "q2-pq-ph-a02",
+        "category": "phonics",
+        "instruction": "Is this word CVC or CVCC?",
+        "text": "Sort the word: lamp",
+        "options": [
+          "CVCC",
+          "CVC",
+          "CCVC"
+        ],
+        "answer": "CVCC",
+        "hint": "l-a-m-p ends with two consonants (mp)!",
+        "explanation": "lamp has Consonant-Vowel-Consonant-Consonant (CVCC)."
+      },
+      {
+        "id": "q2-pq-ph-a03",
+        "category": "phonics",
+        "instruction": "Is this word CVC or CVCC?",
+        "text": "Sort the word: sun",
+        "options": [
+          "CVC",
+          "CVCC",
+          "CCVC"
+        ],
+        "answer": "CVC",
+        "hint": "s (consonant) - u (vowel) - n (consonant).",
+        "explanation": "sun follows the CVC pattern."
+      },
+      {
+        "id": "q2-pq-ph-a04",
+        "category": "phonics",
+        "instruction": "Is this word CVC or CVCC?",
+        "text": "Sort the word: tent",
+        "options": [
+          "CVCC",
+          "CVC",
+          "CCVC"
+        ],
+        "answer": "CVCC",
+        "hint": "t-e-n-t ends with two consonants (nt)!",
+        "explanation": "tent ends with two consonants (nt), so it is CVCC."
+      },
+      {
+        "id": "q2-pq-ph-a05",
+        "category": "phonics",
+        "instruction": "Is this word CVC or CVCC?",
+        "text": "Sort the word: pig",
+        "options": [
+          "CVC",
+          "CVCC",
+          "CCVC"
+        ],
+        "answer": "CVC",
+        "hint": "p (consonant) - i (vowel) - g (consonant).",
+        "explanation": "pig follows the CVC pattern."
+      },
+      {
+        "id": "q2-pq-ph-a06",
+        "category": "phonics",
+        "instruction": "Is this word CVC or CVCC?",
+        "text": "Sort the word: nest",
+        "options": [
+          "CVCC",
+          "CVC",
+          "CCVC"
+        ],
+        "answer": "CVCC",
+        "hint": "n-e-s-t ends with two consonants (st)!",
+        "explanation": "nest ends with two consonants (st), so it is CVCC."
+      },
+      {
+        "id": "q2-pq-ph-a07",
+        "category": "phonics",
+        "instruction": "Is this word CVC or CVCC?",
+        "text": "Sort the word: hat",
+        "options": [
+          "CVC",
+          "CVCC",
+          "CCVC"
+        ],
+        "answer": "CVC",
+        "hint": "h (consonant) - a (vowel) - t (consonant).",
+        "explanation": "hat follows the CVC pattern."
+      },
+      {
+        "id": "q2-pq-ph-a08",
+        "category": "phonics",
+        "instruction": "Is this word CVC or CVCC?",
+        "text": "Sort the word: milk",
+        "options": [
+          "CVCC",
+          "CVC",
+          "CCVC"
+        ],
+        "answer": "CVCC",
+        "hint": "m-i-l-k ends with two consonants (lk)!",
+        "explanation": "milk ends with two consonants (lk), so it is CVCC."
+      },
+      {
+        "id": "q2-pq-ph-a09",
+        "category": "phonics",
+        "instruction": "Is this word CVC or CVCC?",
+        "text": "Sort the word: pen",
+        "options": [
+          "CVC",
+          "CVCC",
+          "CCVC"
+        ],
+        "answer": "CVC",
+        "hint": "p (consonant) - e (vowel) - n (consonant).",
+        "explanation": "pen follows the CVC pattern."
+      },
+      {
+        "id": "q2-pq-ph-a10",
+        "category": "phonics",
+        "instruction": "Is this word CVC or CVCC?",
+        "text": "Sort the word: desk",
+        "options": [
+          "CVCC",
+          "CVC",
+          "CCVC"
+        ],
+        "answer": "CVCC",
+        "hint": "d-e-s-k ends with two consonants (sk)!",
+        "explanation": "desk ends with two consonants (sk), so it is CVCC."
+      },
+      {
+        "id": "q2-pq-ph-b01",
+        "category": "phonics",
+        "instruction": "Find the two consonants at the end of the word (the final blend):",
+        "text": "What is the final blend in: pond?",
+        "options": [
+          "nd",
+          "nt",
+          "mp",
+          "nk"
+        ],
+        "answer": "nd",
+        "hint": "Look at the last two letters of p-o-n-d.",
+        "explanation": "pond ends with the final blend nd."
+      },
+      {
+        "id": "q2-pq-ph-b02",
+        "category": "phonics",
+        "instruction": "Find the two consonants at the end of the word (the final blend):",
+        "text": "What is the final blend in: jump?",
+        "options": [
+          "mp",
+          "nd",
+          "lk",
+          "xt"
+        ],
+        "answer": "mp",
+        "hint": "Look at the last two letters of j-u-m-p.",
+        "explanation": "jump ends with the final blend mp."
+      },
+      {
+        "id": "q2-pq-ph-b03",
+        "category": "phonics",
+        "instruction": "Find the two consonants at the end of the word (the final blend):",
+        "text": "What is the final blend in: camp?",
+        "options": [
+          "mp",
+          "nd",
+          "st",
+          "nk"
+        ],
+        "answer": "mp",
+        "hint": "Look at the last two letters of c-a-m-p.",
+        "explanation": "camp ends with the final blend mp."
+      },
+      {
+        "id": "q2-pq-ph-b04",
+        "category": "phonics",
+        "instruction": "Find the two consonants at the end of the word (the final blend):",
+        "text": "What is the final blend in: hand?",
+        "options": [
+          "nd",
+          "nt",
+          "mp",
+          "lk"
+        ],
+        "answer": "nd",
+        "hint": "Look at the last two letters of h-a-n-d.",
+        "explanation": "hand ends with the final blend nd."
+      },
+      {
+        "id": "q2-pq-ph-b05",
+        "category": "phonics",
+        "instruction": "Find the two consonants at the end of the word (the final blend):",
+        "text": "What is the final blend in: milk?",
+        "options": [
+          "lk",
+          "lt",
+          "mp",
+          "nd"
+        ],
+        "answer": "lk",
+        "hint": "Look at the last two letters of m-i-l-k.",
+        "explanation": "milk ends with the final blend lk."
+      },
+      {
+        "id": "q2-pq-ph-b06",
+        "category": "phonics",
+        "instruction": "Find the two consonants at the end of the word (the final blend):",
+        "text": "What is the final blend in: next?",
+        "options": [
+          "xt",
+          "nt",
+          "st",
+          "lk"
+        ],
+        "answer": "xt",
+        "hint": "Look at the last two letters of n-e-x-t.",
+        "explanation": "next ends with the final blend xt."
+      },
+      {
+        "id": "q2-pq-ph-c01",
+        "category": "phonics",
+        "instruction": "Choose the correct syllable division (Example: con/test):",
+        "text": "How do you divide \"basket\" into syllables?",
+        "speechText": "How do you divide basket into syllables?",
+        "options": [
+          "bas/ket",
+          "ba/sket",
+          "bask/et"
+        ],
+        "answer": "bas/ket",
+        "hint": "Divide right between the two middle consonants s and k!",
+        "explanation": "basket divides into two syllables: bas / ket."
+      },
+      {
+        "id": "q2-pq-ph-c02",
+        "category": "phonics",
+        "instruction": "Choose the correct syllable division (Example: con/test):",
+        "text": "How do you divide \"rabbit\" into syllables?",
+        "speechText": "How do you divide rabbit into syllables?",
+        "options": [
+          "rab/bit",
+          "ra/bbit",
+          "rabb/it"
+        ],
+        "answer": "rab/bit",
+        "hint": "Divide right between the twin consonants b and b!",
+        "explanation": "rabbit divides between the double b: rab / bit."
+      },
+      {
+        "id": "q2-pq-ph-c03",
+        "category": "phonics",
+        "instruction": "Choose the correct syllable division (Example: con/test):",
+        "text": "How do you divide \"helmet\" into syllables?",
+        "speechText": "How do you divide helmet into syllables?",
+        "options": [
+          "hel/met",
+          "he/lmet",
+          "helm/et"
+        ],
+        "answer": "hel/met",
+        "hint": "Divide between the two consonants l and m!",
+        "explanation": "helmet divides into two syllables: hel / met."
+      },
+      {
+        "id": "q2-pq-ph-c04",
+        "category": "phonics",
+        "instruction": "Choose the correct syllable division (Example: con/test):",
+        "text": "How do you divide \"ribbon\" into syllables?",
+        "speechText": "How do you divide ribbon into syllables?",
+        "options": [
+          "rib/bon",
+          "ri/bbon",
+          "ribb/on"
+        ],
+        "answer": "rib/bon",
+        "hint": "Divide right between the double consonants b and b!",
+        "explanation": "ribbon divides between the double b: rib / bon."
+      },
+      {
+        "id": "q2-pq-ph-c05",
+        "category": "phonics",
+        "instruction": "Choose the correct syllable division (Example: con/test):",
+        "text": "How do you divide \"cactus\" into syllables?",
+        "speechText": "How do you divide cactus into syllables?",
+        "options": [
+          "cac/tus",
+          "ca/ctus",
+          "cact/us"
+        ],
+        "answer": "cac/tus",
+        "hint": "Divide between the two consonants c and t!",
+        "explanation": "cactus divides into two syllables: cac / tus."
+      },
+      {
+        "id": "q2-pq-ph-d01",
+        "category": "phonics",
+        "instruction": "Find the word with the /k/ sound spelled ck:",
+        "text": "Which word has the /k/ sound spelled with ck?",
+        "speechText": "Which word has the k sound spelled with c k?",
+        "options": [
+          "duck",
+          "book",
+          "cake",
+          "kite"
+        ],
+        "answer": "duck",
+        "hint": "Look at the ending letters: c-k!",
+        "explanation": "duck uses ck for its /k/ sound. (book, cake, and kite use k or c.)"
+      },
+      {
+        "id": "q2-pq-ph-d02",
+        "category": "phonics",
+        "instruction": "Find the word with the /k/ sound spelled ck:",
+        "text": "Which word has the /k/ sound spelled with ck?",
+        "speechText": "Which word has the k sound spelled with c k?",
+        "options": [
+          "chick",
+          "book",
+          "cake",
+          "kite"
+        ],
+        "answer": "chick",
+        "hint": "Look at the last two letters: c-h-i-c-k.",
+        "explanation": "chick ends with ck for the /k/ sound!"
+      },
+      {
+        "id": "q2-pq-ph-d03",
+        "category": "phonics",
+        "instruction": "Check which word does NOT use ck:",
+        "text": "Which word does NOT spell the /k/ sound with ck?",
+        "speechText": "Which word does NOT spell the k sound with c k?",
+        "options": [
+          "kite",
+          "back",
+          "sock",
+          "pick"
+        ],
+        "answer": "kite",
+        "hint": "Three words end with ck; one uses only k!",
+        "explanation": "kite uses k at the start; back, sock, and pick all use ck!"
+      },
+      {
+        "id": "q2-pq-ph-e01",
+        "category": "phonics",
+        "instruction": "Choose the word that completes the sentence:",
+        "text": "I wear a ___ on my head when I ride a bike.",
+        "options": [
+          "helmet",
+          "happen",
+          "hammer"
+        ],
+        "answer": "helmet",
+        "hint": "Safety gear you wear on your head.",
+        "explanation": "You wear a helmet on your head to stay safe on a bike."
+      },
+      {
+        "id": "q2-pq-ph-e02",
+        "category": "phonics",
+        "instruction": "Choose the word that completes the sentence:",
+        "text": "The ___ is green and has sharp spines.",
+        "options": [
+          "cactus",
+          "crust",
+          "camel"
+        ],
+        "answer": "cactus",
+        "hint": "A desert plant with sharp spines.",
+        "explanation": "A cactus is a green desert plant with sharp spines."
+      },
+      {
+        "id": "q2-pq-ph-e03",
+        "category": "phonics",
+        "instruction": "Choose the word that completes the sentence:",
+        "text": "The ___ hops and eats carrots.",
+        "options": [
+          "rabbit",
+          "rascal",
+          "ribbon"
+        ],
+        "answer": "rabbit",
+        "hint": "A furry animal with long ears!",
+        "explanation": "A rabbit hops and loves eating carrots."
+      },
+      {
+        "id": "q2-pq-ph-e04",
+        "category": "phonics",
+        "instruction": "Choose the word that completes the sentence:",
+        "text": "Mom put a red ___ on the gift box.",
+        "options": [
+          "ribbon",
+          "ribbed",
+          "rabbit"
+        ],
+        "answer": "ribbon",
+        "hint": "A pretty bow or strip tied around a present.",
+        "explanation": "Mom tied a red ribbon on top of the gift box."
+      },
+      {
+        "id": "q2-pq-v1-a01",
+        "category": "vocab_sets_1_2",
+        "instruction": "Vocabulary Set 1 — Choose the word matching the meaning:",
+        "text": "Which word means: someone who is very good at something?",
+        "options": [
+          "ace",
+          "agency",
+          "mystery",
+          "seeps"
+        ],
+        "answer": "ace",
+        "hint": "Like being the top champion at a sport or skill!",
+        "explanation": "An ace is someone who is very good at something."
+      },
+      {
+        "id": "q2-pq-v1-a02",
+        "category": "vocab_sets_1_2",
+        "instruction": "Vocabulary Set 1 — Choose the word matching the meaning:",
+        "text": "Which word means: with great excitement and enthusiasm?",
+        "options": [
+          "eagerly",
+          "confidently",
+          "located",
+          "business"
+        ],
+        "answer": "eagerly",
+        "hint": "Think of kids excited to open birthday presents!",
+        "explanation": "eagerly means with great excitement and enthusiasm."
+      },
+      {
+        "id": "q2-pq-v1-a03",
+        "category": "vocab_sets_1_2",
+        "instruction": "Vocabulary Set 1 — Choose the word matching the meaning:",
+        "text": "Which word means: a company that helps people with a service?",
+        "options": [
+          "agency",
+          "ace",
+          "mystery",
+          "located"
+        ],
+        "answer": "agency",
+        "hint": "For example, a travel ___ helps book flights!",
+        "explanation": "An agency is a company that helps people with a service."
+      },
+      {
+        "id": "q2-pq-v1-a04",
+        "category": "vocab_sets_1_2",
+        "instruction": "Vocabulary Set 1 — Choose the word matching the meaning:",
+        "text": "Which word means: work that makes money, like a shop?",
+        "options": [
+          "business",
+          "agency",
+          "seeps",
+          "eagerly"
+        ],
+        "answer": "business",
+        "hint": "Owning a toy shop or store is running a ___!",
+        "explanation": "A business is work that makes money, like a shop."
+      },
+      {
+        "id": "q2-pq-v1-a05",
+        "category": "vocab_sets_1_2",
+        "instruction": "Vocabulary Set 1 — Choose the word matching the meaning:",
+        "text": "Which word means: in a way that shows you believe in yourself?",
+        "options": [
+          "confidently",
+          "eagerly",
+          "located",
+          "mystery"
+        ],
+        "answer": "confidently",
+        "hint": "Answering clearly without fear because you are sure!",
+        "explanation": "confidently means in a way that shows you believe in yourself."
+      },
+      {
+        "id": "q2-pq-v1-a06",
+        "category": "vocab_sets_1_2",
+        "instruction": "Vocabulary Set 1 — Choose the word matching the meaning:",
+        "text": "Which word means: found in a certain place?",
+        "options": [
+          "located",
+          "seeps",
+          "ace",
+          "agency"
+        ],
+        "answer": "located",
+        "hint": "Tells where a building or park is found!",
+        "explanation": "located means found in a certain place."
+      },
+      {
+        "id": "q2-pq-v1-a07",
+        "category": "vocab_sets_1_2",
+        "instruction": "Vocabulary Set 1 — Choose the word matching the meaning:",
+        "text": "Which word means: something that is hard to explain or unknown?",
+        "options": [
+          "mystery",
+          "business",
+          "confidently",
+          "located"
+        ],
+        "answer": "mystery",
+        "hint": "A puzzle that a detective tries to solve!",
+        "explanation": "A mystery is something hard to explain or unknown."
+      },
+      {
+        "id": "q2-pq-v1-a08",
+        "category": "vocab_sets_1_2",
+        "instruction": "Vocabulary Set 1 — Choose the word matching the meaning:",
+        "text": "Which word means: flows slowly through a small opening?",
+        "options": [
+          "seeps",
+          "ace",
+          "eagerly",
+          "mystery"
+        ],
+        "answer": "seeps",
+        "hint": "What water does slowly through a tiny crack!",
+        "explanation": "seeps means flows slowly through a small opening."
+      },
+      {
+        "id": "q2-pq-v1-b01",
+        "category": "vocab_sets_1_2",
+        "instruction": "Vocabulary Set 1 — Fill in the blank:",
+        "text": "The detective is trying to solve the ___ .",
+        "options": [
+          "mystery",
+          "business",
+          "agency",
+          "located"
+        ],
+        "answer": "mystery",
+        "hint": "Detectives solve a puzzle or...",
+        "explanation": "The detective is trying to solve the mystery."
+      },
+      {
+        "id": "q2-pq-v1-b02",
+        "category": "vocab_sets_1_2",
+        "instruction": "Vocabulary Set 1 — Fill in the blank:",
+        "text": "The library is ___ next to the park.",
+        "options": [
+          "located",
+          "seeps",
+          "eagerly",
+          "ace"
+        ],
+        "answer": "located",
+        "hint": "Which word tells where the library is found?",
+        "explanation": "The library is located next to the park."
+      },
+      {
+        "id": "q2-pq-v1-b03",
+        "category": "vocab_sets_1_2",
+        "instruction": "Vocabulary Set 1 — Fill in the blank:",
+        "text": "My uncle owns a toy ___ .",
+        "options": [
+          "business",
+          "mystery",
+          "seeps",
+          "confidently"
+        ],
+        "answer": "business",
+        "hint": "A toy shop that sells toys.",
+        "explanation": "My uncle owns a toy business."
+      },
+      {
+        "id": "q2-pq-v1-b04",
+        "category": "vocab_sets_1_2",
+        "instruction": "Vocabulary Set 1 — Fill in the blank:",
+        "text": "The children ___ opened their presents.",
+        "options": [
+          "eagerly",
+          "located",
+          "agency",
+          "seeps"
+        ],
+        "answer": "eagerly",
+        "hint": "How excited children open birthday gifts!",
+        "explanation": "The children eagerly opened their presents."
+      },
+      {
+        "id": "q2-pq-v1-b05",
+        "category": "vocab_sets_1_2",
+        "instruction": "Vocabulary Set 1 — Fill in the blank:",
+        "text": "Water ___ through the crack in the roof.",
+        "options": [
+          "seeps",
+          "ace",
+          "mystery",
+          "business"
+        ],
+        "answer": "seeps",
+        "hint": "Water slowly leaks through a tiny crack.",
+        "explanation": "Water seeps through the crack in the roof."
+      },
+      {
+        "id": "q2-pq-v1-b06",
+        "category": "vocab_sets_1_2",
+        "instruction": "Vocabulary Set 1 — Fill in the blank:",
+        "text": "Sara answered the question ___ .",
+        "options": [
+          "confidently",
+          "agency",
+          "located",
+          "seeps"
+        ],
+        "answer": "confidently",
+        "hint": "She believed in herself when answering!",
+        "explanation": "Sara answered the question confidently."
+      },
+      {
+        "id": "q2-pq-v1-b07",
+        "category": "vocab_sets_1_2",
+        "instruction": "Vocabulary Set 1 — Fill in the blank:",
+        "text": "My mom works at a travel ___ .",
+        "options": [
+          "agency",
+          "mystery",
+          "ace",
+          "eagerly"
+        ],
+        "answer": "agency",
+        "hint": "A company that helps people book travel.",
+        "explanation": "My mom works at a travel agency."
+      },
+      {
+        "id": "q2-pq-v1-b08",
+        "category": "vocab_sets_1_2",
+        "instruction": "Vocabulary Set 1 — Fill in the blank:",
+        "text": "Hamza is an ___ at soccer. He is the best player on the team.",
+        "options": [
+          "ace",
+          "agency",
+          "business",
+          "seeps"
+        ],
+        "answer": "ace",
+        "hint": "The very best player!",
+        "explanation": "Hamza is an ace at soccer."
+      },
+      {
+        "id": "q2-pq-v2-a01",
+        "category": "vocab_sets_1_2",
+        "instruction": "Vocabulary Set 2 — Choose the correct word:",
+        "text": "To push someone roughly.",
+        "options": [
+          "shove",
+          "plead",
+          "invited"
+        ],
+        "answer": "shove",
+        "hint": "A rough push!",
+        "explanation": "shove means to push someone roughly."
+      },
+      {
+        "id": "q2-pq-v2-a02",
+        "category": "vocab_sets_1_2",
+        "instruction": "Vocabulary Set 2 — Choose the correct word:",
+        "text": "To ask someone to come to a party.",
+        "options": [
+          "invited",
+          "greedy",
+          "scurries"
+        ],
+        "answer": "invited",
+        "hint": "You send an invitation when you invite friends.",
+        "explanation": "invited means asked someone to come to an event or party."
+      },
+      {
+        "id": "q2-pq-v2-a03",
+        "category": "vocab_sets_1_2",
+        "instruction": "Vocabulary Set 2 — Choose the correct word:",
+        "text": "A show with songs and dancing.",
+        "options": [
+          "musical",
+          "scoots",
+          "shove"
+        ],
+        "answer": "musical",
+        "hint": "Related to music!",
+        "explanation": "A musical is a show with songs and dancing."
+      },
+      {
+        "id": "q2-pq-v2-a04",
+        "category": "vocab_sets_1_2",
+        "instruction": "Vocabulary Set 2 — Choose the correct word:",
+        "text": "To beg for something.",
+        "options": [
+          "plead",
+          "screams",
+          "greedy"
+        ],
+        "answer": "plead",
+        "hint": "To ask strongly or beg!",
+        "explanation": "plead means to beg for something."
+      },
+      {
+        "id": "q2-pq-v2-a05",
+        "category": "vocab_sets_1_2",
+        "instruction": "Vocabulary Set 2 — Choose the correct word:",
+        "text": "To move quickly with small, fast steps.",
+        "options": [
+          "scurries",
+          "invited",
+          "plead"
+        ],
+        "answer": "scurries",
+        "hint": "Think of how a little mouse runs!",
+        "explanation": "scurries means moves quickly with small, fast steps."
+      },
+      {
+        "id": "q2-pq-v2-a06",
+        "category": "vocab_sets_1_2",
+        "instruction": "Vocabulary Set 2 — Choose the correct word:",
+        "text": "To cry out very loudly.",
+        "options": [
+          "screams",
+          "musical",
+          "scoots"
+        ],
+        "answer": "screams",
+        "hint": "The opposite of whispers!",
+        "explanation": "screams means cries out very loudly."
+      },
+      {
+        "id": "q2-pq-v2-a07",
+        "category": "vocab_sets_1_2",
+        "instruction": "Vocabulary Set 2 — Choose the correct word:",
+        "text": "Wanting more and more than you need.",
+        "options": [
+          "greedy",
+          "shove",
+          "invited"
+        ],
+        "answer": "greedy",
+        "hint": "Not wanting to share!",
+        "explanation": "greedy means wanting more and more than you need."
+      },
+      {
+        "id": "q2-pq-v2-a08",
+        "category": "vocab_sets_1_2",
+        "instruction": "Vocabulary Set 2 — Choose the correct word:",
+        "text": "To move fast, like on a scooter.",
+        "options": [
+          "scoots",
+          "plead",
+          "screams"
+        ],
+        "answer": "scoots",
+        "hint": "Listen to the start of scooter!",
+        "explanation": "scoots means moves fast, like gliding on a scooter."
+      },
+      {
+        "id": "q2-pq-v2-b01",
+        "category": "vocab_sets_1_2",
+        "instruction": "Vocabulary Set 2 — Fill in the blank:",
+        "text": "Don't be ___ ! Please share your candy.",
+        "options": [
+          "greedy",
+          "musical",
+          "scoots",
+          "screams"
+        ],
+        "answer": "greedy",
+        "hint": "Not sharing candy is being...",
+        "explanation": "Don't be greedy! Please share your candy."
+      },
+      {
+        "id": "q2-pq-v2-b02",
+        "category": "vocab_sets_1_2",
+        "instruction": "Vocabulary Set 2 — Fill in the blank:",
+        "text": "I ___ my cousin to my birthday party.",
+        "options": [
+          "invited",
+          "shove",
+          "plead",
+          "scurries"
+        ],
+        "answer": "invited",
+        "hint": "Asked your cousin to come celebrate!",
+        "explanation": "I invited my cousin to my birthday party."
+      },
+      {
+        "id": "q2-pq-v2-b03",
+        "category": "vocab_sets_1_2",
+        "instruction": "Vocabulary Set 2 — Fill in the blank:",
+        "text": "We saw a fun ___ at the theater.",
+        "options": [
+          "musical",
+          "greedy",
+          "shove",
+          "plead"
+        ],
+        "answer": "musical",
+        "hint": "A stage show with singing and dancing!",
+        "explanation": "We saw a fun musical at the theater."
+      },
+      {
+        "id": "q2-pq-v2-b04",
+        "category": "vocab_sets_1_2",
+        "instruction": "Vocabulary Set 2 — Fill in the blank:",
+        "text": "The mouse ___ into its hole.",
+        "options": [
+          "scurries",
+          "invited",
+          "musical",
+          "greedy"
+        ],
+        "answer": "scurries",
+        "hint": "Moves quickly with small, fast steps!",
+        "explanation": "The mouse scurries into its hole."
+      },
+      {
+        "id": "q2-pq-v2-b05",
+        "category": "vocab_sets_1_2",
+        "instruction": "Vocabulary Set 2 — Fill in the blank:",
+        "text": "Please do not ___ your friend in line.",
+        "options": [
+          "shove",
+          "scoots",
+          "musical",
+          "invited"
+        ],
+        "answer": "shove",
+        "hint": "Do not push roughly!",
+        "explanation": "Please do not shove your friend in line."
+      },
+      {
+        "id": "q2-pq-v2-b06",
+        "category": "vocab_sets_1_2",
+        "instruction": "Vocabulary Set 2 — Fill in the blank:",
+        "text": "The little girl ___ down the street on her scooter.",
+        "options": [
+          "scoots",
+          "plead",
+          "greedy",
+          "shove"
+        ],
+        "answer": "scoots",
+        "hint": "Glides fast on a scooter!",
+        "explanation": "The little girl scoots down the street on her scooter."
+      },
+      {
+        "id": "q2-pq-v2-c01",
+        "category": "vocab_sets_1_2",
+        "instruction": "Vocabulary Set 2 — Answer the question:",
+        "text": "Which word means the opposite of whispers?",
+        "options": [
+          "screams",
+          "plead",
+          "scoots",
+          "scurries"
+        ],
+        "answer": "screams",
+        "hint": "Whispers is very quiet; the opposite is very loud!",
+        "explanation": "screams is the opposite of whispers."
+      },
+      {
+        "id": "q2-pq-v2-c02",
+        "category": "vocab_sets_1_2",
+        "instruction": "Vocabulary Set 2 — Answer the question:",
+        "text": "Which word means the same as beg?",
+        "options": [
+          "plead",
+          "shove",
+          "greedy",
+          "invited"
+        ],
+        "answer": "plead",
+        "hint": "Asking very strongly for something.",
+        "explanation": "plead means the same as beg."
+      },
+      {
+        "id": "q2-pq-v2-c03",
+        "category": "vocab_sets_1_2",
+        "instruction": "Vocabulary Set 2 — Sentence practice:",
+        "text": "Which sentence uses the word \"invited\" correctly?",
+        "options": [
+          "I invited my friend to my party.",
+          "I invited my pencil into the desk.",
+          "The invited soup was icy cold."
+        ],
+        "answer": "I invited my friend to my party.",
+        "hint": "You invite people to an event or party.",
+        "explanation": "I invited my friend to my party uses invited correctly!"
+      },
+      {
+        "id": "q2-pq-v3-a01",
+        "category": "vocab_3_and_strategy",
+        "instruction": "Vocabulary Set 3 — Choose True or False:",
+        "text": "A clue is a hint that helps you solve a mystery.",
+        "options": [
+          "True",
+          "False"
+        ],
+        "answer": "True",
+        "hint": "Think of what a detective looks for!",
+        "explanation": "True! A clue is a hint that helps you solve a mystery."
+      },
+      {
+        "id": "q2-pq-v3-a02",
+        "category": "vocab_3_and_strategy",
+        "instruction": "Vocabulary Set 3 — Choose True or False:",
+        "text": "A cozy room is cold and uncomfortable.",
+        "options": [
+          "False",
+          "True"
+        ],
+        "answer": "False",
+        "hint": "Think about a soft, warm blanket or bed!",
+        "explanation": "False! Cozy means warm, soft, and comfortable."
+      },
+      {
+        "id": "q2-pq-v3-a03",
+        "category": "vocab_3_and_strategy",
+        "instruction": "Vocabulary Set 3 — Choose True or False:",
+        "text": "Steaming soup is icy cold.",
+        "options": [
+          "False",
+          "True"
+        ],
+        "answer": "False",
+        "hint": "Steam rises from very hot food or drinks!",
+        "explanation": "False! Steaming soup is very hot, not icy cold."
+      },
+      {
+        "id": "q2-pq-v3-a04",
+        "category": "vocab_3_and_strategy",
+        "instruction": "Vocabulary Set 3 — Choose True or False:",
+        "text": "If you pause a video, it keeps playing.",
+        "options": [
+          "False",
+          "True"
+        ],
+        "answer": "False",
+        "hint": "When you press pause, what happens to the movie?",
+        "explanation": "False! To pause means to stop for a short time."
+      },
+      {
+        "id": "q2-pq-v3-a05",
+        "category": "vocab_3_and_strategy",
+        "instruction": "Vocabulary Set 3 — Choose True or False:",
+        "text": "When you disturb someone, you leave them alone.",
+        "options": [
+          "False",
+          "True"
+        ],
+        "answer": "False",
+        "hint": "Disturb means bothering or waking up someone.",
+        "explanation": "False! When you disturb someone, you bother or interrupt them."
+      },
+      {
+        "id": "q2-pq-v3-a06",
+        "category": "vocab_3_and_strategy",
+        "instruction": "Vocabulary Set 3 — Choose True or False:",
+        "text": "When the thunder rattled the windows, they shook and made noise.",
+        "options": [
+          "True",
+          "False"
+        ],
+        "answer": "True",
+        "hint": "Rattled means shook quickly with a knocking sound.",
+        "explanation": "True! Rattled means shook and made noise."
+      },
+      {
+        "id": "q2-pq-v3-a07",
+        "category": "vocab_3_and_strategy",
+        "instruction": "Vocabulary Set 3 — Choose True or False:",
+        "text": "A story that makes sense is easy to understand.",
+        "options": [
+          "True",
+          "False"
+        ],
+        "answer": "True",
+        "hint": "Making sense means clear and understandable.",
+        "explanation": "True! Something that makes sense is easy to understand."
+      },
+      {
+        "id": "q2-pq-v3-a08",
+        "category": "vocab_3_and_strategy",
+        "instruction": "Vocabulary Set 3 — Choose True or False:",
+        "text": "When a player is tackled, he is pushed to the ground.",
+        "options": [
+          "True",
+          "False"
+        ],
+        "answer": "True",
+        "hint": "In football, tackling brings the runner down.",
+        "explanation": "True! Tackled means stopped and pushed to the ground."
+      },
+      {
+        "id": "q2-pq-v3-b01",
+        "category": "vocab_3_and_strategy",
+        "instruction": "Vocabulary Set 3 — Fill in the blank:",
+        "text": "The kitten slept in a soft, ___ bed.",
+        "options": [
+          "cozy",
+          "clue",
+          "pause",
+          "tackled"
+        ],
+        "answer": "cozy",
+        "hint": "Warm and comfortable!",
+        "explanation": "The kitten slept in a soft, cozy bed."
+      },
+      {
+        "id": "q2-pq-v3-b02",
+        "category": "vocab_3_and_strategy",
+        "instruction": "Vocabulary Set 3 — Fill in the blank:",
+        "text": "The detective found a ___ near the door.",
+        "options": [
+          "clue",
+          "steaming",
+          "disturb",
+          "cozy"
+        ],
+        "answer": "clue",
+        "hint": "A helpful hint for a detective!",
+        "explanation": "The detective found a clue near the door."
+      },
+      {
+        "id": "q2-pq-v3-b03",
+        "category": "vocab_3_and_strategy",
+        "instruction": "Vocabulary Set 3 — Fill in the blank:",
+        "text": "Please do not ___ the baby. She is sleeping.",
+        "options": [
+          "disturb",
+          "pause",
+          "clue",
+          "tackled"
+        ],
+        "answer": "disturb",
+        "hint": "Do not wake or bother her!",
+        "explanation": "Please do not disturb the baby."
+      },
+      {
+        "id": "q2-pq-v3-b04",
+        "category": "vocab_3_and_strategy",
+        "instruction": "Vocabulary Set 3 — Fill in the blank:",
+        "text": "Let's ___ the movie so I can get a drink.",
+        "options": [
+          "pause",
+          "steaming",
+          "cozy",
+          "disturb"
+        ],
+        "answer": "pause",
+        "hint": "Stop the movie for a short time!",
+        "explanation": "Let's pause the movie so I can get a drink."
+      },
+      {
+        "id": "q2-pq-v3-b05",
+        "category": "vocab_3_and_strategy",
+        "instruction": "Vocabulary Set 3 — Fill in the blank:",
+        "text": "The bowl of ___ soup was too hot to eat.",
+        "options": [
+          "steaming",
+          "cozy",
+          "pause",
+          "clue"
+        ],
+        "answer": "steaming",
+        "hint": "Very hot with steam rising!",
+        "explanation": "The bowl of steaming soup was too hot to eat."
+      },
+      {
+        "id": "q2-pq-v3-b06",
+        "category": "vocab_3_and_strategy",
+        "instruction": "Vocabulary Set 3 — Fill in the blank:",
+        "text": "The football player ___ the runner.",
+        "options": [
+          "tackled",
+          "disturb",
+          "steaming",
+          "pause"
+        ],
+        "answer": "tackled",
+        "hint": "Stopped the runner on the field!",
+        "explanation": "The football player tackled the runner."
+      },
+      {
+        "id": "q2-pq-v3-c01",
+        "category": "vocab_3_and_strategy",
+        "instruction": "Vocabulary Set 3 — What does it mean?",
+        "text": "What does it mean to pause?",
+        "options": [
+          "To stop for a short time.",
+          "To push someone down hard.",
+          "To run away very quickly."
+        ],
+        "answer": "To stop for a short time.",
+        "hint": "Think of pressing the pause button on a video!",
+        "explanation": "To pause means to stop for a short time."
+      },
+      {
+        "id": "q2-pq-v3-c02",
+        "category": "vocab_3_and_strategy",
+        "instruction": "Vocabulary Set 3 — What does it mean?",
+        "text": "What is a clue?",
+        "options": [
+          "A hint that helps you solve a mystery or find an answer.",
+          "A warm, comfortable blanket.",
+          "A loud noise during a storm."
+        ],
+        "answer": "A hint that helps you solve a mystery or find an answer.",
+        "hint": "Detectives look for clues!",
+        "explanation": "A clue is a hint that helps you solve a mystery or find an answer."
+      },
+      {
+        "id": "q2-pq-cc-01",
+        "category": "vocab_3_and_strategy",
+        "instruction": "Context Clues — Choose the meaning of the underlined word:",
+        "text": "The puppy was exhausted after playing all day. It fell asleep right away.",
+        "underline": "exhausted",
+        "options": [
+          "tired",
+          "hungry",
+          "noisy"
+        ],
+        "answer": "tired",
+        "hint": "Clue: It played all day and fell asleep right away!",
+        "explanation": "exhausted means very tired."
+      },
+      {
+        "id": "q2-pq-cc-02",
+        "category": "vocab_3_and_strategy",
+        "instruction": "Context Clues — Choose the meaning of the underlined word:",
+        "text": "A rabbit hid in the burrow, a hole deep in the ground.",
+        "underline": "burrow",
+        "options": [
+          "hole",
+          "nest in a tree",
+          "pond"
+        ],
+        "answer": "hole",
+        "hint": "Clue: \"...a hole deep in the ground.\"",
+        "explanation": "burrow means a hole in the ground where animals like rabbits live."
+      },
+      {
+        "id": "q2-pq-cc-03",
+        "category": "vocab_3_and_strategy",
+        "instruction": "Context Clues — Choose the meaning of the underlined word:",
+        "text": "Dad was delighted with his gift. He smiled a big smile.",
+        "underline": "delighted",
+        "options": [
+          "happy",
+          "angry",
+          "sleepy"
+        ],
+        "answer": "happy",
+        "hint": "Clue: He smiled a big smile!",
+        "explanation": "delighted means very happy."
+      },
+      {
+        "id": "q2-pq-cc-04",
+        "category": "vocab_3_and_strategy",
+        "instruction": "Context Clues — Choose the meaning of the underlined word:",
+        "text": "The soup was scorching, so I blew on it to cool it down.",
+        "underline": "scorching",
+        "options": [
+          "very hot",
+          "very cold",
+          "too salty"
+        ],
+        "answer": "very hot",
+        "hint": "Clue: I had to blow on it to cool it down!",
+        "explanation": "scorching means very hot."
+      },
+      {
+        "id": "q2-pq-cc-05",
+        "category": "vocab_3_and_strategy",
+        "instruction": "Context Clues — Choose the meaning of the underlined word:",
+        "text": "Please discard your trash in the bin.",
+        "underline": "discard",
+        "options": [
+          "throw away",
+          "pick up",
+          "keep safe"
+        ],
+        "answer": "throw away",
+        "hint": "Clue: \"...your trash in the bin.\"",
+        "explanation": "discard means to throw away."
+      },
+      {
+        "id": "q2-pq-cc-06",
+        "category": "vocab_3_and_strategy",
+        "instruction": "Context Clues — Choose the meaning of the underlined word:",
+        "text": "Omar felt confident that he did a good job on the test.",
+        "underline": "confident",
+        "options": [
+          "sure",
+          "worried",
+          "confused"
+        ],
+        "answer": "sure",
+        "hint": "Clue: He knew he did a good job!",
+        "explanation": "confident means feeling sure about yourself."
+      },
+      {
+        "id": "q2-pq-mm-01",
+        "category": "vocab_3_and_strategy",
+        "instruction": "Multiple-Meaning Words — Choose the word that fits BOTH sentences:",
+        "text": "We play at the ___ . / Dad will ___ the car.",
+        "speechText": "We play at the blank. Dad will blank the car.",
+        "options": [
+          "park",
+          "slide",
+          "swing",
+          "time"
+        ],
+        "answer": "park",
+        "hint": "A place with swings and grass, OR stopping a car!",
+        "explanation": "park fits both: play at the park, and park the car!"
+      },
+      {
+        "id": "q2-pq-mm-02",
+        "category": "vocab_3_and_strategy",
+        "instruction": "Multiple-Meaning Words — Choose the word that fits BOTH sentences:",
+        "text": "A ___ flies at night. / He hit the ball with a ___ .",
+        "speechText": "A blank flies at night. He hit the ball with a blank.",
+        "options": [
+          "bat",
+          "park",
+          "swing",
+          "slide"
+        ],
+        "answer": "bat",
+        "hint": "A night flying animal, OR a baseball stick!",
+        "explanation": "bat fits both: an animal that flies at night, and a baseball bat!"
+      },
+      {
+        "id": "q2-pq-mm-03",
+        "category": "vocab_3_and_strategy",
+        "instruction": "Multiple-Meaning Words — Choose the word that fits BOTH sentences:",
+        "text": "It is ___ to go home. / We had a good ___ at the party.",
+        "speechText": "It is blank to go home. We had a good blank at the party.",
+        "options": [
+          "time",
+          "park",
+          "bat",
+          "slide"
+        ],
+        "answer": "time",
+        "hint": "What clocks show, OR having fun!",
+        "explanation": "time fits both: time to go home, and had a good time!"
+      },
+      {
+        "id": "q2-pq-mm-04",
+        "category": "vocab_3_and_strategy",
+        "instruction": "Multiple-Meaning Words — Choose the word that fits BOTH sentences:",
+        "text": "I climb the ___ . / I ___ down fast.",
+        "speechText": "I climb the blank. I blank down fast.",
+        "options": [
+          "slide",
+          "swing",
+          "park",
+          "time"
+        ],
+        "answer": "slide",
+        "hint": "A playground ramp you climb up and glide down!",
+        "explanation": "slide fits both: climb the slide, and slide down fast!"
+      },
+      {
+        "id": "q2-pq-mm-05",
+        "category": "vocab_3_and_strategy",
+        "instruction": "Multiple-Meaning Words — Choose the word that fits BOTH sentences:",
+        "text": "I sit on the ___ . / I ___ my arms back and forth.",
+        "speechText": "I sit on the blank. I blank my arms back and forth.",
+        "options": [
+          "swing",
+          "slide",
+          "bat",
+          "park"
+        ],
+        "answer": "swing",
+        "hint": "Moves back and forth on the playground!",
+        "explanation": "swing fits both: sit on the swing, and swing my arms!"
+      },
+      {
+        "id": "q2-pq-sv-a01",
+        "category": "grammar_sv",
+        "instruction": "Subject-Verb Agreement — Choose the correct verb:",
+        "text": "The cat ___ on the sofa.",
+        "options": [
+          "sleeps",
+          "sleep",
+          "sleeping"
+        ],
+        "answer": "sleeps",
+        "hint": "The cat is ONE animal (it) → add -s!",
+        "explanation": "Singular subject (The cat) takes -s: The cat sleeps on the sofa."
+      },
+      {
+        "id": "q2-pq-sv-a02",
+        "category": "grammar_sv",
+        "instruction": "Subject-Verb Agreement — Choose the correct verb:",
+        "text": "The birds ___ in the morning.",
+        "options": [
+          "sing",
+          "sings",
+          "singing"
+        ],
+        "answer": "sing",
+        "hint": "The birds = MORE than one → no -s!",
+        "explanation": "Plural subject (The birds) takes no -s: The birds sing."
+      },
+      {
+        "id": "q2-pq-sv-a03",
+        "category": "grammar_sv",
+        "instruction": "Subject-Verb Agreement — Choose the correct verb:",
+        "text": "I ___ with my friends.",
+        "options": [
+          "play",
+          "plays",
+          "playing"
+        ],
+        "answer": "play",
+        "hint": "I, You, We, They → no -s, hooray!",
+        "explanation": "With I, use the base verb without -s: I play."
+      },
+      {
+        "id": "q2-pq-sv-a04",
+        "category": "grammar_sv",
+        "instruction": "Subject-Verb Agreement — Choose the correct verb:",
+        "text": "She ___ a book every night.",
+        "options": [
+          "reads",
+          "read",
+          "reading"
+        ],
+        "answer": "reads",
+        "hint": "He, She, It — the -s must fit!",
+        "explanation": "With She, add -s: She reads a book every night."
+      },
+      {
+        "id": "q2-pq-sv-a05",
+        "category": "grammar_sv",
+        "instruction": "Subject-Verb Agreement — Choose the correct verb:",
+        "text": "They ___ to school.",
+        "options": [
+          "walk",
+          "walks",
+          "walking"
+        ],
+        "answer": "walk",
+        "hint": "I, You, We, They → no -s!",
+        "explanation": "With They, do not add -s: They walk to school."
+      },
+      {
+        "id": "q2-pq-sv-a06",
+        "category": "grammar_sv",
+        "instruction": "Subject-Verb Agreement — Choose the correct verb:",
+        "text": "Ali ___ the ball.",
+        "options": [
+          "kicks",
+          "kick",
+          "kicking"
+        ],
+        "answer": "kicks",
+        "hint": "Ali is ONE boy (he) → add -s!",
+        "explanation": "Singular subject (Ali) takes -s: Ali kicks the ball."
+      },
+      {
+        "id": "q2-pq-sv-a07",
+        "category": "grammar_sv",
+        "instruction": "Subject-Verb Agreement — Choose the correct verb:",
+        "text": "We ___ pizza.",
+        "options": [
+          "like",
+          "likes",
+          "liking"
+        ],
+        "answer": "like",
+        "hint": "I, You, We, They → no -s!",
+        "explanation": "With We, use the base verb: We like pizza."
+      },
+      {
+        "id": "q2-pq-sv-a08",
+        "category": "grammar_sv",
+        "instruction": "Subject-Verb Agreement — Choose the correct verb:",
+        "text": "It ___ very fast.",
+        "options": [
+          "runs",
+          "run",
+          "running"
+        ],
+        "answer": "runs",
+        "hint": "He, She, It → add -s!",
+        "explanation": "With It, add -s: It runs very fast."
+      },
+      {
+        "id": "q2-pq-sv-b01",
+        "category": "grammar_sv",
+        "instruction": "Choose the correct verb form (-es rule):",
+        "text": "My dad ___ (watch) the news.",
+        "speechText": "My dad blank the news. Verb: watch.",
+        "options": [
+          "watches",
+          "watch",
+          "watchs"
+        ],
+        "answer": "watches",
+        "hint": "My dad is ONE person, and watch ends in ch → add -es!",
+        "explanation": "Singular subject + verb ending in ch → watches."
+      },
+      {
+        "id": "q2-pq-sv-b02",
+        "category": "grammar_sv",
+        "instruction": "Choose the correct verb form (-es rule):",
+        "text": "The girls ___ (wash) the dishes.",
+        "speechText": "The girls blank the dishes. Verb: wash.",
+        "options": [
+          "wash",
+          "washes",
+          "washs"
+        ],
+        "answer": "wash",
+        "hint": "The girls = MORE than one → keep the base verb without -es!",
+        "explanation": "Plural subject (The girls) takes the base verb: wash."
+      },
+      {
+        "id": "q2-pq-sv-b03",
+        "category": "grammar_sv",
+        "instruction": "Choose the correct verb form (-es rule):",
+        "text": "Mom ___ (fix) my bike.",
+        "speechText": "Mom blank my bike. Verb: fix.",
+        "options": [
+          "fixes",
+          "fix",
+          "fixs"
+        ],
+        "answer": "fixes",
+        "hint": "Mom is ONE person, and fix ends in x → add -es!",
+        "explanation": "Singular subject + verb ending in x → fixes."
+      },
+      {
+        "id": "q2-pq-sv-b04",
+        "category": "grammar_sv",
+        "instruction": "Choose the correct verb form (-es rule):",
+        "text": "He ___ (catch) the ball.",
+        "speechText": "He blank the ball. Verb: catch.",
+        "options": [
+          "catches",
+          "catch",
+          "catchs"
+        ],
+        "answer": "catches",
+        "hint": "He is singular, and catch ends in tch → add -es!",
+        "explanation": "With He + verb ending in tch → catches."
+      },
+      {
+        "id": "q2-pq-sv-b05",
+        "category": "grammar_sv",
+        "instruction": "Choose the correct verb form (-es rule):",
+        "text": "The teacher ___ (teach) us math.",
+        "speechText": "The teacher blank us math. Verb: teach.",
+        "options": [
+          "teaches",
+          "teach",
+          "teachs"
+        ],
+        "answer": "teaches",
+        "hint": "The teacher is ONE person, and teach ends in ch → add -es!",
+        "explanation": "Singular subject + verb ending in ch → teaches."
+      },
+      {
+        "id": "q2-pq-sv-b06",
+        "category": "grammar_sv",
+        "instruction": "Choose the correct verb form (-es rule):",
+        "text": "The boys ___ (push) the cart.",
+        "speechText": "The boys blank the cart. Verb: push.",
+        "options": [
+          "push",
+          "pushes",
+          "pushs"
+        ],
+        "answer": "push",
+        "hint": "The boys = MORE than one → no -es!",
+        "explanation": "Plural subject (The boys) takes the base verb: push."
+      },
+      {
+        "id": "q2-pq-sv-c01",
+        "category": "grammar_sv",
+        "instruction": "Is the sentence Correct (✓) or Wrong (✗)?",
+        "text": "We plays in the garden.",
+        "options": [
+          "✗ Wrong",
+          "✓ Correct"
+        ],
+        "answer": "✗ Wrong",
+        "hint": "With We, should plays have an -s?",
+        "explanation": "Wrong! With We, it should be: We play in the garden."
+      },
+      {
+        "id": "q2-pq-sv-c02",
+        "category": "grammar_sv",
+        "instruction": "Is the sentence Correct (✓) or Wrong (✗)?",
+        "text": "He drinks milk every day.",
+        "options": [
+          "✓ Correct",
+          "✗ Wrong"
+        ],
+        "answer": "✓ Correct",
+        "hint": "He, She, It — the -s must fit!",
+        "explanation": "Correct! With He, drinks has -s."
+      },
+      {
+        "id": "q2-pq-sv-c03",
+        "category": "grammar_sv",
+        "instruction": "Is the sentence Correct (✓) or Wrong (✗)?",
+        "text": "The dogs barks loudly.",
+        "options": [
+          "✗ Wrong",
+          "✓ Correct"
+        ],
+        "answer": "✗ Wrong",
+        "hint": "The dogs = MORE than one dog!",
+        "explanation": "Wrong! Plural subject (The dogs) should use bark without -s."
+      },
+      {
+        "id": "q2-pq-sv-c04",
+        "category": "grammar_sv",
+        "instruction": "Is the sentence Correct (✓) or Wrong (✗)?",
+        "text": "She brushes her teeth.",
+        "options": [
+          "✓ Correct",
+          "✗ Wrong"
+        ],
+        "answer": "✓ Correct",
+        "hint": "She is singular, and brush ends in sh → brushes!",
+        "explanation": "Correct! She brushes her teeth uses -es properly."
+      },
+      {
+        "id": "q2-pq-sv-c05",
+        "category": "grammar_sv",
+        "instruction": "Is the sentence Correct (✓) or Wrong (✗)?",
+        "text": "I likes ice cream.",
+        "options": [
+          "✗ Wrong",
+          "✓ Correct"
+        ],
+        "answer": "✗ Wrong",
+        "hint": "Remember: I, You, We, They — no -s, hooray!",
+        "explanation": "Wrong! With I, it should be: I like ice cream."
+      },
+      {
+        "id": "q2-pq-sv-c06",
+        "category": "grammar_sv",
+        "instruction": "Is the sentence Correct (✓) or Wrong (✗)?",
+        "text": "They eat lunch at school.",
+        "options": [
+          "✓ Correct",
+          "✗ Wrong"
+        ],
+        "answer": "✓ Correct",
+        "hint": "They takes eat without -s!",
+        "explanation": "Correct! They eat lunch at school is right."
+      },
+      {
+        "id": "q2-pq-sv-d01",
+        "category": "grammar_sv",
+        "instruction": "Fix the wrong sentence so it is written correctly:",
+        "text": "The children runs in the park.",
+        "options": [
+          "The children run in the park.",
+          "The children running in the park.",
+          "The children runes in the park."
+        ],
+        "answer": "The children run in the park.",
+        "hint": "Children means MORE than one child!",
+        "explanation": "Children is plural, so remove the -s: The children run in the park."
+      },
+      {
+        "id": "q2-pq-sv-d02",
+        "category": "grammar_sv",
+        "instruction": "Fix the wrong sentence so it is written correctly:",
+        "text": "My sister help me.",
+        "options": [
+          "My sister helps me.",
+          "My sister helping me.",
+          "My sister helpes me."
+        ],
+        "answer": "My sister helps me.",
+        "hint": "My sister is ONE person (she)!",
+        "explanation": "Singular subject (My sister) takes -s: My sister helps me."
+      },
+      {
+        "id": "q2-pq-sv-d03",
+        "category": "grammar_sv",
+        "instruction": "Fix the wrong sentence so it is written correctly:",
+        "text": "He go to school by bus.",
+        "options": [
+          "He goes to school by bus.",
+          "He gos to school by bus.",
+          "He going to school by bus."
+        ],
+        "answer": "He goes to school by bus.",
+        "hint": "With He + go (ends in o), add -es!",
+        "explanation": "He goes to school by bus!"
+      },
+      {
+        "id": "q2-pq-nn-e01",
+        "category": "grammar_nouns",
+        "instruction": "Find the animal noun and its category:",
+        "text": "The rabbit eats a carrot. (the animal noun)",
+        "options": [
+          "rabbit — animal",
+          "carrot — person",
+          "eats — place"
+        ],
+        "answer": "rabbit — animal",
+        "hint": "Look for the animal in the sentence!",
+        "explanation": "rabbit is the noun, and it is an animal!"
+      },
+      {
+        "id": "q2-pq-nn-e02",
+        "category": "grammar_nouns",
+        "instruction": "Find the noun and whether it is a person, animal, place, or thing:",
+        "text": "My teacher is kind.",
+        "options": [
+          "teacher — person",
+          "teacher — place",
+          "kind — thing"
+        ],
+        "answer": "teacher — person",
+        "hint": "Who is kind in the sentence?",
+        "explanation": "teacher is a noun that names a person."
+      },
+      {
+        "id": "q2-pq-nn-e03",
+        "category": "grammar_nouns",
+        "instruction": "Find the noun and whether it is a person, animal, place, or thing:",
+        "text": "We went to the park.",
+        "options": [
+          "park — place",
+          "park — person",
+          "went — thing"
+        ],
+        "answer": "park — place",
+        "hint": "Where did they go?",
+        "explanation": "park is a noun that names a place."
+      },
+      {
+        "id": "q2-pq-nn-e04",
+        "category": "grammar_nouns",
+        "instruction": "Find the noun and whether it is a person, animal, place, or thing:",
+        "text": "I use a pencil to write.",
+        "options": [
+          "pencil — thing",
+          "pencil — person",
+          "write — place"
+        ],
+        "answer": "pencil — thing",
+        "hint": "What object do you hold to write?",
+        "explanation": "pencil is a noun that names a thing."
+      },
+      {
+        "id": "q2-pq-nn-e05",
+        "category": "grammar_nouns",
+        "instruction": "Find the noun and whether it is a person, animal, place, or thing:",
+        "text": "The doctor helps sick people.",
+        "options": [
+          "doctor — person",
+          "doctor — thing",
+          "helps — animal"
+        ],
+        "answer": "doctor — person",
+        "hint": "Who helps sick people?",
+        "explanation": "doctor is a noun that names a person."
+      },
+      {
+        "id": "q2-pq-nn-e06",
+        "category": "grammar_nouns",
+        "instruction": "Find the animal noun and its category:",
+        "text": "A fish swims in the sea.",
+        "options": [
+          "fish — animal",
+          "sea — person",
+          "swims — thing"
+        ],
+        "answer": "fish — animal",
+        "hint": "Which creature swims in the water?",
+        "explanation": "fish is a noun that names an animal! (sea is a place.)"
+      },
+      {
+        "id": "q2-pq-nn-f01",
+        "category": "grammar_nouns",
+        "instruction": "Sort the noun into the correct group:",
+        "text": "Which group does \"girl\" belong to?",
+        "options": [
+          "People",
+          "Places",
+          "Animals",
+          "Things"
+        ],
+        "answer": "People",
+        "hint": "Is a girl a person, place, animal, or thing?",
+        "explanation": "girl belongs to People."
+      },
+      {
+        "id": "q2-pq-nn-f02",
+        "category": "grammar_nouns",
+        "instruction": "Sort the noun into the correct group:",
+        "text": "Which group does \"school\" belong to?",
+        "options": [
+          "Places",
+          "People",
+          "Animals",
+          "Things"
+        ],
+        "answer": "Places",
+        "hint": "Where do you go to learn?",
+        "explanation": "school belongs to Places."
+      },
+      {
+        "id": "q2-pq-nn-f03",
+        "category": "grammar_nouns",
+        "instruction": "Sort the noun into the correct group:",
+        "text": "Which group does \"lion\" belong to?",
+        "options": [
+          "Animals",
+          "People",
+          "Places",
+          "Things"
+        ],
+        "answer": "Animals",
+        "hint": "A wild cat living in the savanna!",
+        "explanation": "lion belongs to Animals."
+      },
+      {
+        "id": "q2-pq-nn-f04",
+        "category": "grammar_nouns",
+        "instruction": "Sort the noun into the correct group:",
+        "text": "Which group does \"table\" belong to?",
+        "options": [
+          "Things",
+          "People",
+          "Places",
+          "Animals"
+        ],
+        "answer": "Things",
+        "hint": "A piece of furniture you eat or study on.",
+        "explanation": "table belongs to Things."
+      },
+      {
+        "id": "q2-pq-nn-f05",
+        "category": "grammar_nouns",
+        "instruction": "Sort the noun into the correct group:",
+        "text": "Which group does \"farmer\" belong to?",
+        "options": [
+          "People",
+          "Places",
+          "Animals",
+          "Things"
+        ],
+        "answer": "People",
+        "hint": "Someone who grows food and cares for farm animals!",
+        "explanation": "farmer belongs to People."
+      },
+      {
+        "id": "q2-pq-nn-f06",
+        "category": "grammar_nouns",
+        "instruction": "Sort the noun into the correct group:",
+        "text": "Which group does \"zoo\" belong to?",
+        "options": [
+          "Places",
+          "People",
+          "Animals",
+          "Things"
+        ],
+        "answer": "Places",
+        "hint": "A place you visit to see wild animals!",
+        "explanation": "zoo belongs to Places."
+      },
+      {
+        "id": "q2-pq-nn-f07",
+        "category": "grammar_nouns",
+        "instruction": "Sort the noun into the correct group:",
+        "text": "Which group does \"horse\" belong to?",
+        "options": [
+          "Animals",
+          "People",
+          "Places",
+          "Things"
+        ],
+        "answer": "Animals",
+        "hint": "A four-legged animal that gallops!",
+        "explanation": "horse belongs to Animals."
+      },
+      {
+        "id": "q2-pq-nn-f08",
+        "category": "grammar_nouns",
+        "instruction": "Sort the noun into the correct group:",
+        "text": "Which group does \"bag\" belong to?",
+        "options": [
+          "Things",
+          "People",
+          "Places",
+          "Animals"
+        ],
+        "answer": "Things",
+        "hint": "An object you carry books in.",
+        "explanation": "bag belongs to Things."
+      },
+      {
+        "id": "q2-pq-nn-g01",
+        "category": "grammar_nouns",
+        "instruction": "Choose the noun that completes the sentence:",
+        "text": "The ___ bakes bread.",
+        "options": [
+          "baker",
+          "bird",
+          "kitchen",
+          "chair"
+        ],
+        "answer": "baker",
+        "hint": "Which person bakes bread?",
+        "explanation": "The baker bakes bread."
+      },
+      {
+        "id": "q2-pq-nn-g02",
+        "category": "grammar_nouns",
+        "instruction": "Choose the noun that completes the sentence:",
+        "text": "A ___ sat on the branch.",
+        "options": [
+          "bird",
+          "baker",
+          "kitchen",
+          "chair"
+        ],
+        "answer": "bird",
+        "hint": "Which animal perches on a tree branch?",
+        "explanation": "A bird sat on the branch."
+      },
+      {
+        "id": "q2-pq-nn-g03",
+        "category": "grammar_nouns",
+        "instruction": "Choose the noun that completes the sentence:",
+        "text": "Mom cooks in the ___ .",
+        "options": [
+          "kitchen",
+          "baker",
+          "bird",
+          "chair"
+        ],
+        "answer": "kitchen",
+        "hint": "Which room in the house has the stove?",
+        "explanation": "Mom cooks in the kitchen."
+      },
+      {
+        "id": "q2-pq-nn-g04",
+        "category": "grammar_nouns",
+        "instruction": "Choose the noun that completes the sentence:",
+        "text": "I sit on a ___ .",
+        "options": [
+          "chair",
+          "kitchen",
+          "bird",
+          "baker"
+        ],
+        "answer": "chair",
+        "hint": "Something you sit on!",
+        "explanation": "I sit on a chair."
+      },
+      {
+        "id": "q2-pq-pn-h01",
+        "category": "grammar_nouns",
+        "instruction": "Choose the proper noun in the pair:",
+        "text": "Which one is the proper noun: city or Cairo?",
+        "options": [
+          "Cairo",
+          "city"
+        ],
+        "answer": "Cairo",
+        "hint": "Proper nouns name a SPECIAL place and begin with a capital letter!",
+        "explanation": "Cairo is a proper noun because it names a specific city."
+      },
+      {
+        "id": "q2-pq-pn-h02",
+        "category": "grammar_nouns",
+        "instruction": "Choose the proper noun in the pair:",
+        "text": "Which one is the proper noun: Sara or girl?",
+        "options": [
+          "Sara",
+          "girl"
+        ],
+        "answer": "Sara",
+        "hint": "Proper nouns name a SPECIAL person and start with a capital letter!",
+        "explanation": "Sara is a proper noun because it is a specific person name."
+      },
+      {
+        "id": "q2-pq-pn-h03",
+        "category": "grammar_nouns",
+        "instruction": "Choose the proper noun in the pair:",
+        "text": "Which one is the proper noun: dog or Max?",
+        "options": [
+          "Max",
+          "dog"
+        ],
+        "answer": "Max",
+        "hint": "Proper nouns give a pet its SPECIAL name!",
+        "explanation": "Max is a proper noun because it is a pet name."
+      },
+      {
+        "id": "q2-pq-pn-h04",
+        "category": "grammar_nouns",
+        "instruction": "Choose the proper noun in the pair:",
+        "text": "Which one is the proper noun: country or Egypt?",
+        "options": [
+          "Egypt",
+          "country"
+        ],
+        "answer": "Egypt",
+        "hint": "Look for the special name of a country with a capital letter!",
+        "explanation": "Egypt is a proper noun because it names a specific country."
+      },
+      {
+        "id": "q2-pq-pn-h05",
+        "category": "grammar_nouns",
+        "instruction": "Choose the proper noun in the pair:",
+        "text": "Which one is the proper noun: river or Nile?",
+        "options": [
+          "Nile",
+          "river"
+        ],
+        "answer": "Nile",
+        "hint": "Look for the special name of a river!",
+        "explanation": "Nile is a proper noun because it names a specific river."
+      },
+      {
+        "id": "q2-pq-pn-h06",
+        "category": "grammar_nouns",
+        "instruction": "Choose the proper noun in the pair:",
+        "text": "Which one is the proper noun: Red Sea or sea?",
+        "options": [
+          "Red Sea",
+          "sea"
+        ],
+        "answer": "Red Sea",
+        "hint": "Look for the special capitalized name of the sea!",
+        "explanation": "Red Sea is a proper noun because it names a specific sea."
+      },
+      {
+        "id": "q2-pq-pn-i01",
+        "category": "grammar_nouns",
+        "instruction": "Choose the sentence that capitalizes every proper noun correctly:",
+        "text": "Fix the capitals: my friend ahmed lives in cairo.",
+        "options": [
+          "My friend Ahmed lives in Cairo.",
+          "My friend ahmed lives in cairo.",
+          "my friend Ahmed lives in Cairo."
+        ],
+        "answer": "My friend Ahmed lives in Cairo.",
+        "hint": "Start the sentence with My, and capitalize Ahmed and Cairo!",
+        "explanation": "My (first word), Ahmed (person), and Cairo (city) all start with capital letters."
+      },
+      {
+        "id": "q2-pq-pn-i02",
+        "category": "grammar_nouns",
+        "instruction": "Choose the sentence that capitalizes every proper noun correctly:",
+        "text": "Fix the capitals: we saw a cat named tiger.",
+        "options": [
+          "We saw a cat named Tiger.",
+          "We saw a Cat named tiger.",
+          "we saw a cat named Tiger."
+        ],
+        "answer": "We saw a cat named Tiger.",
+        "hint": "Start with We, and capitalize the pet name Tiger (cat is common)!",
+        "explanation": "We (first word) and Tiger (pet name) start with capital letters."
+      },
+      {
+        "id": "q2-pq-pn-i03",
+        "category": "grammar_nouns",
+        "instruction": "Choose the sentence that capitalizes every proper noun correctly:",
+        "text": "Fix the capitals: mona and omar swam in the red sea.",
+        "options": [
+          "Mona and Omar swam in the Red Sea.",
+          "Mona and omar swam in the red Sea.",
+          "mona and Omar swam in the Red Sea."
+        ],
+        "answer": "Mona and Omar swam in the Red Sea.",
+        "hint": "Capitalize Mona, Omar, and both words in Red Sea!",
+        "explanation": "Mona, Omar, Red, and Sea are proper nouns and must be capitalized."
+      },
+      {
+        "id": "q2-pq-pn-i04",
+        "category": "grammar_nouns",
+        "instruction": "Choose the sentence that capitalizes every proper noun correctly:",
+        "text": "Fix the capitals: the nile is a very long river.",
+        "options": [
+          "The Nile is a very long river.",
+          "The nile is a very long River.",
+          "the Nile is a very long river."
+        ],
+        "answer": "The Nile is a very long river.",
+        "hint": "Capitalize The (first word) and Nile (proper river name)!",
+        "explanation": "The and Nile are capitalized; river is a common noun."
+      },
+      {
+        "id": "q2-pq-pn-i05",
+        "category": "grammar_nouns",
+        "instruction": "Choose the sentence that capitalizes every proper noun correctly:",
+        "text": "Fix the capitals: my aunt laila visited egypt.",
+        "options": [
+          "My aunt Laila visited Egypt.",
+          "My aunt laila visited Egypt.",
+          "My Aunt Laila visited egypt."
+        ],
+        "answer": "My aunt Laila visited Egypt.",
+        "hint": "Capitalize My, Laila (person), and Egypt (country)!",
+        "explanation": "My, Laila, and Egypt all need capital letters."
+      },
+      {
+        "id": "q2-pq-pn-j01",
+        "category": "grammar_nouns",
+        "instruction": "Choose a proper noun for the common noun:",
+        "text": "Which word is a proper noun for \"a city\"?",
+        "options": [
+          "Hurghada",
+          "city",
+          "street",
+          "town"
+        ],
+        "answer": "Hurghada",
+        "hint": "A special city name starting with a capital letter!",
+        "explanation": "Hurghada is a proper noun for a city!"
+      },
+      {
+        "id": "q2-pq-pn-j02",
+        "category": "grammar_nouns",
+        "instruction": "Choose a proper noun for the common noun:",
+        "text": "Which word is a proper noun for \"a country\"?",
+        "options": [
+          "Egypt",
+          "country",
+          "map",
+          "land"
+        ],
+        "answer": "Egypt",
+        "hint": "A special country name starting with a capital letter!",
+        "explanation": "Egypt is a proper noun for a country!"
+      },
+      {
+        "id": "q2-pq-pn-k01",
+        "category": "grammar_nouns",
+        "instruction": "Choose the sentence that writes every proper noun correctly:",
+        "text": "Which sentence has proper nouns written with capital letters?",
+        "options": [
+          "Sara and Omar visited Hurghada in Egypt.",
+          "sara and Omar visited hurghada in Egypt.",
+          "Sara and omar visited Hurghada in egypt."
+        ],
+        "answer": "Sara and Omar visited Hurghada in Egypt.",
+        "hint": "Check Sara, Omar, Hurghada, and Egypt — all 4 need capital letters!",
+        "explanation": "All proper nouns (Sara, Omar, Hurghada, Egypt) start with capital letters!"
+      }
+    ]
+  }
+}

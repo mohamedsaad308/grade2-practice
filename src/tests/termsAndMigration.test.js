@@ -60,8 +60,10 @@ import FlashcardLesson, { tokenizeExampleSentence } from '../views/FlashcardLess
 import SessionSummary from '../views/SessionSummary.jsx';
 import ParentDashboard from '../views/ParentDashboard.jsx';
 import revisionSheetData from '../terms/q2/subjects/english/content/revision_sheet.json';
+import practiceQuestionsData from '../terms/q2/subjects/english/content/practice_questions.json';
 import {
   selectRevisionSheetQuizQuestions,
+  selectPracticeQuestionsQuizQuestions,
   selectPracticeCategoryQuestions
 } from '../terms/q2/subjects/english/index.js';
 import germanWeek1Data from '../terms/q2/subjects/german/content/week1.json';
@@ -115,9 +117,9 @@ describe('School Term Registry, Routes, Migration & UI Isolation', () => {
     ]);
     expect(q2Subjects.map((s) => s.icon)).toEqual(['📚', '🔢', '🔬', '🌍', '🇩🇪', '📖']);
 
-    // English is active with Q2 Revision Sheet only (4 worksheets + 1 final quiz = 5 topics)
+    // English is active with Q2 Revision Sheet (5 topics) + Q2 Practice Questions (7 topics) = 12 topics
     expect(isSubjectActive(q2Subjects[0])).toBe(true);
-    expect(q2Subjects[0].topics.length).toBe(5);
+    expect(q2Subjects[0].topics.length).toBe(12);
 
     // Math is active with Operations Revision (4 topics) + Measuring Revision (4 topics)
     expect(isSubjectActive(q2Subjects[1])).toBe(true);
@@ -421,27 +423,55 @@ describe('School Term Registry, Routes, Migration & UI Isolation', () => {
     expect(parentHtml).toContain('8');
   });
 
-  it('9. Q2 English has only Q2 Revision Sheet (5 topics) without Week 1 materials and renders SessionSummary cleanly', () => {
+  it('9. Q2 English opens a two-section picker (Q2 Revision Sheet & Q2 Practice Questions) without showing all cards at once and renders inside selected section cleanly', () => {
     const q2English = getSubjectByTermAndId('q2', 'english');
     expect(isSubjectActive(q2English)).toBe(true);
-    expect(q2English.topics.length).toBe(5);
+    expect(q2English.sectionPicker).toBe(true);
+    expect(q2English.topics.length).toBe(12);
 
     const sampled = selectRevisionSheetQuizQuestions(revisionSheetData.quiz, null, 'q2');
     expect(sampled.length).toBe(10);
 
     const clean = (html) => html.replace(/<!-- -->/g, '');
     const q2Term = getTermById('q2');
-    const topicsHtml = clean(renderToString(
+
+    // Initial view: ONLY shows the 2 sections so the kid picks one (not all 12 topic cards!)
+    const sectionPickerHtml = clean(renderToString(
       React.createElement(SubjectTopicsView, {
         player: { name: 'Maya', avatar: 'fox', stars: 0 },
         term: q2Term,
         subject: q2English
       })
     ));
-    expect(topicsHtml).toContain('Q2 Revision Sheet');
-    expect(topicsHtml).not.toContain('Week 1');
-    expect(topicsHtml).not.toContain('Worksheet 1: Blends &amp; Spelling');
-    expect(topicsHtml).not.toContain('Week 1 Final Quiz');
+    expect(sectionPickerHtml).toContain('Choose a Section');
+    expect(sectionPickerHtml).toContain('Q2 Revision Sheet');
+    expect(sectionPickerHtml).toContain('Q2 Practice Questions');
+    expect(sectionPickerHtml).toContain('Open Section');
+    expect(sectionPickerHtml).not.toContain('Worksheet 1: Choose the Correct Verb Agreement');
+    expect(sectionPickerHtml).not.toContain('Part 1: Spelling (k, ck, Blends &amp; Clues)');
+
+    // Route parsing supports ?section=...
+    expect(resolveRoute('#/q2/english?section=q2_practice_questions')).toEqual({
+      view: 'subject',
+      termId: 'q2',
+      subjectId: 'english',
+      section: 'q2_practice_questions',
+      redirectTo: null
+    });
+
+    // Inside Q2 Practice Questions section: shows ONLY Part 1-5 + Final Quiz, plus back to all sections button
+    const practiceSectionHtml = clean(renderToString(
+      React.createElement(SubjectTopicsView, {
+        player: { name: 'Maya', avatar: 'fox', stars: 0 },
+        term: q2Term,
+        subject: q2English,
+        initialSectionKey: 'q2_practice_questions'
+      })
+    ));
+    expect(practiceSectionHtml).toContain('All English Sections');
+    expect(practiceSectionHtml).toContain('Part 1: Spelling (k, ck, Blends &amp; Clues)');
+    expect(practiceSectionHtml).toContain('Q2 Practice Questions Final Quiz');
+    expect(practiceSectionHtml).not.toContain('Worksheet 1: Choose the Correct Verb Agreement');
 
     expect(getTopicByTermSubjectAndId('q2', 'english', 'w1_practice_phonics')).toBeNull();
     expect(getTopicByTermSubjectAndId('q2', 'english', 'w1_final_quiz')).toBeNull();
@@ -636,6 +666,16 @@ describe('School Term Registry, Routes, Migration & UI Isolation', () => {
       // Every Q2 English Revision Sheet question, options, hint, and explanation
       revisionSheetData.quiz.questions.forEach((q) => {
         if (q.instruction) assertAudioClipExists(q.instruction.replace(/[:]+$/, ''));
+        assertAudioClipExists(q.text);
+        q.options.forEach((opt) => assertAudioClipExists(opt));
+        if (q.hint) assertAudioClipExists(q.hint);
+        if (q.explanation) assertAudioClipExists(q.explanation);
+      });
+
+      // Every Q2 English Practice Questions item (instruction, speechText/text, options, hint, explanation)
+      practiceQuestionsData.quiz.questions.forEach((q) => {
+        if (q.instruction) assertAudioClipExists(q.instruction.replace(/[:]+$/, ''));
+        if (q.speechText) assertAudioClipExists(q.speechText);
         assertAudioClipExists(q.text);
         q.options.forEach((opt) => assertAudioClipExists(opt));
         if (q.hint) assertAudioClipExists(q.hint);
@@ -1384,13 +1424,14 @@ describe('School Term Registry, Routes, Migration & UI Isolation', () => {
       expect(sampledQuiz.filter((q) => q.category === cat).length).toBeGreaterThanOrEqual(2);
     });
 
-    // Render Q2 English Topics screen & verify Q2 Revision Sheet section appears
+    // Render Q2 English Topics screen inside Q2 Revision Sheet section & verify worksheets appear
     const q2Term = getTermById('q2');
     const topicsHtml = clean(renderToString(
       React.createElement(SubjectTopicsView, {
         player: { name: 'Maya', avatar: 'fox', stars: 0 },
         term: q2Term,
-        subject: q2English
+        subject: q2English,
+        initialSectionKey: 'q2_revision_sheet'
       })
     ));
     expect(topicsHtml).toContain('Q2 Revision Sheet');
@@ -1399,5 +1440,75 @@ describe('School Term Registry, Routes, Migration & UI Isolation', () => {
     expect(topicsHtml).toContain('Worksheet 3: Vocabulary Fill in the Blanks');
     expect(topicsHtml).toContain('Worksheet 4: Person, Place, Thing, or Animal Nouns');
     expect(topicsHtml).toContain('Q2 Revision Sheet Final Quiz');
+  });
+
+  it('20. Q2 English Practice Questions validates all 173 questions across 6 parts (Spelling, Phonics, Vocab Sets 1-3, Strategy, Grammar) & Final Quiz', () => {
+    const q2English = getSubjectByTermAndId('q2', 'english');
+    expect(practiceQuestionsData.weekId).toBe('q2_practice_questions');
+    expect(practiceQuestionsData.weekTitle).toBe('Q2 Practice Questions');
+    expect(practiceQuestionsData.practices.length).toBe(6);
+    expect(practiceQuestionsData.quiz.questions.length).toBe(173);
+
+    const seenIds = new Set();
+    practiceQuestionsData.quiz.questions.forEach((q) => {
+      expect(seenIds.has(q.id)).toBe(false);
+      seenIds.add(q.id);
+      expect(q.options.length).toBeGreaterThanOrEqual(2);
+      expect(q.options.length).toBeLessThanOrEqual(4);
+      expect(new Set(q.options).size).toBe(q.options.length);
+      expect(q.options).toContain(q.answer);
+    });
+
+    // Validate each of the 6 practice categories samples 10 valid questions & renders cleanly
+    practiceQuestionsData.practices.forEach((practice) => {
+      const picked = selectPracticeCategoryQuestions(practiceQuestionsData.quiz, practice, null, 'q2');
+      expect(picked.length).toBe(10);
+      picked.forEach((q) => {
+        expect(q.category).toBe(practice.category);
+        const html = renderToString(
+          React.createElement(QuestionDispatcher, {
+            question: q,
+            onSubmit: () => {},
+            disabled: false,
+            soundEnabled: false
+          })
+        );
+        expect(html.length).toBeGreaterThan(40);
+      });
+    });
+
+    // Final Quiz draws >= 1 from each of the 6 categories (10 questions total)
+    const sampledQuiz = selectPracticeQuestionsQuizQuestions(practiceQuestionsData.quiz, null, 'q2');
+    expect(sampledQuiz.length).toBe(10);
+    [
+      'spelling',
+      'phonics',
+      'vocab_sets_1_2',
+      'vocab_3_and_strategy',
+      'grammar_sv',
+      'grammar_nouns'
+    ].forEach((cat) => {
+      expect(sampledQuiz.filter((q) => q.category === cat).length).toBeGreaterThanOrEqual(1);
+    });
+
+    // Render Q2 Practice Questions section directly & verify all 6 parts + Final Quiz appear
+    const clean = (html) => html.replace(/<!-- -->/g, '');
+    const q2Term = getTermById('q2');
+    const sectionHtml = clean(renderToString(
+      React.createElement(SubjectTopicsView, {
+        player: { name: 'Maya', avatar: 'fox', stars: 0 },
+        term: q2Term,
+        subject: q2English,
+        initialSectionKey: 'q2_practice_questions'
+      })
+    ));
+    expect(sectionHtml).toContain('Q2 Practice Questions');
+    expect(sectionHtml).toContain('Part 1: Spelling');
+    expect(sectionHtml).toContain('Part 2: Phonics');
+    expect(sectionHtml).toContain('Part 3A: Vocabulary Sets 1 &amp; 2');
+    expect(sectionHtml).toContain('Parts 3B &amp; 4: Vocab Set 3, Context Clues &amp; Multiple-Meaning');
+    expect(sectionHtml).toContain('Part 5A: Grammar — Subject-Verb Agreement');
+    expect(sectionHtml).toContain('Part 5B: Grammar — Nouns &amp; Proper Nouns');
+    expect(sectionHtml).toContain('Q2 Practice Questions Final Quiz');
   });
 });

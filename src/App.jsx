@@ -164,7 +164,12 @@ export default function App() {
           onExit={(exitTermId, exitSubjectId) => {
             setMissedPracticeQuestions(null);
             refreshPlayerData();
-            navigate(getExitRoute(exitTermId || term.id, exitSubjectId || subject.id));
+            const targetSubj = getSubjectByTermAndId(exitTermId || term.id, exitSubjectId || subject.id);
+            if (targetSubj?.sectionPicker && topic?.weekId) {
+              navigate(buildSubjectRoute(exitTermId || term.id, exitSubjectId || subject.id, topic.weekId));
+            } else {
+              navigate(getExitRoute(exitTermId || term.id, exitSubjectId || subject.id));
+            }
           }}
         />
       );
@@ -190,6 +195,10 @@ export default function App() {
         player={currentPlayer}
         term={term}
         subject={subject}
+        initialSectionKey={route.section || null}
+        onSelectSection={(sectionKey) => {
+          navigate(buildSubjectRoute(term?.id || route.termId, subject?.id || route.subjectId, sectionKey));
+        }}
         onBackToTerm={(targetTermId) => navigate(buildHomeRoute(targetTermId))}
         onStartTopic={handleStartTopic}
         soundEnabled={settings.soundEnabled}
@@ -226,7 +235,14 @@ export default function App() {
           );
         }}
         onBackToSubject={(sumTermId, sumSubjectId) => {
-          navigate(getExitRoute(sumTermId || summaryData.termId || 'q1', sumSubjectId || summaryData.subject?.id));
+          const targetTermId = sumTermId || summaryData.termId || 'q1';
+          const targetSubjectId = sumSubjectId || summaryData.subject?.id;
+          const targetSubj = getSubjectByTermAndId(targetTermId, targetSubjectId);
+          if (targetSubj?.sectionPicker && summaryData.topic?.weekId) {
+            navigate(buildSubjectRoute(targetTermId, targetSubjectId, summaryData.topic.weekId));
+          } else {
+            navigate(getExitRoute(targetTermId, targetSubjectId));
+          }
         }}
         onBackToHome={(sumTermId) => {
           navigate(buildHomeRoute(sumTermId || summaryData.termId || currentPlayer?.lastTerm || DEFAULT_TERM_ID));
