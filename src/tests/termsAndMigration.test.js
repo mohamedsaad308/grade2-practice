@@ -60,7 +60,12 @@ import FlashcardLesson, { tokenizeExampleSentence } from '../views/FlashcardLess
 import SessionSummary from '../views/SessionSummary.jsx';
 import ParentDashboard from '../views/ParentDashboard.jsx';
 import week1Data from '../terms/q2/subjects/english/content/week1.json';
-import { selectWeekQuizQuestions, selectPracticeCategoryQuestions } from '../terms/q2/subjects/english/index.js';
+import revisionSheetData from '../terms/q2/subjects/english/content/revision_sheet.json';
+import {
+  selectWeekQuizQuestions,
+  selectRevisionSheetQuizQuestions,
+  selectPracticeCategoryQuestions
+} from '../terms/q2/subjects/english/index.js';
 import germanWeek1Data from '../terms/q2/subjects/german/content/week1.json';
 import {
   selectWeekQuizQuestions as selectGermanWeekQuizQuestions,
@@ -112,9 +117,9 @@ describe('School Term Registry, Routes, Migration & UI Isolation', () => {
     ]);
     expect(q2Subjects.map((s) => s.icon)).toEqual(['📚', '🔢', '🔬', '🌍', '🇩🇪', '📖']);
 
-    // English is active with Week 1 worksheet practices and final quiz (4 practices + 1 final quiz)
+    // English is active with Week 1 (5 topics) + Q2 Revision Sheet (5 topics)
     expect(isSubjectActive(q2Subjects[0])).toBe(true);
-    expect(q2Subjects[0].topics.length).toBe(5);
+    expect(q2Subjects[0].topics.length).toBe(10);
 
     // Math is active with Operations Revision (4 topics) + Measuring Revision (4 topics)
     expect(isSubjectActive(q2Subjects[1])).toBe(true);
@@ -421,7 +426,7 @@ describe('School Term Registry, Routes, Migration & UI Isolation', () => {
   it('9. Q2 English Week 1 validates 4 worksheet practices and 142-question bank without lessons (sampling 10 with >=2 per category)', () => {
     const q2English = getSubjectByTermAndId('q2', 'english');
     expect(isSubjectActive(q2English)).toBe(true);
-    expect(q2English.topics.length).toBe(5);
+    expect(q2English.topics.length).toBe(10);
     expect(week1Data.lessons).toBeUndefined();
     expect(week1Data.practices.length).toBe(4);
     expect(week1Data.quiz.questions.length).toBe(142);
@@ -716,6 +721,15 @@ describe('School Term Registry, Routes, Migration & UI Isolation', () => {
         (q.passage?.sentences || []).forEach((s) => assertAudioClipExists(s));
         assertAudioClipExists(q.text);
         q.options.forEach((opt) => assertAudioClipExists(opt));
+        if (q.explanation) assertAudioClipExists(q.explanation);
+      });
+
+      // Every Q2 English Revision Sheet question, options, hint, and explanation
+      revisionSheetData.quiz.questions.forEach((q) => {
+        if (q.instruction) assertAudioClipExists(q.instruction.replace(/[:]+$/, ''));
+        assertAudioClipExists(q.text);
+        q.options.forEach((opt) => assertAudioClipExists(opt));
+        if (q.hint) assertAudioClipExists(q.hint);
         if (q.explanation) assertAudioClipExists(q.explanation);
       });
 
@@ -1408,5 +1422,73 @@ describe('School Term Registry, Routes, Migration & UI Isolation', () => {
     expect(topicsHtml).toContain('Practice 2: 📐 Measuring with Rulers');
     expect(topicsHtml).toContain('Practice 3: ⚖️ Comparing Lengths &amp; Heights');
     expect(topicsHtml).toContain('Revision Final Quiz: Measuring Master Challenge');
+  });
+
+  it('19. Q2 English Revision Sheet validates all 33 questions across 4 parts (Verb Agreement, Proper Nouns, Vocabulary Blanks, Identifying Nouns) and Final Quiz', () => {
+    const q2English = getSubjectByTermAndId('q2', 'english');
+    expect(revisionSheetData.weekId).toBe('q2_revision_sheet');
+    expect(revisionSheetData.weekTitle).toBe('Q2 Revision Sheet');
+    expect(revisionSheetData.practices.length).toBe(4);
+    expect(revisionSheetData.quiz.questions.length).toBe(33);
+
+    const clean = (html) => html.replace(/<!-- -->/g, '');
+
+    // Validate all 33 questions have unique IDs, 3-4 unique options, and exact answer inside options
+    const seenIds = new Set();
+    revisionSheetData.quiz.questions.forEach((q) => {
+      expect(seenIds.has(q.id)).toBe(false);
+      seenIds.add(q.id);
+      expect(q.options.length).toBeGreaterThanOrEqual(3);
+      expect(q.options.length).toBeLessThanOrEqual(4);
+      expect(new Set(q.options).size).toBe(q.options.length);
+      expect(q.options).toContain(q.answer);
+    });
+
+    // Validate Practice sampling returns all questions per category cleanly
+    const expectedCounts = {
+      verb_agreement: 9,
+      proper_nouns: 5,
+      fill_blanks: 10,
+      noun_types: 9
+    };
+    revisionSheetData.practices.forEach((practice) => {
+      const picked = selectPracticeCategoryQuestions(revisionSheetData.quiz, practice, null, 'q2');
+      expect(picked.length).toBe(expectedCounts[practice.category]);
+      picked.forEach((q) => {
+        expect(q.category).toBe(practice.category);
+        const html = renderToString(
+          React.createElement(QuestionDispatcher, {
+            question: q,
+            onSubmit: () => {},
+            disabled: false,
+            soundEnabled: false
+          })
+        );
+        expect(html.length).toBeGreaterThan(40);
+      });
+    });
+
+    // Stratified 10-question final quiz guarantees >= 2 from each of 4 categories
+    const sampledQuiz = selectRevisionSheetQuizQuestions(revisionSheetData.quiz, null, 'q2');
+    expect(sampledQuiz.length).toBe(10);
+    ['verb_agreement', 'proper_nouns', 'fill_blanks', 'noun_types'].forEach((cat) => {
+      expect(sampledQuiz.filter((q) => q.category === cat).length).toBeGreaterThanOrEqual(2);
+    });
+
+    // Render Q2 English Topics screen & verify Q2 Revision Sheet section appears
+    const q2Term = getTermById('q2');
+    const topicsHtml = clean(renderToString(
+      React.createElement(SubjectTopicsView, {
+        player: { name: 'Maya', avatar: 'fox', stars: 0 },
+        term: q2Term,
+        subject: q2English
+      })
+    ));
+    expect(topicsHtml).toContain('Q2 Revision Sheet');
+    expect(topicsHtml).toContain('Worksheet 1: Choose the Correct Verb Agreement');
+    expect(topicsHtml).toContain('Worksheet 2: Find the Proper Noun');
+    expect(topicsHtml).toContain('Worksheet 3: Vocabulary Fill in the Blanks');
+    expect(topicsHtml).toContain('Worksheet 4: Person, Place, Thing, or Animal Nouns');
+    expect(topicsHtml).toContain('Q2 Revision Sheet Final Quiz');
   });
 });

@@ -1,0 +1,386 @@
+{
+  "weekId": "q2_revision_sheet",
+  "weekTitle": "Q2 Revision Sheet",
+  "weekSubtitle": "2nd Quarter Exam Revision Sheet 2026-2027 — Verb Agreement, Proper Nouns, Vocabulary & Nouns",
+  "practices": [
+    {
+      "id": "q2_rev_practice_verb_agreement",
+      "category": "verb_agreement",
+      "practiceLabel": "Revision Sheet • Part 1",
+      "title": "Worksheet 1: Choose the Correct Verb Agreement",
+      "icon": "✍️",
+      "description": "Practice all 9 verb agreement sentences from the Q2 Exam Revision Sheet!",
+      "hint": "Remember: He, She, It (one person or animal) → add -s or -es! I, You, We, They → no -s!",
+      "questionCount": 9
+    },
+    {
+      "id": "q2_rev_practice_proper_nouns",
+      "category": "proper_nouns",
+      "practiceLabel": "Revision Sheet • Part 2",
+      "title": "Worksheet 2: Find the Proper Noun",
+      "icon": "🏷️",
+      "description": "Identify the special capitalized proper noun in all 5 sentences from the Q2 Exam Revision Sheet!",
+      "hint": "A proper noun names a special person or place and ALWAYS starts with a capital letter!",
+      "questionCount": 5
+    },
+    {
+      "id": "q2_rev_practice_fill_blanks",
+      "category": "fill_blanks",
+      "practiceLabel": "Revision Sheet • Part 3",
+      "title": "Worksheet 3: Vocabulary Fill in the Blanks",
+      "icon": "🧩",
+      "description": "Complete all 10 sentences using the Revision Sheet word bank (eagerly, steaming, sense, disturb, musical, greedy, invited, agency, plead, clue)!",
+      "hint": "Read the whole sentence carefully and pick the vocabulary word that makes complete sense!",
+      "questionCount": 10
+    },
+    {
+      "id": "q2_rev_practice_noun_types",
+      "category": "noun_types",
+      "practiceLabel": "Revision Sheet • Part 4",
+      "title": "Worksheet 4: Person, Place, Thing, or Animal Nouns",
+      "icon": "🔍",
+      "description": "Find the noun that names a person, place, thing, or animal in all 9 sentences from the Q2 Exam Revision Sheet!",
+      "hint": "Check what the clue asks for: person (who), place (where), animal (creature), or thing (object)!",
+      "questionCount": 9
+    }
+  ],
+  "quiz": {
+    "id": "q2_rev_sheet_final_quiz",
+    "title": "Q2 Revision Sheet Final Quiz",
+    "icon": "🏆",
+    "description": "Test yourself on 10 mixed questions across all 4 parts of the 2nd Quarter Exam Revision Sheet!",
+    "hint": "Check verb agreement (-s vs base verb), proper nouns (capital names), word meanings, and noun types!",
+    "questions": [
+      {
+        "id": "q2-eng-rev-va-01",
+        "category": "verb_agreement",
+        "instruction": "Choose the correct verb agreement:",
+        "text": "I ___ my teeth twice a day.",
+        "options": ["brush", "brushes", "brushing"],
+        "answer": "brush",
+        "hint": "With 'I', use the base verb without -s.",
+        "explanation": "I, You, We, They → no -s: I brush my teeth twice a day."
+      },
+      {
+        "id": "q2-eng-rev-va-02",
+        "category": "verb_agreement",
+        "instruction": "Choose the correct verb agreement:",
+        "text": "The dog ___ loudly.",
+        "options": ["barks", "bark", "barking"],
+        "answer": "barks",
+        "hint": "The dog is ONE animal (it).",
+        "explanation": "Singular subject (The dog) → add -s: The dog barks loudly."
+      },
+      {
+        "id": "q2-eng-rev-va-03",
+        "category": "verb_agreement",
+        "instruction": "Choose the correct verb agreement:",
+        "text": "You ___ up early on Sundays.",
+        "options": ["wake", "wakes", "waking"],
+        "answer": "wake",
+        "hint": "With 'You', do not add -s to the verb.",
+        "explanation": "I, You, We, They → no -s: You wake up early on Sundays."
+      },
+      {
+        "id": "q2-eng-rev-va-04",
+        "category": "verb_agreement",
+        "instruction": "Choose the correct verb agreement:",
+        "text": "Omar ___ hard for his exams.",
+        "options": ["studies", "study", "studying"],
+        "answer": "studies",
+        "hint": "Omar is ONE person (he). Study changes y to ies.",
+        "explanation": "Singular subject (Omar) → change y to -ies: Omar studies hard for his exams."
+      },
+      {
+        "id": "q2-eng-rev-va-05",
+        "category": "verb_agreement",
+        "instruction": "Choose the correct verb agreement:",
+        "text": "My mom ___ a delicious dinner.",
+        "options": ["cooks", "cook", "cooking"],
+        "answer": "cooks",
+        "hint": "My mom is ONE person (she).",
+        "explanation": "Singular subject (My mom) → add -s: My mom cooks a delicious dinner."
+      },
+      {
+        "id": "q2-eng-rev-va-06",
+        "category": "verb_agreement",
+        "instruction": "Choose the correct verb agreement:",
+        "text": "Laila ___ beautiful pictures.",
+        "options": ["draws", "draw", "drawing"],
+        "answer": "draws",
+        "hint": "Laila is ONE girl (she).",
+        "explanation": "Singular subject (Laila) → add -s: Laila draws beautiful pictures."
+      },
+      {
+        "id": "q2-eng-rev-va-07",
+        "category": "verb_agreement",
+        "instruction": "Choose the correct verb agreement:",
+        "text": "Tarek ___ water after running.",
+        "options": ["drinks", "drink", "drinking"],
+        "answer": "drinks",
+        "hint": "Tarek is ONE boy (he).",
+        "explanation": "Singular subject (Tarek) → add -s: Tarek drinks water after running."
+      },
+      {
+        "id": "q2-eng-rev-va-08",
+        "category": "verb_agreement",
+        "instruction": "Choose the correct verb agreement:",
+        "text": "A fish ___ in the sea.",
+        "options": ["swims", "swim", "swimming"],
+        "answer": "swims",
+        "hint": "A fish is ONE animal (it).",
+        "explanation": "Singular subject (A fish) → add -s: A fish swims in the sea."
+      },
+      {
+        "id": "q2-eng-rev-va-09",
+        "category": "verb_agreement",
+        "instruction": "Choose the correct verb agreement:",
+        "text": "He ___ his room every weekend.",
+        "options": ["cleans", "clean", "cleaning"],
+        "answer": "cleans",
+        "hint": "He, She, It — the -s must fit!",
+        "explanation": "With 'He', add -s: He cleans his room every weekend."
+      },
+      {
+        "id": "q2-eng-rev-pn-01",
+        "category": "proper_nouns",
+        "instruction": "Find the proper noun in the sentence:",
+        "text": "Kareem drinks milk every morning.",
+        "options": ["Kareem", "milk", "morning", "drinks"],
+        "answer": "Kareem",
+        "hint": "Look for the special name of a person starting with a capital letter.",
+        "explanation": "Kareem is a proper noun because it names a specific person."
+      },
+      {
+        "id": "q2-eng-rev-pn-02",
+        "category": "proper_nouns",
+        "instruction": "Find the proper noun in the sentence:",
+        "text": "We went to Aswan by train.",
+        "options": ["Aswan", "train", "went", "by"],
+        "answer": "Aswan",
+        "hint": "Look for the special name of a city starting with a capital letter.",
+        "explanation": "Aswan is a proper noun because it names a specific city."
+      },
+      {
+        "id": "q2-eng-rev-pn-03",
+        "category": "proper_nouns",
+        "instruction": "Find the proper noun in the sentence:",
+        "text": "Salma plays the piano well.",
+        "options": ["Salma", "piano", "plays", "well"],
+        "answer": "Salma",
+        "hint": "Look for the special name of a person starting with a capital letter.",
+        "explanation": "Salma is a proper noun because it names a specific person."
+      },
+      {
+        "id": "q2-eng-rev-pn-04",
+        "category": "proper_nouns",
+        "instruction": "Find the proper noun in the sentence:",
+        "text": "My grandparents live in Jordan.",
+        "options": ["Jordan", "grandparents", "live", "in"],
+        "answer": "Jordan",
+        "hint": "Look for the special name of a country starting with a capital letter.",
+        "explanation": "Jordan is a proper noun because it names a specific country."
+      },
+      {
+        "id": "q2-eng-rev-pn-05",
+        "category": "proper_nouns",
+        "instruction": "Find the proper noun in the sentence:",
+        "text": "Hassan visits the zoo on weekends.",
+        "options": ["Hassan", "zoo", "weekends", "visits"],
+        "answer": "Hassan",
+        "hint": "Look for the special name of a person starting with a capital letter.",
+        "explanation": "Hassan is a proper noun because it names a specific person."
+      },
+      {
+        "id": "q2-eng-rev-fb-01",
+        "category": "fill_blanks",
+        "instruction": "Fill in the blank to complete the sentence:",
+        "text": "The children waited ___ to open their birthday presents.",
+        "options": ["eagerly", "greedy", "musical", "steaming"],
+        "answer": "eagerly",
+        "hint": "Which word means excitedly waiting?",
+        "explanation": "eagerly means with excitement: The children waited eagerly to open their presents."
+      },
+      {
+        "id": "q2-eng-rev-fb-02",
+        "category": "fill_blanks",
+        "instruction": "Fill in the blank to complete the sentence:",
+        "text": "My mom served a bowl of ___ hot soup for dinner.",
+        "options": ["steaming", "greedy", "musical", "eagerly"],
+        "answer": "steaming",
+        "hint": "Hot soup gives off warm steam!",
+        "explanation": "steaming means very hot with steam rising: steaming hot soup."
+      },
+      {
+        "id": "q2-eng-rev-fb-03",
+        "category": "fill_blanks",
+        "instruction": "Fill in the blank to complete the sentence:",
+        "text": "The story makes ___, so it is easy to understand.",
+        "options": ["sense", "clue", "agency", "plead"],
+        "answer": "sense",
+        "hint": "When something is easy to understand, it makes...",
+        "explanation": "makes sense means it is clear and easy to understand."
+      },
+      {
+        "id": "q2-eng-rev-fb-04",
+        "category": "fill_blanks",
+        "instruction": "Fill in the blank to complete the sentence:",
+        "text": "Please put a sign on the door so nobody will ___ the sleeping baby.",
+        "options": ["disturb", "plead", "invited", "sense"],
+        "answer": "disturb",
+        "hint": "Which word means to bother or wake someone up?",
+        "explanation": "disturb means to bother or interrupt someone resting."
+      },
+      {
+        "id": "q2-eng-rev-fb-05",
+        "category": "fill_blanks",
+        "instruction": "Fill in the blank to complete the sentence:",
+        "text": "Layla has a ___ show and she can play three instruments.",
+        "options": ["musical", "steaming", "greedy", "eagerly"],
+        "answer": "musical",
+        "hint": "Instruments make music, so it is a ___ show!",
+        "explanation": "musical relates to music and playing instruments."
+      },
+      {
+        "id": "q2-eng-rev-fb-06",
+        "category": "fill_blanks",
+        "instruction": "Fill in the blank to complete the sentence:",
+        "text": "The ___ boy ate the entire box of chocolates without sharing with his sister.",
+        "options": ["greedy", "musical", "steaming", "eagerly"],
+        "answer": "greedy",
+        "hint": "Taking everything without sharing is being...",
+        "explanation": "greedy means wanting everything for yourself without sharing."
+      },
+      {
+        "id": "q2-eng-rev-fb-07",
+        "category": "fill_blanks",
+        "instruction": "Fill in the blank to complete the sentence:",
+        "text": "Sarah ___ all of her classmates to her graduation party.",
+        "options": ["invited", "disturb", "plead", "eagerly"],
+        "answer": "invited",
+        "hint": "You ask friends to come to a party!",
+        "explanation": "invited means asked friends to come to an event or party."
+      },
+      {
+        "id": "q2-eng-rev-fb-08",
+        "category": "fill_blanks",
+        "instruction": "Fill in the blank to complete the sentence:",
+        "text": "We booked our summer vacation flights through a local travel ___.",
+        "options": ["agency", "clue", "sense", "musical"],
+        "answer": "agency",
+        "hint": "A business that helps people book trips is a travel ___.",
+        "explanation": "A travel agency is an office or business that helps book trips and flights."
+      },
+      {
+        "id": "q2-eng-rev-fb-09",
+        "category": "fill_blanks",
+        "instruction": "Fill in the blank to complete the sentence:",
+        "text": "The little boy began to ___ with his parents to let him stay up past his bedtime.",
+        "options": ["plead", "disturb", "invited", "sense"],
+        "answer": "plead",
+        "hint": "Which word means to beg politely or ask strongly?",
+        "explanation": "plead means to beg or ask strongly for something."
+      },
+      {
+        "id": "q2-eng-rev-fb-10",
+        "category": "fill_blanks",
+        "instruction": "Fill in the blank to complete the sentence:",
+        "text": "The detective found a muddy footprint that served as an important ___ to solve the mystery.",
+        "options": ["clue", "sense", "agency", "steaming"],
+        "answer": "clue",
+        "hint": "Detectives use hints called ___ to solve mysteries.",
+        "explanation": "A clue is a helpful piece of evidence that helps solve a mystery."
+      },
+      {
+        "id": "q2-eng-rev-nt-01",
+        "category": "noun_types",
+        "instruction": "Find the noun that is an animal:",
+        "text": "The cat sleeps on the sofa.",
+        "options": ["cat", "sofa", "sleeps", "the"],
+        "answer": "cat",
+        "hint": "Which word names an animal?",
+        "explanation": "cat is an animal! (sofa is a thing.)"
+      },
+      {
+        "id": "q2-eng-rev-nt-02",
+        "category": "noun_types",
+        "instruction": "Find the noun that is a person:",
+        "text": "My teacher writes on the board.",
+        "options": ["teacher", "board", "writes", "my"],
+        "answer": "teacher",
+        "hint": "Which word names a person?",
+        "explanation": "teacher is a person! (board is a thing.)"
+      },
+      {
+        "id": "q2-eng-rev-nt-03",
+        "category": "noun_types",
+        "instruction": "Find the noun that is a place:",
+        "text": "We are going to the park today.",
+        "options": ["park", "going", "today", "we"],
+        "answer": "park",
+        "hint": "Which word names a place you can visit?",
+        "explanation": "park is a place!"
+      },
+      {
+        "id": "q2-eng-rev-nt-04",
+        "category": "noun_types",
+        "instruction": "Find the noun that is a thing:",
+        "text": "She bought a new bicycle.",
+        "options": ["bicycle", "bought", "new", "she"],
+        "answer": "bicycle",
+        "hint": "Which word names a thing you can ride?",
+        "explanation": "bicycle is a thing!"
+      },
+      {
+        "id": "q2-eng-rev-nt-05",
+        "category": "noun_types",
+        "instruction": "Find the noun that is a place:",
+        "text": "The lion lives in the jungle.",
+        "options": ["jungle", "lion", "lives", "the"],
+        "answer": "jungle",
+        "hint": "Look for the place where the lion lives (not the animal itself).",
+        "explanation": "jungle is a place! (lion is an animal.)"
+      },
+      {
+        "id": "q2-eng-rev-nt-06",
+        "category": "noun_types",
+        "instruction": "Find the noun that is a thing:",
+        "text": "Ahmed plays with his toys.",
+        "options": ["toys", "Ahmed", "plays", "his"],
+        "answer": "toys",
+        "hint": "Look for the objects Ahmed plays with (not Ahmed himself).",
+        "explanation": "toys are things! (Ahmed is a person.)"
+      },
+      {
+        "id": "q2-eng-rev-nt-07",
+        "category": "noun_types",
+        "instruction": "Find the noun that is a thing:",
+        "text": "I left my bag on the table.",
+        "options": ["bag", "left", "my", "on"],
+        "answer": "bag",
+        "hint": "Which choice names a thing you carry?",
+        "explanation": "bag is a thing! (Note: table in this sentence is also a thing.)"
+      },
+      {
+        "id": "q2-eng-rev-nt-08",
+        "category": "noun_types",
+        "instruction": "Find the noun that is a place:",
+        "text": "They visited the hospital yesterday.",
+        "options": ["hospital", "visited", "yesterday", "they"],
+        "answer": "hospital",
+        "hint": "Which word names a building or place where doctors work?",
+        "explanation": "hospital is a place!"
+      },
+      {
+        "id": "q2-eng-rev-nt-09",
+        "category": "noun_types",
+        "instruction": "Find the noun that is an animal:",
+        "text": "A small bird is sitting on the tree.",
+        "options": ["bird", "tree", "small", "sitting"],
+        "answer": "bird",
+        "hint": "Look for the creature that can fly (not the tree).",
+        "explanation": "bird is an animal! (tree is a thing.)"
+      }
+    ]
+  }
+}

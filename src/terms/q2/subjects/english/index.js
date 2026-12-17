@@ -1,8 +1,10 @@
 import week1Data from './content/week1.json';
+import revisionSheetData from './content/revision_sheet.json';
 import { shuffle } from '../../../../utils/mathHelpers.js';
 import { getItemOutcomes, getCurrentPlayer } from '../../../../player/playerStorage.js';
 
 const QUIZ_CATEGORIES = ['phonics', 'vocabulary', 'nouns', 'agreement'];
+const REVISION_SHEET_CATEGORIES = ['verb_agreement', 'proper_nouns', 'fill_blanks', 'noun_types'];
 
 function sortByAdaptive(items, explicitPlayerId = null, termId = 'q2') {
   const playerId = explicitPlayerId || getCurrentPlayer()?.id;
@@ -53,18 +55,18 @@ export function selectPracticeCategoryQuestions(quizConfig, practiceConfig, expl
 }
 
 /**
- * Sample 10 random quiz questions with AT LEAST 2 from each of the 4 topics
- * (phonics, vocabulary, nouns, agreement), prioritizing missed/unseen items
- * inside ('q2', 'english') and shuffling both question order and option order.
+ * Sample 10 random quiz questions with AT LEAST 2 from each category,
+ * prioritizing missed/unseen items inside ('q2', 'english') and shuffling
+ * both question order and option order.
  */
-export function selectWeekQuizQuestions(quizConfig, explicitPlayerId = null, termId = 'q2') {
+function selectAdaptiveQuizQuestions(quizConfig, categories, explicitPlayerId = null, termId = 'q2') {
   const allQuestions = Array.isArray(quizConfig?.questions) ? quizConfig.questions : [];
 
   const chosen = [];
   const chosenIds = new Set();
 
-  // Guarantee at least 2 questions from each of the 4 categories
-  for (const cat of QUIZ_CATEGORIES) {
+  // Guarantee at least 2 questions from each category
+  for (const cat of categories) {
     const catPool = sortByAdaptive(
       allQuestions.filter((q) => q.category === cat),
       explicitPlayerId,
@@ -102,20 +104,28 @@ export function selectWeekQuizQuestions(quizConfig, explicitPlayerId = null, ter
   }));
 }
 
+export function selectWeekQuizQuestions(quizConfig, explicitPlayerId = null, termId = 'q2') {
+  return selectAdaptiveQuizQuestions(quizConfig, QUIZ_CATEGORIES, explicitPlayerId, termId);
+}
+
+export function selectRevisionSheetQuizQuestions(quizConfig, explicitPlayerId = null, termId = 'q2') {
+  return selectAdaptiveQuizQuestions(quizConfig, REVISION_SHEET_CATEGORIES, explicitPlayerId, termId);
+}
+
 /**
- * Helper to turn any structured week JSON file (like week1.json or future week2.json)
- * into clickable Q2 English worksheet practice & quiz topics.
+ * Helper to turn any structured week/revision JSON file into clickable Q2 English
+ * worksheet practice & quiz topics.
  */
-export function createWeekTopics(weekData) {
-  const weekId = weekData.weekId || 'week1';
-  const weekTitle = weekData.weekTitle || 'Week 1';
-  const weekSubtitle = weekData.weekSubtitle || '';
+function buildSectionTopics(sectionData, quizSelector, practiceLabelFallback = null) {
+  const weekId = sectionData.weekId || 'week1';
+  const weekTitle = sectionData.weekTitle || 'Week 1';
+  const weekSubtitle = sectionData.weekSubtitle || '';
 
   const topics = [];
 
-  if (weekData.quiz && Array.isArray(weekData.practices)) {
-    weekData.practices.forEach((practice) => {
-      const poolSize = (weekData.quiz.questions || []).filter(
+  if (sectionData.quiz && Array.isArray(sectionData.practices)) {
+    sectionData.practices.forEach((practice) => {
+      const poolSize = (sectionData.quiz.questions || []).filter(
         (q) => !practice.category || q.category === practice.category
       ).length;
       const sessionCount = Math.min(practice.questionCount || 10, poolSize || 10);
@@ -125,6 +135,9 @@ export function createWeekTopics(weekData) {
         weekTitle,
         weekSubtitle,
         mode: 'practice',
+        ...(practice.practiceLabel || practiceLabelFallback
+          ? { practiceLabel: practice.practiceLabel || practiceLabelFallback }
+          : {}),
         title: practice.title,
         icon: practice.icon || '✏️',
         description: practice.description,
@@ -134,14 +147,14 @@ export function createWeekTopics(weekData) {
         practiceData: practice,
         levels: [1],
         getQuestions(level = 1, playerId = null, termId = 'q2') {
-          return selectPracticeCategoryQuestions(weekData.quiz, practice, playerId, termId);
+          return selectPracticeCategoryQuestions(sectionData.quiz, practice, playerId, termId);
         }
       });
     });
   }
 
-  if (weekData.quiz) {
-    const quiz = weekData.quiz;
+  if (sectionData.quiz) {
+    const quiz = sectionData.quiz;
     topics.push({
       id: quiz.id,
       weekId,
@@ -156,7 +169,7 @@ export function createWeekTopics(weekData) {
       quizData: quiz,
       levels: [1],
       getQuestions(level = 1, playerId = null, termId = 'q2') {
-        return selectWeekQuizQuestions(quiz, playerId, termId);
+        return quizSelector(quiz, playerId, termId);
       }
     });
   }
@@ -164,10 +177,17 @@ export function createWeekTopics(weekData) {
   return topics;
 }
 
+export function createWeekTopics(weekData = week1Data) {
+  return buildSectionTopics(weekData, selectWeekQuizQuestions);
+}
+
+export function createRevisionSheetTopics(data = revisionSheetData) {
+  return buildSectionTopics(data, selectRevisionSheetQuizQuestions, 'Q2 Revision Sheet');
+}
+
 /**
  * Q2 English Subject
- * Adding Week 2 later: import week2Data from './content/week2.json'
- * and append ...createWeekTopics(week2Data) below.
+ * Active with Week 1 and Q2 Revision Sheet!
  */
 export default {
   id: 'english',
@@ -175,8 +195,9 @@ export default {
   icon: '📚',
   color: '#EC4899',
   lightColor: '#FDF2F8',
-  description: 'Week 1 worksheet practices and final quiz for Grade 2 superstars!',
+  description: 'Week 1 & Q2 Revision Sheet — Verb Agreement, Proper Nouns, Vocabulary & Identifying Nouns!',
   topics: [
-    ...createWeekTopics(week1Data)
+    ...createWeekTopics(week1Data),
+    ...createRevisionSheetTopics(revisionSheetData)
   ]
 };
