@@ -59,10 +59,8 @@ import SubjectTopicsView from '../views/SubjectTopicsView.jsx';
 import FlashcardLesson, { tokenizeExampleSentence } from '../views/FlashcardLesson.jsx';
 import SessionSummary from '../views/SessionSummary.jsx';
 import ParentDashboard from '../views/ParentDashboard.jsx';
-import week1Data from '../terms/q2/subjects/english/content/week1.json';
 import revisionSheetData from '../terms/q2/subjects/english/content/revision_sheet.json';
 import {
-  selectWeekQuizQuestions,
   selectRevisionSheetQuizQuestions,
   selectPracticeCategoryQuestions
 } from '../terms/q2/subjects/english/index.js';
@@ -117,9 +115,9 @@ describe('School Term Registry, Routes, Migration & UI Isolation', () => {
     ]);
     expect(q2Subjects.map((s) => s.icon)).toEqual(['📚', '🔢', '🔬', '🌍', '🇩🇪', '📖']);
 
-    // English is active with Week 1 (5 topics) + Q2 Revision Sheet (5 topics)
+    // English is active with Q2 Revision Sheet only (4 worksheets + 1 final quiz = 5 topics)
     expect(isSubjectActive(q2Subjects[0])).toBe(true);
-    expect(q2Subjects[0].topics.length).toBe(10);
+    expect(q2Subjects[0].topics.length).toBe(5);
 
     // Math is active with Operations Revision (4 topics) + Measuring Revision (4 topics)
     expect(isSubjectActive(q2Subjects[1])).toBe(true);
@@ -423,65 +421,14 @@ describe('School Term Registry, Routes, Migration & UI Isolation', () => {
     expect(parentHtml).toContain('8');
   });
 
-  it('9. Q2 English Week 1 validates 4 worksheet practices and 142-question bank without lessons (sampling 10 with >=2 per category)', () => {
+  it('9. Q2 English has only Q2 Revision Sheet (5 topics) without Week 1 materials and renders SessionSummary cleanly', () => {
     const q2English = getSubjectByTermAndId('q2', 'english');
     expect(isSubjectActive(q2English)).toBe(true);
-    expect(q2English.topics.length).toBe(10);
-    expect(week1Data.lessons).toBeUndefined();
-    expect(week1Data.practices.length).toBe(4);
-    expect(week1Data.quiz.questions.length).toBe(142);
+    expect(q2English.topics.length).toBe(5);
 
-    // Validate all 142 questions have 3-4 unique options and exact answer inside options
-    const seenIds = new Set();
-    week1Data.quiz.questions.forEach((q) => {
-      expect(seenIds.has(q.id)).toBe(false);
-      seenIds.add(q.id);
-      expect(q.options.length).toBeGreaterThanOrEqual(3);
-      expect(q.options.length).toBeLessThanOrEqual(4);
-      expect(new Set(q.options).size).toBe(q.options.length);
-      expect(q.options).toContain(q.answer);
-    });
-
-    // Validate Worksheet Practice sampling returns 10 questions strictly inside that category
-    week1Data.practices.forEach((practice) => {
-      const picked = selectPracticeCategoryQuestions(week1Data.quiz, practice, null, 'q2');
-      expect(picked.length).toBe(10);
-      picked.forEach((q) => expect(q.category).toBe(practice.category));
-    });
-
-    // Render Connect to Writing (Grammar 1.6.5) Zoo Passage question cleanly
-    const connectWritingQ = week1Data.quiz.questions.find((q) => q.id === 'q2-w1-sv-p5_1');
-    expect(connectWritingQ?.passage?.sentences?.length).toBe(6);
-    const passageHtml = renderToString(
-      React.createElement(QuestionDispatcher, {
-        question: { ...connectWritingQ, type: 'choice' },
-        onSubmit: () => {},
-        disabled: false,
-        soundEnabled: false
-      })
-    );
-    expect(passageHtml).toContain("Zoey&#x27;s Zoo Visit");
-    expect(passageHtml).toContain('Monkeys swing in the trees.');
-
-    // Validate stratified 10-question sampling guarantees >= 2 from each of 4 categories
-    const sampled = selectWeekQuizQuestions(week1Data.quiz, null, 'q2');
+    const sampled = selectRevisionSheetQuizQuestions(revisionSheetData.quiz, null, 'q2');
     expect(sampled.length).toBe(10);
-    ['phonics', 'vocabulary', 'nouns', 'agreement'].forEach((cat) => {
-      expect(sampled.filter((q) => q.category === cat).length).toBeGreaterThanOrEqual(2);
-    });
-    sampled.forEach((q) => {
-      const html = renderToString(
-        React.createElement(QuestionDispatcher, {
-          question: q,
-          onSubmit: () => {},
-          disabled: false,
-          soundEnabled: false
-        })
-      );
-      expect(html.length).toBeGreaterThan(40);
-    });
 
-    // Render Q2 English Topic list (Week 1) + FlashcardLesson + SessionSummary with "Practice the ones I missed"
     const clean = (html) => html.replace(/<!-- -->/g, '');
     const q2Term = getTermById('q2');
     const topicsHtml = clean(renderToString(
@@ -491,15 +438,16 @@ describe('School Term Registry, Routes, Migration & UI Isolation', () => {
         subject: q2English
       })
     ));
-    expect(topicsHtml).toContain('Week 1');
-    expect(topicsHtml).not.toContain('Lesson 1: Blends with L, R, S');
-    expect(topicsHtml).toContain('Worksheet 1: Blends &amp; Spelling');
-    expect(topicsHtml).toContain('Worksheet 4: Subject-Verb &amp; Writing');
-    expect(topicsHtml).toContain('Week 1 Final Quiz');
+    expect(topicsHtml).toContain('Q2 Revision Sheet');
+    expect(topicsHtml).not.toContain('Week 1');
+    expect(topicsHtml).not.toContain('Worksheet 1: Blends &amp; Spelling');
+    expect(topicsHtml).not.toContain('Week 1 Final Quiz');
 
-    expect(getTopicByTermSubjectAndId('q2', 'english', 'w1_lesson1_blends')).toBeNull();
+    expect(getTopicByTermSubjectAndId('q2', 'english', 'w1_practice_phonics')).toBeNull();
+    expect(getTopicByTermSubjectAndId('q2', 'english', 'w1_final_quiz')).toBeNull();
 
-    const quizTopic = getTopicByTermSubjectAndId('q2', 'english', 'w1_final_quiz');
+    const quizTopic = getTopicByTermSubjectAndId('q2', 'english', 'q2_rev_sheet_final_quiz');
+    expect(quizTopic).toBeTruthy();
     const summaryHtml = clean(renderToString(
       React.createElement(SessionSummary, {
         summaryData: {
@@ -684,45 +632,6 @@ describe('School Term Registry, Routes, Migration & UI Isolation', () => {
         expect(fs.existsSync(mp3Path), `Missing MP3 file on disk: ${rel}`).toBe(true);
         expect(fs.statSync(mp3Path).size).toBeGreaterThan(100);
       };
-
-      // Every Q2 English Week 1 worksheet/quiz question/passage/options
-      if (Array.isArray(week1Data.lessons)) {
-        week1Data.lessons.forEach((lesson) => {
-          lesson.cards.forEach((card) => {
-            assertAudioClipExists(card.word || card.frontTitle);
-            assertAudioClipExists(card.explanation);
-            assertAudioClipExists(card.example);
-            (card.examples || []).forEach((ex) => assertAudioClipExists(ex));
-          });
-          const act = lesson.activity;
-          if (act?.type === 'sort_buckets') {
-            act.items.forEach((it) => assertAudioClipExists(it.word));
-          } else if (act?.type === 'tap_plural') {
-            act.items.forEach((it) => {
-              assertAudioClipExists(`What is the plural of ${it.singular}?`);
-              it.options.forEach((opt) => assertAudioClipExists(opt));
-            });
-          } else if (act?.type === 'fix_sentence') {
-            act.items.forEach((it) => {
-              assertAudioClipExists(`Fix the sentence: ${it.wrongSentence}`);
-              it.options.forEach((opt) => assertAudioClipExists(opt));
-            });
-          } else if (act?.type === 'match_pairs') {
-            act.allPairs.forEach(([w, m]) => {
-              assertAudioClipExists(w);
-              assertAudioClipExists(m);
-            });
-          }
-        });
-      }
-      week1Data.quiz.questions.forEach((q) => {
-        if (q.instruction) assertAudioClipExists(q.instruction.replace(/[:]+$/, ''));
-        if (q.passage?.title) assertAudioClipExists(q.passage.title);
-        (q.passage?.sentences || []).forEach((s) => assertAudioClipExists(s));
-        assertAudioClipExists(q.text);
-        q.options.forEach((opt) => assertAudioClipExists(opt));
-        if (q.explanation) assertAudioClipExists(q.explanation);
-      });
 
       // Every Q2 English Revision Sheet question, options, hint, and explanation
       revisionSheetData.quiz.questions.forEach((q) => {

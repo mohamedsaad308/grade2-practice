@@ -1,9 +1,7 @@
-import week1Data from './content/week1.json';
 import revisionSheetData from './content/revision_sheet.json';
 import { shuffle } from '../../../../utils/mathHelpers.js';
 import { getItemOutcomes, getCurrentPlayer } from '../../../../player/playerStorage.js';
 
-const QUIZ_CATEGORIES = ['phonics', 'vocabulary', 'nouns', 'agreement'];
 const REVISION_SHEET_CATEGORIES = ['verb_agreement', 'proper_nouns', 'fill_blanks', 'noun_types'];
 
 function sortByAdaptive(items, explicitPlayerId = null, termId = 'q2') {
@@ -104,21 +102,17 @@ function selectAdaptiveQuizQuestions(quizConfig, categories, explicitPlayerId = 
   }));
 }
 
-export function selectWeekQuizQuestions(quizConfig, explicitPlayerId = null, termId = 'q2') {
-  return selectAdaptiveQuizQuestions(quizConfig, QUIZ_CATEGORIES, explicitPlayerId, termId);
-}
-
 export function selectRevisionSheetQuizQuestions(quizConfig, explicitPlayerId = null, termId = 'q2') {
   return selectAdaptiveQuizQuestions(quizConfig, REVISION_SHEET_CATEGORIES, explicitPlayerId, termId);
 }
 
 /**
- * Helper to turn any structured week/revision JSON file into clickable Q2 English
+ * Helper to turn structured revision JSON into clickable Q2 English
  * worksheet practice & quiz topics.
  */
 function buildSectionTopics(sectionData, quizSelector, practiceLabelFallback = null) {
-  const weekId = sectionData.weekId || 'week1';
-  const weekTitle = sectionData.weekTitle || 'Week 1';
+  const weekId = sectionData.weekId || 'q2_revision_sheet';
+  const weekTitle = sectionData.weekTitle || 'Q2 Revision Sheet';
   const weekSubtitle = sectionData.weekSubtitle || '';
 
   const topics = [];
@@ -177,17 +171,13 @@ function buildSectionTopics(sectionData, quizSelector, practiceLabelFallback = n
   return topics;
 }
 
-export function createWeekTopics(weekData = week1Data) {
-  return buildSectionTopics(weekData, selectWeekQuizQuestions);
-}
-
 export function createRevisionSheetTopics(data = revisionSheetData) {
   return buildSectionTopics(data, selectRevisionSheetQuizQuestions, 'Q2 Revision Sheet');
 }
 
 /**
  * Q2 English Subject
- * Active with Week 1 and Q2 Revision Sheet!
+ * Active with Q2 Revision Sheet!
  */
 export default {
   id: 'english',
@@ -195,9 +185,8 @@ export default {
   icon: '📚',
   color: '#EC4899',
   lightColor: '#FDF2F8',
-  description: 'Week 1 & Q2 Revision Sheet — Verb Agreement, Proper Nouns, Vocabulary & Identifying Nouns!',
+  description: 'Q2 Revision Sheet — Verb Agreement, Proper Nouns, Vocabulary & Identifying Nouns!',
   topics: [
-    ...createWeekTopics(week1Data),
     ...createRevisionSheetTopics(revisionSheetData)
   ]
 };
