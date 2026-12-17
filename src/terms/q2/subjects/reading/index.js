@@ -103,29 +103,14 @@ export function selectWeekQuizQuestions(quizConfig, explicitPlayerId = null, ter
 
 /**
  * Helper to turn structured Q2 Reading week JSON files into clickable
- * flashcard lessons, topic practices, and the week final quiz.
+ * topic practices and the week final quiz.
  */
 export function createWeekTopics(weekData) {
   const weekId = weekData.weekId || 'week1';
   const weekTitle = weekData.weekTitle || 'Week 1';
   const weekSubtitle = weekData.weekSubtitle || '';
 
-  const lessonTopics = (weekData.lessons || []).map((lesson) => ({
-    id: lesson.id,
-    weekId,
-    weekTitle,
-    weekSubtitle,
-    mode: 'lesson',
-    title: lesson.title,
-    icon: lesson.icon || '📖',
-    description: lesson.description,
-    hint: lesson.hint,
-    cardCount: (lesson.cards || []).length,
-    lessonData: lesson,
-    levels: [1]
-  }));
-
-  const topics = [...lessonTopics];
+  const topics = [];
 
   if (weekData.quiz && Array.isArray(weekData.practices)) {
     weekData.practices.forEach((practice) => {
@@ -189,7 +174,7 @@ export default {
   icon: '📖',
   color: '#8B5CF6',
   lightColor: '#F5F3FF',
-  description: 'Week 1: The Elements of Drama — Story vs. Play, 8 Elements, Scenes & Mini Script Detective!',
+  description: 'Week 1: The Elements of Drama — Practice Sets & Final Quiz!',
   topics: [
     ...createWeekTopics(week1Data)
   ]

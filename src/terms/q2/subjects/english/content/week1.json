@@ -2,839 +2,6 @@
   "weekId": "week1",
   "weekTitle": "Week 1",
   "weekSubtitle": "Blends, Power Words, Nouns & Subject-Verb Match",
-  "lessons": [
-    {
-      "id": "w1_lesson1_blends",
-      "title": "Lesson 1: Blends with L, R, S",
-      "icon": "🚂",
-      "description": "Learn 2- and 3-letter L, R, and S consonant blends, review spelling words, and play Sort it!",
-      "hint": "Say each blend sound quickly together like a train: s-p-ace → space!",
-      "cards": [
-        {
-          "id": "blend-intro",
-          "kind": "intro",
-          "frontTitle": "Blends with L, R, S",
-          "emoji": "🚂",
-          "frontHint": "Two or three consonants that work together",
-          "backTitle": "What is a Blend?",
-          "explanation": "A blend is two consonants together (like pl in plum) or three consonants together (like str in strap). Say each sound quickly like a train!",
-          "example": "Two letters blend in plum, and three letters blend in strap!",
-          "highlightWords": ["plum", "strap"]
-        },
-        {
-          "id": "blend-l-plum",
-          "kind": "blend",
-          "groupLabel": "2-Letter L Blend (pl)",
-          "emoji": "🍑",
-          "prefix": "",
-          "blend": "pl",
-          "suffix": "um",
-          "word": "plum",
-          "explanation": "Two consonants blend together (p + l → pl).",
-          "example": "I ate a sweet purple plum for a snack."
-        },
-        {
-          "id": "blend-l-globe",
-          "kind": "blend",
-          "groupLabel": "L Blend (gl)",
-          "emoji": "🌍",
-          "prefix": "",
-          "blend": "gl",
-          "suffix": "obe",
-          "word": "globe",
-          "explanation": "The second letter is L (g + l → gl).",
-          "example": "We found Egypt on the classroom globe."
-        },
-        {
-          "id": "blend-l-place",
-          "kind": "blend",
-          "groupLabel": "L Blend (pl)",
-          "emoji": "📍",
-          "prefix": "",
-          "blend": "pl",
-          "suffix": "ace",
-          "word": "place",
-          "explanation": "The second letter is L (p + l → pl).",
-          "example": "This park is a fun place to play."
-        },
-        {
-          "id": "blend-l-glide",
-          "kind": "blend",
-          "groupLabel": "L Blend (gl)",
-          "emoji": "🪂",
-          "prefix": "",
-          "blend": "gl",
-          "suffix": "ide",
-          "word": "glide",
-          "explanation": "The second letter is L (g + l → gl).",
-          "example": "Birds glide smoothly through the sky."
-        },
-        {
-          "id": "blend-l-clip",
-          "kind": "blend",
-          "groupLabel": "L Blend (cl)",
-          "emoji": "📎",
-          "prefix": "",
-          "blend": "cl",
-          "suffix": "ip",
-          "word": "clip",
-          "explanation": "The second letter is L (c + l → cl).",
-          "example": "I use a clip to hold my paper."
-        },
-        {
-          "id": "blend-l-plug",
-          "kind": "blend",
-          "groupLabel": "L Blend (pl)",
-          "emoji": "🔌",
-          "prefix": "",
-          "blend": "pl",
-          "suffix": "ug",
-          "word": "plug",
-          "explanation": "The second letter is L (p + l → pl).",
-          "example": "Plug the lamp cord into the wall."
-        },
-        {
-          "id": "blend-l-flag",
-          "kind": "blend",
-          "groupLabel": "L Blend (fl)",
-          "emoji": "🇪🇬",
-          "prefix": "",
-          "blend": "fl",
-          "suffix": "ag",
-          "word": "flag",
-          "explanation": "The second letter is L (f + l → fl).",
-          "example": "Our flag waves high in the breeze."
-        },
-        {
-          "id": "blend-l-flame",
-          "kind": "blend",
-          "groupLabel": "L Blend (fl)",
-          "emoji": "🔥",
-          "prefix": "",
-          "blend": "fl",
-          "suffix": "ame",
-          "word": "flame",
-          "explanation": "The second letter is L (f + l → fl).",
-          "example": "The birthday candle has a warm flame."
-        },
-        {
-          "id": "blend-l-slice",
-          "kind": "blend",
-          "groupLabel": "L Blend (sl)",
-          "emoji": "🍕",
-          "prefix": "",
-          "blend": "sl",
-          "suffix": "ice",
-          "word": "slice",
-          "explanation": "The second letter is L (s + l → sl).",
-          "example": "I ate a cheesy slice of pizza."
-        },
-        {
-          "id": "blend-l-slid",
-          "kind": "blend",
-          "groupLabel": "Review L Blend (sl)",
-          "emoji": "🛷",
-          "prefix": "",
-          "blend": "sl",
-          "suffix": "id",
-          "word": "slid",
-          "explanation": "Review spelling word! The second letter is L (s + l → sl).",
-          "example": "The playful puppy slid across the smooth floor."
-        },
-        {
-          "id": "blend-l-close",
-          "kind": "blend",
-          "groupLabel": "Review L Blend (cl)",
-          "emoji": "🚪",
-          "prefix": "",
-          "blend": "cl",
-          "suffix": "ose",
-          "word": "close",
-          "explanation": "Review spelling word! The second letter is L (c + l → cl).",
-          "example": "Please close the classroom door gently."
-        },
-        {
-          "id": "blend-l-plate",
-          "kind": "blend",
-          "groupLabel": "Review L Blend (pl)",
-          "emoji": "🍽️",
-          "prefix": "",
-          "blend": "pl",
-          "suffix": "ate",
-          "word": "plate",
-          "explanation": "Review spelling word! The second letter is L (p + l → pl).",
-          "example": "Put the warm pancakes on a clean plate."
-        },
-        {
-          "id": "blend-r-grade",
-          "kind": "blend",
-          "groupLabel": "R Blend (gr)",
-          "emoji": "🅰️",
-          "prefix": "",
-          "blend": "gr",
-          "suffix": "ade",
-          "word": "grade",
-          "explanation": "A school mark. The second letter is R (g + r → gr).",
-          "example": "I got a great grade on my spelling work!"
-        },
-        {
-          "id": "blend-r-drag",
-          "kind": "blend",
-          "groupLabel": "R Blend (dr)",
-          "emoji": "🧲",
-          "prefix": "",
-          "blend": "dr",
-          "suffix": "ag",
-          "word": "drag",
-          "explanation": "Pull something along. The second letter is R (d + r → dr).",
-          "example": "Do not drag your backpack on the floor."
-        },
-        {
-          "id": "blend-r-grass",
-          "kind": "blend",
-          "groupLabel": "R Blend (gr)",
-          "emoji": "🌱",
-          "prefix": "",
-          "blend": "gr",
-          "suffix": "ass",
-          "word": "grass",
-          "explanation": "The second letter is R (g + r → gr).",
-          "example": "Soft green grass grows in the yard."
-        },
-        {
-          "id": "blend-r-grin",
-          "kind": "blend",
-          "groupLabel": "R Blend (gr)",
-          "emoji": "😁",
-          "prefix": "",
-          "blend": "gr",
-          "suffix": "in",
-          "word": "grin",
-          "explanation": "The second letter is R (g + r → gr). Hear each sound in grin!",
-          "example": "The happy boy gave a big grin."
-        },
-        {
-          "id": "blend-r-grape",
-          "kind": "blend",
-          "groupLabel": "Review R Blend (gr)",
-          "emoji": "🍇",
-          "prefix": "",
-          "blend": "gr",
-          "suffix": "ape",
-          "word": "grape",
-          "explanation": "Review spelling word! The second letter is R (g + r → gr).",
-          "example": "One juicy purple grape rolled off the plate."
-        },
-        {
-          "id": "blend-r-throne",
-          "kind": "blend",
-          "groupLabel": "3-Letter R Blend (thr)",
-          "emoji": "👑",
-          "prefix": "",
-          "blend": "thr",
-          "suffix": "one",
-          "word": "throne",
-          "explanation": "thr = 3 letters in a blend! t + h + r sit together.",
-          "example": "The king sat on a shiny gold throne."
-        },
-        {
-          "id": "blend-s-space",
-          "kind": "blend",
-          "groupLabel": "S Blend (sp)",
-          "emoji": "🚀",
-          "prefix": "",
-          "blend": "sp",
-          "suffix": "ace",
-          "word": "space",
-          "explanation": "Starts with S + p (sp).",
-          "example": "Astronauts travel far into space."
-        },
-        {
-          "id": "blend-s-swim",
-          "kind": "blend",
-          "groupLabel": "S Blend (sw)",
-          "emoji": "🏊",
-          "prefix": "",
-          "blend": "sw",
-          "suffix": "im",
-          "word": "swim",
-          "explanation": "Starts with S + w (sw).",
-          "example": "I can swim in the pool."
-        },
-        {
-          "id": "blend-s-skin",
-          "kind": "blend",
-          "groupLabel": "S Blend (sk)",
-          "emoji": "🧴",
-          "prefix": "",
-          "blend": "sk",
-          "suffix": "in",
-          "word": "skin",
-          "explanation": "Starts with S + k (sk).",
-          "example": "Sunscreen keeps your skin safe outside."
-        },
-        {
-          "id": "blend-s-snake",
-          "kind": "blend",
-          "groupLabel": "S Blend (sn)",
-          "emoji": "🐍",
-          "prefix": "",
-          "blend": "sn",
-          "suffix": "ake",
-          "word": "snake",
-          "explanation": "Starts with S + n (sn).",
-          "example": "A long green snake slid through the grass."
-        },
-        {
-          "id": "blend-s-stove",
-          "kind": "blend",
-          "groupLabel": "S Blend (st)",
-          "emoji": "🍳",
-          "prefix": "",
-          "blend": "st",
-          "suffix": "ove",
-          "word": "stove",
-          "explanation": "Starts with S + t (st).",
-          "example": "Mom cooks warm soup on the stove."
-        },
-        {
-          "id": "blend-s-strap",
-          "kind": "blend",
-          "groupLabel": "3-Letter S Blend (str)",
-          "emoji": "🎒",
-          "prefix": "",
-          "blend": "str",
-          "suffix": "ap",
-          "word": "strap",
-          "explanation": "str = 3 consonants in a blend! s + t + r sit together.",
-          "example": "Buckle the red strap on your backpack."
-        },
-        {
-          "id": "blend-s-test",
-          "kind": "blend",
-          "groupLabel": "Ending -st Blend",
-          "emoji": "📝",
-          "prefix": "te",
-          "blend": "st",
-          "suffix": "",
-          "word": "test",
-          "explanation": "Ends with the -st blend (s + t).",
-          "example": "I studied hard for my spelling test."
-        },
-        {
-          "id": "blend-s-last",
-          "kind": "blend",
-          "groupLabel": "Ending -st Blend",
-          "emoji": "🏁",
-          "prefix": "la",
-          "blend": "st",
-          "suffix": "",
-          "word": "last",
-          "explanation": "Ends with the -st blend (s + t).",
-          "example": "This is the last lap of the race!"
-        },
-        {
-          "id": "blend-s-just",
-          "kind": "blend",
-          "groupLabel": "Ending -st Blend",
-          "emoji": "✅",
-          "prefix": "ju",
-          "blend": "st",
-          "suffix": "",
-          "word": "just",
-          "explanation": "Ends with the -st blend (s + t).",
-          "example": "We just finished our homework!"
-        },
-        {
-          "id": "blend-spelling-list",
-          "kind": "wordList",
-          "frontTitle": "Spelling Words List",
-          "emoji": "📝",
-          "frontHint": "12 Basic Spelling Words + 4 Review Words",
-          "backTitle": "Week 1 Spelling Words",
-          "explanation": "Read each word out loud and spot the L, R, or S blend!",
-          "example": "Read each spelling word out loud and spot the blend!",
-          "highlightWords": ["blend"],
-          "words": [
-            "space", "globe", "grade", "swim",
-            "place", "last", "test", "skin",
-            "drag", "glide", "just", "stove"
-          ],
-          "extraWords": ["slid", "close", "grape", "plate"]
-        }
-      ],
-      "activity": {
-        "type": "sort_buckets",
-        "title": "Sort it!",
-        "instruction": "Sort all 12 Basic Spelling Words into the right blend box!",
-        "buckets": [
-          { "id": "L", "label": "L blends", "emoji": "🔵", "hint": "2nd letter is L" },
-          { "id": "R", "label": "R blends", "emoji": "🟢", "hint": "2nd letter is R" },
-          { "id": "S", "label": "S blends", "emoji": "🟣", "hint": "Starts with S or ends in -st" }
-        ],
-        "items": [
-          { "word": "globe", "bucket": "L", "emoji": "🌍" },
-          { "word": "place", "bucket": "L", "emoji": "📍" },
-          { "word": "glide", "bucket": "L", "emoji": "🪂" },
-          { "word": "grade", "bucket": "R", "emoji": "🅰️" },
-          { "word": "drag", "bucket": "R", "emoji": "🧲" },
-          { "word": "space", "bucket": "S", "emoji": "🚀" },
-          { "word": "swim", "bucket": "S", "emoji": "🏊" },
-          { "word": "last", "bucket": "S", "emoji": "🏁" },
-          { "word": "test", "bucket": "S", "emoji": "📝" },
-          { "word": "skin", "bucket": "S", "emoji": "🧴" },
-          { "word": "just", "bucket": "S", "emoji": "✅" },
-          { "word": "stove", "bucket": "S", "emoji": "🍳" }
-        ]
-      }
-    },
-    {
-      "id": "w1_lesson2_power_words",
-      "title": "Lesson 2: Power Words",
-      "icon": "💡",
-      "description": "Learn all 8 Power Words with meanings, examples, tips, and play Match it!",
-      "hint": "Read the meaning and the example sentence to picture the word!",
-      "cards": [
-        {
-          "id": "pw-ace",
-          "kind": "vocab",
-          "word": "ace",
-          "emoji": "🏆",
-          "explanation": "A person who is very good at something; excellent, really good, or an expert.",
-          "example": "She is an ace at tennis.",
-          "tip": "It often means really good or the best!"
-        },
-        {
-          "id": "pw-eagerly",
-          "kind": "vocab",
-          "word": "eagerly",
-          "emoji": "🤩",
-          "explanation": "Wanting very much to do or have something; with great enthusiasm and excitement.",
-          "example": "He waited eagerly for the game.",
-          "tip": "When you really want something, you wait eagerly!"
-        },
-        {
-          "id": "pw-agency",
-          "kind": "vocab",
-          "word": "agency",
-          "emoji": "🏢",
-          "explanation": "A business or organization that provides a service and helps others.",
-          "example": "We asked a travel agency to plan our trip.",
-          "tip": "A place where people work together to help others."
-        },
-        {
-          "id": "pw-business",
-          "kind": "vocab",
-          "word": "business",
-          "emoji": "💼",
-          "explanation": "The making, buying, and selling of goods or services; an activity that makes money.",
-          "example": "Her family has a business.",
-          "tip": "Think of a shop or company where people buy and sell things!"
-        },
-        {
-          "id": "pw-confidently",
-          "kind": "vocab",
-          "word": "confidently",
-          "emoji": "💪",
-          "explanation": "Sure of oneself and one's abilities; believing in yourself.",
-          "example": "He answered confidently.",
-          "tip": "It means without doubt — feeling sure you can do something well!"
-        },
-        {
-          "id": "pw-located",
-          "kind": "vocab",
-          "word": "located",
-          "emoji": "📍",
-          "explanation": "Situated or placed in a particular spot or place.",
-          "example": "The school is located near the park.",
-          "tip": "Located tells you WHERE something is found!"
-        },
-        {
-          "id": "pw-mystery",
-          "kind": "vocab",
-          "word": "mystery",
-          "emoji": "🕵️",
-          "explanation": "Something unknown or difficult to understand or explain.",
-          "example": "The story was a mystery.",
-          "tip": "It is something unknown that needs clues to solve!"
-        },
-        {
-          "id": "pw-seeps",
-          "kind": "vocab",
-          "word": "seeps",
-          "emoji": "💧",
-          "explanation": "Flows or leaks slowly through small holes — the opposite of pours out!",
-          "example": "Water seeps from the wall.",
-          "tip": "Not a big splash—just slow drops little by little, the opposite of pours out."
-        }
-      ],
-      "activity": {
-        "type": "match_pairs",
-        "title": "Match it!",
-        "instruction": "Match 4 Power Words to their meanings!",
-        "allPairs": [
-          ["ace 🏆", "excellent, really good, or an expert"],
-          ["eagerly 🤩", "wanting very much; with excitement"],
-          ["agency 🏢", "an organization that helps or gives a service"],
-          ["business 💼", "making, buying, and selling goods or services"],
-          ["confidently 💪", "sure of yourself and your abilities"],
-          ["located 📍", "placed in a particular spot"],
-          ["mystery 🕵️", "something unknown or hard to explain"],
-          ["seeps 💧", "flows slowly; opposite of pours out"]
-        ],
-        "pairCount": 4
-      }
-    },
-    {
-      "id": "w1_lesson3_nouns",
-      "title": "Lesson 3: Singular & Plural Nouns",
-      "icon": "🐱",
-      "description": "Learn ONE vs MORE THAN ONE nouns, all 10 poster pairs, and play Add -s or -es?",
-      "hint": "Look at the end of the word: s, x, ch, sh → add -es!",
-      "cards": [
-        {
-          "id": "noun-what-is",
-          "kind": "intro",
-          "frontTitle": "What is a Noun?",
-          "emoji": "🏷️",
-          "frontHint": "teacher 👩‍🏫 • park 🏞️ • cat 🐱 • book 📘",
-          "backTitle": "A Noun Names...",
-          "explanation": "A noun names a person, place, animal or thing.",
-          "example": "Our teacher read a book about a cat at the park.",
-          "highlightWords": ["teacher", "book", "cat", "park"]
-        },
-        {
-          "id": "noun-singular-plural",
-          "kind": "intro",
-          "frontTitle": "Singular vs Plural",
-          "emoji": "🐱 → 🐱🐱🐱",
-          "frontHint": "ONE (cat, book, girl) vs MORE THAN ONE (cats, books, girls)",
-          "backTitle": "One or More Than One!",
-          "explanation": "Singular = ONE person, place, animal or thing (cat, book, girl, apple). Plural = MORE THAN ONE (cats, books, girls, apples).",
-          "example": "One cat sleeps, and three cats play.",
-          "highlightWords": ["cat", "cats"]
-        },
-        {
-          "id": "noun-rule-s",
-          "kind": "rule",
-          "frontTitle": "Rule 1: Most nouns → add -s",
-          "emoji": "🐶 → 🐶🐶",
-          "frontHint": "Just add -s at the end",
-          "backTitle": "Most nouns add -s",
-          "explanation": "Just put -s at the end to make most nouns plural!",
-          "example": "Two dogs sit under the tall trees.",
-          "highlightWords": ["dogs", "trees"],
-          "examples": [
-            "cat 🐱 → cats 🐱🐱🐱  •  apple 🍎 → apples 🍎🍎",
-            "book 📘 → books 📚  •  girl 👧 → girls 👧👧",
-            "dog 🐶 → dogs 🐶🐶  •  chair 🪑 → chairs 🪑🪑",
-            "tree 🌳 → trees 🌳🌳🌳  •  globe 🌍 → globes 🌍🌍"
-          ]
-        },
-        {
-          "id": "noun-rule-es",
-          "kind": "rule",
-          "frontTitle": "Rule 2: Ends in s, x, ch, sh → add -es",
-          "emoji": "🚌 → 🚌🚌",
-          "frontHint": "Add -es so words are easy to say",
-          "backTitle": "Nouns ending in s, x, ch, sh",
-          "explanation": "Nouns ending in s, x, ch, sh → add -es so they are easy to say!",
-          "example": "Two buses stop by the big boxes.",
-          "highlightWords": ["buses", "boxes"],
-          "examples": [
-            "bus 🚌 → buses 🚌🚌  •  glass 🥛 → glasses 🥛🥛",
-            "box 📦 → boxes 📦📦  •  fox 🦊 → foxes 🦊🦊",
-            "watch ⌚ → watches ⌚⌚  •  brush 🪥 → brushes 🪥🪥"
-          ]
-        }
-      ],
-      "activity": {
-        "type": "tap_plural",
-        "title": "Add -s or -es?",
-        "instruction": "Tap the correct plural for all 10 nouns!",
-        "items": [
-          {
-            "id": "tp-cat",
-            "singular": "cat",
-            "picture": "🐱 → 🐱🐱",
-            "options": ["cats", "cates", "cat"],
-            "answer": "cats",
-            "explanation": "Most nouns add -s: cat → cats!"
-          },
-          {
-            "id": "tp-book",
-            "singular": "book",
-            "picture": "📘 → 📚",
-            "options": ["books", "bookes", "book"],
-            "answer": "books",
-            "explanation": "Most nouns add -s: book → books!"
-          },
-          {
-            "id": "tp-dog",
-            "singular": "dog",
-            "picture": "🐶 → 🐶🐶🐶",
-            "options": ["dogs", "doges", "dog"],
-            "answer": "dogs",
-            "explanation": "Most nouns add -s: dog → dogs!"
-          },
-          {
-            "id": "tp-chair",
-            "singular": "chair",
-            "picture": "🪑 → 🪑🪑",
-            "options": ["chairs", "chaires", "chair"],
-            "answer": "chairs",
-            "explanation": "Most nouns add -s: chair → chairs!"
-          },
-          {
-            "id": "tp-tree",
-            "singular": "tree",
-            "picture": "🌳 → 🌳🌳🌳",
-            "options": ["trees", "treees", "tree"],
-            "answer": "trees",
-            "explanation": "Most nouns add -s: tree → trees!"
-          },
-          {
-            "id": "tp-bus",
-            "singular": "bus",
-            "picture": "🚌 → 🚌🚌",
-            "options": ["buses", "buss", "busses"],
-            "answer": "buses",
-            "explanation": "Bus ends in s → add -es: buses!"
-          },
-          {
-            "id": "tp-box",
-            "singular": "box",
-            "picture": "📦 → 📦📦📦",
-            "options": ["boxes", "boxs", "box"],
-            "answer": "boxes",
-            "explanation": "Box ends in x → add -es: boxes!"
-          },
-          {
-            "id": "tp-watch",
-            "singular": "watch",
-            "picture": "⌚ → ⌚⌚",
-            "options": ["watches", "watchs", "watchies"],
-            "answer": "watches",
-            "explanation": "Watch ends in ch → add -es: watches!"
-          },
-          {
-            "id": "tp-brush",
-            "singular": "brush",
-            "picture": "🪥 → 🪥🪥",
-            "options": ["brushes", "brushs", "brush"],
-            "answer": "brushes",
-            "explanation": "Brush ends in sh → add -es: brushes!"
-          },
-          {
-            "id": "tp-glass",
-            "singular": "glass",
-            "picture": "🥛 → 🥛🥛",
-            "options": ["glasses", "glasss", "glass"],
-            "answer": "glasses",
-            "explanation": "Glass ends in s → add -es: glasses!"
-          }
-        ]
-      }
-    },
-    {
-      "id": "w1_lesson4_agreement",
-      "title": "Lesson 4: Subject-Verb Agreement",
-      "icon": "⚖️",
-      "description": "Make the subject and verb match in present tense and play Fix the sentence!",
-      "hint": "He, She, It — the -s must fit! I, You, We, They — no -s, hooray!",
-      "cards": [
-        {
-          "id": "sv-seesaw",
-          "kind": "intro",
-          "frontTitle": "Make the Verb Match!",
-          "emoji": "⚖️",
-          "frontHint": "ONE subject = + -s  |  MANY subjects = NO -s",
-          "backTitle": "The NOW Tense See-Saw",
-          "explanation": "The correct verb form depends on the subject. Think of a see-saw in the NOW tense (present): one subject adds -s, more than one has no -s!",
-          "example": "The teacher sits, and the teachers sit.",
-          "highlightWords": ["sits", "sit"]
-        },
-        {
-          "id": "sv-singular",
-          "kind": "rule",
-          "frontTitle": "One person/thing → verb ends in -s",
-          "emoji": "👧",
-          "frontHint": "Singular Subject = + -s",
-          "backTitle": "Singular Subjects",
-          "explanation": "In a sentence that tells about now, one person or thing (singular) uses a verb that ends in -s.",
-          "example": "Greta looks for her backpack.",
-          "highlightWords": ["looks"],
-          "examples": [
-            "The teacher sits in the desk chair. 🪑",
-            "The student sits in the classroom. 🏫",
-            "Greta looks for her backpack. 🎒",
-            "Dwayne jumps to catch the ball. ⚽"
-          ]
-        },
-        {
-          "id": "sv-plural",
-          "kind": "rule",
-          "frontTitle": "More than one → NO -s",
-          "emoji": "👧👦",
-          "frontHint": "Plural Subject = No -s",
-          "backTitle": "Plural Subjects",
-          "explanation": "In a sentence that tells about now, plural subjects (more than one) use a verb without -s!",
-          "example": "Stars light up the sky.",
-          "highlightWords": ["light"],
-          "examples": [
-            "The teachers sit in the desk chairs. 🪑",
-            "Plants and trees grow in the forest. 🌲",
-            "My friends run to catch the bus. 🚌",
-            "Stars light up the sky. ✨"
-          ]
-        },
-        {
-          "id": "sv-es-endings",
-          "kind": "rule",
-          "frontTitle": "Ends in s, sh, ch, tch, z, x → add -es",
-          "emoji": "✨",
-          "frontHint": "For ONE person or thing",
-          "backTitle": "Add -es for ONE",
-          "explanation": "Verbs ending in -s, -sh, -ch, -tch, -z, or -x add -es to match a singular subject:",
-          "example": "The train passes and the boy reaches.",
-          "highlightWords": ["passes", "reaches"],
-          "examples": [
-            "The train passes → The trains pass 🚂",
-            "The girl watches → The girls watch ⛸️",
-            "The chef mixes → The chefs mix 🍲",
-            "A fly buzzes • The dart misses • Mom washes"
-          ]
-        },
-        {
-          "id": "sv-he-she-it",
-          "kind": "rule",
-          "frontTitle": "He / She / It → add -s or -es",
-          "emoji": "👉",
-          "frontHint": "One person or thing",
-          "backTitle": "He, She, It",
-          "explanation": "If the pronoun he, she, or it is the subject in the present tense, always add -s or -es to the verb!",
-          "example": "He throws and she catches the ball.",
-          "highlightWords": ["throws", "catches"],
-          "examples": [
-            "He throws the ball. ⚾  •  She catches the ball. 🧤",
-            "He washes the car. 🚗  •  She picks a movie. 🎬",
-            "It seems later than six o'clock. ⏰"
-          ]
-        },
-        {
-          "id": "sv-i-you-we-they",
-          "kind": "rule",
-          "frontTitle": "I / You / We / They → NO -s",
-          "emoji": "🙌",
-          "frontHint": "Keep the base verb!",
-          "backTitle": "I, You, We, They",
-          "explanation": "If the pronoun I, you, we, or they is the subject in the present tense, do NOT add -s or -es!",
-          "example": "They watch the game and we cheer.",
-          "highlightWords": ["watch", "cheer"],
-          "examples": [
-            "I reach for the ticket. 🎟️  •  I eat breakfast. 🥣",
-            "You tell the truth. 💬  •  They cheer when we score. 🎉",
-            "We cheer very loudly. 📣  •  They sit on chairs. 🪑"
-          ]
-        },
-        {
-          "id": "sv-memory-trick",
-          "kind": "intro",
-          "frontTitle": "Memory Trick!",
-          "emoji": "🎵",
-          "frontHint": "Say this rhyme out loud!",
-          "backTitle": "Say the Rhyme!",
-          "explanation": "He, She, It — the -s must fit!",
-          "example": "He, She, It — the -s must fit! I, You, We, They — no -s, hooray!",
-          "highlightWords": ["He", "She", "It", "I", "You", "We", "They"]
-        }
-      ],
-      "activity": {
-        "type": "fix_sentence",
-        "title": "Fix the sentence!",
-        "instruction": "Read the wrong sentence, then tap the fixed one!",
-        "items": [
-          {
-            "id": "fix-harlan",
-            "wrongSentence": "Harlan fix my bicycle.",
-            "options": [
-              "Harlan fixes my bicycle.",
-              "Harlan fixs my bicycle.",
-              "Harlan fixing my bicycle."
-            ],
-            "answer": "Harlan fixes my bicycle.",
-            "explanation": "Harlan is ONE person and fix ends in x → add -es: fixes!"
-          },
-          {
-            "id": "fix-fly",
-            "wrongSentence": "A fly buzz by my ear.",
-            "options": [
-              "A fly buzzes by my ear.",
-              "A fly buzzs by my ear.",
-              "A fly buzzing by my ear."
-            ],
-            "answer": "A fly buzzes by my ear.",
-            "explanation": "A fly is ONE thing and buzz ends in z → add -es: buzzes!"
-          },
-          {
-            "id": "fix-coach-carr",
-            "wrongSentence": "Coach Carr teach us how to throw.",
-            "options": [
-              "Coach Carr teaches us how to throw.",
-              "Coach Carr teachs us how to throw.",
-              "Coach Carr teaching us how to throw."
-            ],
-            "answer": "Coach Carr teaches us how to throw.",
-            "explanation": "Coach Carr is ONE person and teach ends in ch → add -es: teaches!"
-          },
-          {
-            "id": "fix-dart",
-            "wrongSentence": "The dart miss the target.",
-            "options": [
-              "The dart misses the target.",
-              "The dart misss the target.",
-              "The dart missing the target."
-            ],
-            "answer": "The dart misses the target.",
-            "explanation": "The dart is ONE thing and miss ends in s → add -es: misses!"
-          },
-          {
-            "id": "fix-mom-shoes",
-            "wrongSentence": "Mom wash my muddy shoes.",
-            "options": [
-              "Mom washes my muddy shoes.",
-              "Mom washs my muddy shoes.",
-              "Mom washing my muddy shoes."
-            ],
-            "answer": "Mom washes my muddy shoes.",
-            "explanation": "Mom is ONE person and wash ends in sh → add -es: washes!"
-          },
-          {
-            "id": "fix-we",
-            "wrongSentence": "We laughs at the joke.",
-            "options": [
-              "We laugh at the joke.",
-              "We laughss at the joke.",
-              "We laughing at the joke."
-            ],
-            "answer": "We laugh at the joke.",
-            "explanation": "I, You, We, They — no -s, hooray! We laugh at the joke."
-          },
-          {
-            "id": "fix-i-know",
-            "wrongSentence": "I knows the best shortcut.",
-            "options": [
-              "I know the best shortcut.",
-              "I knowes the best shortcut.",
-              "I knowing the best shortcut."
-            ],
-            "answer": "I know the best shortcut.",
-            "explanation": "I, You, We, They — no -s, hooray! I know the best shortcut."
-          }
-        ]
-      }
-    }
-  ],
   "practices": [
     {
       "id": "w1_practice_phonics",
@@ -885,7 +52,11 @@
         "category": "phonics",
         "instruction": "Find the S-blend:",
         "text": "Which word starts with an S-blend?",
-        "options": ["swim", "globe", "drag"],
+        "options": [
+          "swim",
+          "globe",
+          "drag"
+        ],
         "answer": "swim",
         "hint": "Look for a word starting with s + another consonant.",
         "explanation": "\"sw\" is an S blend."
@@ -895,7 +66,11 @@
         "category": "phonics",
         "instruction": "Complete the blend:",
         "text": "Which letters finish the word? __ag 🇪🇬",
-        "options": ["fl", "gr", "sw"],
+        "options": [
+          "fl",
+          "gr",
+          "sw"
+        ],
         "answer": "fl",
         "hint": "Say the picture word slowly: f-l-a-g.",
         "explanation": "flag starts with fl."
@@ -905,7 +80,11 @@
         "category": "phonics",
         "instruction": "Find the R-blend:",
         "text": "Which word has an R blend?",
-        "options": ["drag", "clip", "skin"],
+        "options": [
+          "drag",
+          "clip",
+          "skin"
+        ],
         "answer": "drag",
         "hint": "An R blend has R as the second letter.",
         "explanation": "\"dr\" is an R blend."
@@ -915,7 +94,11 @@
         "category": "phonics",
         "instruction": "Complete the blend:",
         "text": "Fill in the blend: __ove 🍳",
-        "options": ["st", "sp", "sn"],
+        "options": [
+          "st",
+          "sp",
+          "sn"
+        ],
         "answer": "st",
         "hint": "Say the kitchen word: s-t-ove.",
         "explanation": "stove starts with st."
@@ -925,7 +108,11 @@
         "category": "phonics",
         "instruction": "Complete the blend:",
         "text": "Fill in the blend: g__ass 🌱",
-        "options": ["gl", "gr", "sw"],
+        "options": [
+          "gl",
+          "gr",
+          "sw"
+        ],
         "answer": "gr",
         "hint": "Say the green plant word: g-r-ass.",
         "explanation": "grass has the gr blend."
@@ -935,7 +122,11 @@
         "category": "phonics",
         "instruction": "Choose the correct spelling:",
         "text": "Which word is spelled correctly? 🌍",
-        "options": ["globe", "glode", "gloub"],
+        "options": [
+          "globe",
+          "glode",
+          "gloub"
+        ],
         "answer": "globe",
         "hint": "This round map word ends with a silent e and has a b.",
         "explanation": "g-l-o-b-e spells globe!"
@@ -945,7 +136,11 @@
         "category": "phonics",
         "instruction": "Find the L-blend:",
         "text": "Which word has an L blend?",
-        "options": ["clip", "test", "grade"],
+        "options": [
+          "clip",
+          "test",
+          "grade"
+        ],
         "answer": "clip",
         "hint": "An L blend has L as the second letter.",
         "explanation": "\"cl\" is an L blend."
@@ -955,7 +150,11 @@
         "category": "phonics",
         "instruction": "Read the question. Choose the word that names the picture:",
         "text": "Is it a frame, fame, or flame? 🔥",
-        "options": ["frame", "flame", "fame"],
+        "options": [
+          "frame",
+          "flame",
+          "fame"
+        ],
         "answer": "flame",
         "hint": "Fire has a bright fl- word.",
         "explanation": "flame starts with fl."
@@ -965,7 +164,11 @@
         "category": "phonics",
         "instruction": "Read the question. Choose the word that names the picture:",
         "text": "Is it a flip, clip, or strip? 📎",
-        "options": ["clip", "flip", "strip"],
+        "options": [
+          "clip",
+          "flip",
+          "strip"
+        ],
         "answer": "clip",
         "hint": "You use this to hold papers together: c-l-i-p.",
         "explanation": "clip starts with cl and names the paper clip!"
@@ -975,7 +178,11 @@
         "category": "phonics",
         "instruction": "Read the question. Choose the word that names the picture:",
         "text": "Is it a grade, glade, or blade? 📝 🅰️",
-        "options": ["grade", "glade", "blade"],
+        "options": [
+          "grade",
+          "glade",
+          "blade"
+        ],
         "answer": "grade",
         "hint": "A school mark like A+ on a paper is a gr- word.",
         "explanation": "grade starts with the R-blend gr."
@@ -985,7 +192,11 @@
         "category": "phonics",
         "instruction": "Read the question. Choose the word that names the picture:",
         "text": "Is it a plug, snug, or slug? 🔌",
-        "options": ["plug", "snug", "slug"],
+        "options": [
+          "plug",
+          "snug",
+          "slug"
+        ],
         "answer": "plug",
         "hint": "You put this into the wall to power a lamp: p-l-u-g.",
         "explanation": "plug starts with the L-blend pl."
@@ -995,7 +206,11 @@
         "category": "phonics",
         "instruction": "Read the question. Choose the word that names the picture:",
         "text": "Is it a throne, stone, or scone? 👑",
-        "options": ["throne", "stone", "scone"],
+        "options": [
+          "throne",
+          "stone",
+          "scone"
+        ],
         "answer": "throne",
         "hint": "A king or queen sits on this special 3-letter blend seat.",
         "explanation": "throne starts with the 3-letter blend thr."
@@ -1005,7 +220,11 @@
         "category": "phonics",
         "instruction": "Read the question. Choose the word that names the picture:",
         "text": "Is it a spice, price, or slice? 🍕",
-        "options": ["slice", "spice", "price"],
+        "options": [
+          "slice",
+          "spice",
+          "price"
+        ],
         "answer": "slice",
         "hint": "One piece of pizza is called a s-l-i-c-e.",
         "explanation": "slice starts with the L-blend sl."
@@ -1015,7 +234,11 @@
         "category": "phonics",
         "instruction": "Find the 3-letter blend:",
         "text": "Which word begins with a 3-letter consonant blend? 🎒",
-        "options": ["strap", "plum", "swim"],
+        "options": [
+          "strap",
+          "plum",
+          "swim"
+        ],
         "answer": "strap",
         "hint": "Count the consonants before the first vowel!",
         "explanation": "strap starts with 3 consonants blended together: s-t-r!"
@@ -1025,7 +248,11 @@
         "category": "phonics",
         "instruction": "Complete the Spelling Word:",
         "text": "Which Spelling Word finishes: l _ st? 🏁",
-        "options": ["last", "list", "lost"],
+        "options": [
+          "last",
+          "list",
+          "lost"
+        ],
         "answer": "last",
         "hint": "Say the Week 1 Spelling Word at the end of a race: l-a-s-t.",
         "explanation": "Put 'a' in the blank: l-a-s-t spells last!"
@@ -1035,7 +262,11 @@
         "category": "phonics",
         "instruction": "Complete the Spelling Word:",
         "text": "Which Spelling Word finishes: t _ st? 📝",
-        "options": ["test", "tent", "text"],
+        "options": [
+          "test",
+          "tent",
+          "text"
+        ],
         "answer": "test",
         "hint": "This Week 1 word ends in -st and means a quiz at school.",
         "explanation": "Put 'e' in the blank: t-e-s-t spells test!"
@@ -1045,7 +276,11 @@
         "category": "phonics",
         "instruction": "Complete the Spelling Word:",
         "text": "Which Spelling Word finishes: sk _ n? 🧴",
-        "options": ["skin", "skip", "skid"],
+        "options": [
+          "skin",
+          "skip",
+          "skid"
+        ],
         "answer": "skin",
         "hint": "Sunscreen protects your s-k-i-n.",
         "explanation": "Put 'i' in the blank: s-k-i-n spells skin!"
@@ -1055,7 +290,11 @@
         "category": "phonics",
         "instruction": "Complete the Spelling Word:",
         "text": "Which Spelling Word finishes: dr _ g? 🧲",
-        "options": ["drag", "drop", "drip"],
+        "options": [
+          "drag",
+          "drop",
+          "drip"
+        ],
         "answer": "drag",
         "hint": "To pull a heavy bag along the floor is to d-r-a-g it.",
         "explanation": "Put 'a' in the blank: d-r-a-g spells drag!"
@@ -1065,7 +304,11 @@
         "category": "phonics",
         "instruction": "Complete the Spelling Word:",
         "text": "Which Spelling Word finishes: sw _ m? 🏊",
-        "options": ["swim", "swam", "swum"],
+        "options": [
+          "swim",
+          "swam",
+          "swum"
+        ],
         "answer": "swim",
         "hint": "Say the Week 1 word for moving in the pool right now: s-w-i-m.",
         "explanation": "Put 'i' in the blank: s-w-i-m spells swim!"
@@ -1075,7 +318,11 @@
         "category": "phonics",
         "instruction": "Complete the Spelling Word:",
         "text": "Which Spelling Word finishes: pl _ ce? 📍",
-        "options": ["place", "plane", "plate"],
+        "options": [
+          "place",
+          "plane",
+          "plate"
+        ],
         "answer": "place",
         "hint": "A spot to visit is a p-l-a-c-e.",
         "explanation": "Put 'a' in the blank: p-l-a-c-e spells place!"
@@ -1085,7 +332,11 @@
         "category": "phonics",
         "instruction": "Complete the Spelling Word:",
         "text": "Which Spelling Word finishes: g _ obe? 🌍",
-        "options": ["globe", "glove", "glow"],
+        "options": [
+          "globe",
+          "glove",
+          "glow"
+        ],
         "answer": "globe",
         "hint": "Listen for the L blend in this round map of the world: g-l-o-b-e.",
         "explanation": "Put 'l' in the blank: g-l-o-b-e spells globe!"
@@ -1095,7 +346,11 @@
         "category": "phonics",
         "instruction": "Complete the Spelling Word:",
         "text": "Which Spelling Word finishes: gr _ de? 🅰️",
-        "options": ["grade", "grape", "graze"],
+        "options": [
+          "grade",
+          "grape",
+          "graze"
+        ],
         "answer": "grade",
         "hint": "A school mark is a g-r-a-d-e.",
         "explanation": "Put 'a' in the blank: g-r-a-d-e spells grade!"
@@ -1105,7 +360,11 @@
         "category": "phonics",
         "instruction": "Complete the Spelling Word:",
         "text": "Which Spelling Word finishes: gl _ de? 🪂",
-        "options": ["glide", "glade", "globe"],
+        "options": [
+          "glide",
+          "glade",
+          "globe"
+        ],
         "answer": "glide",
         "hint": "Birds g-l-i-d-e smoothly through the sky.",
         "explanation": "Put 'i' in the blank: g-l-i-d-e spells glide!"
@@ -1115,7 +374,11 @@
         "category": "phonics",
         "instruction": "Complete the Spelling Word:",
         "text": "Which Spelling Word finishes: j _ st? ✅",
-        "options": ["just", "jest", "jump"],
+        "options": [
+          "just",
+          "jest",
+          "jump"
+        ],
         "answer": "just",
         "hint": "Listen to the middle vowel: j-u-s-t.",
         "explanation": "Put 'u' in the blank: j-u-s-t spells just!"
@@ -1125,7 +388,11 @@
         "category": "phonics",
         "instruction": "Circle the correct spelling:",
         "text": "Which word is spelled correctly? 🚀",
-        "options": ["space", "spake", "spase"],
+        "options": [
+          "space",
+          "spake",
+          "spase"
+        ],
         "answer": "space",
         "hint": "In space, the letter c makes the soft /s/ sound before e.",
         "explanation": "s-p-a-c-e spells space!"
@@ -1135,7 +402,11 @@
         "category": "phonics",
         "instruction": "Circle the correct spelling:",
         "text": "Which word is spelled correctly? 🅰️",
-        "options": ["grade", "grede", "gride"],
+        "options": [
+          "grade",
+          "grede",
+          "gride"
+        ],
         "answer": "grade",
         "hint": "Hear the long a sound made by a_e.",
         "explanation": "g-r-a-d-e spells grade!"
@@ -1145,7 +416,11 @@
         "category": "phonics",
         "instruction": "Circle the correct spelling:",
         "text": "Which word is spelled correctly? 📍",
-        "options": ["place", "plase", "plaice"],
+        "options": [
+          "place",
+          "plase",
+          "plaice"
+        ],
         "answer": "place",
         "hint": "It uses a-c-e at the end just like space!",
         "explanation": "p-l-a-c-e spells place!"
@@ -1155,7 +430,11 @@
         "category": "phonics",
         "instruction": "Circle the correct spelling:",
         "text": "Which Week 1 Spelling Word means at the very end? 🏁",
-        "options": ["last", "lest", "lust"],
+        "options": [
+          "last",
+          "lest",
+          "lust"
+        ],
         "answer": "last",
         "hint": "Say it out loud: l-a-s-t!",
         "explanation": "l-a-s-t spells last!"
@@ -1165,7 +444,11 @@
         "category": "phonics",
         "instruction": "Unscramble the letters to make a Week 1 Spelling Word:",
         "text": "Unscramble \"stet\" (s, t, e, t):",
-        "options": ["test", "tent", "text"],
+        "options": [
+          "test",
+          "tent",
+          "text"
+        ],
         "answer": "test",
         "hint": "Use all four letters s, t, e, t to spell a school quiz word.",
         "explanation": "s, t, e, t unscrambles to test!"
@@ -1175,7 +458,11 @@
         "category": "phonics",
         "instruction": "Unscramble the letters to make a Week 1 Spelling Word:",
         "text": "Unscramble \"olbeg\" (o, l, b, e, g):",
-        "options": ["globe", "glide", "grade"],
+        "options": [
+          "globe",
+          "glide",
+          "grade"
+        ],
         "answer": "globe",
         "hint": "Start with the L blend gl-!",
         "explanation": "o, l, b, e, g unscrambles to globe!"
@@ -1185,7 +472,11 @@
         "category": "phonics",
         "instruction": "Unscramble the letters to make a Week 1 Spelling Word:",
         "text": "Unscramble \"agder\" (a, g, d, e, r):",
-        "options": ["grade", "drag", "grape"],
+        "options": [
+          "grade",
+          "drag",
+          "grape"
+        ],
         "answer": "grade",
         "hint": "Start with the R blend gr-!",
         "explanation": "a, g, d, e, r unscrambles to grade!"
@@ -1195,7 +486,11 @@
         "category": "phonics",
         "instruction": "Unscramble the letters to make a Week 1 Spelling Word:",
         "text": "Unscramble \"wims\" (w, i, m, s):",
-        "options": ["swim", "skim", "slim"],
+        "options": [
+          "swim",
+          "skim",
+          "slim"
+        ],
         "answer": "swim",
         "hint": "Start with the S blend sw-!",
         "explanation": "w, i, m, s unscrambles to swim!"
@@ -1205,7 +500,11 @@
         "category": "phonics",
         "instruction": "Unscramble the letters to make a Week 1 Spelling Word:",
         "text": "Unscramble \"sjtu\" (s, j, t, u):",
-        "options": ["just", "jump", "jest"],
+        "options": [
+          "just",
+          "jump",
+          "jest"
+        ],
         "answer": "just",
         "hint": "End with the -st blend!",
         "explanation": "s, j, t, u unscrambles to just!"
@@ -1229,7 +528,11 @@
         "category": "phonics",
         "instruction": "Choose the Spelling Word that best completes each sentence:",
         "text": "Dad cooked dinner on the ___. 🍳",
-        "options": ["stove", "globe", "grade"],
+        "options": [
+          "stove",
+          "globe",
+          "grade"
+        ],
         "answer": "stove",
         "hint": "Which kitchen word starts with the S blend st-?",
         "explanation": "Dad cooked dinner on the stove."
@@ -1239,7 +542,11 @@
         "category": "phonics",
         "instruction": "Choose the Spelling Word that best completes each sentence:",
         "text": "I got a good ___ on my project. 🅰️",
-        "options": ["grade", "glide", "drag"],
+        "options": [
+          "grade",
+          "glide",
+          "drag"
+        ],
         "answer": "grade",
         "hint": "Which R-blend word means a school mark?",
         "explanation": "I got a good grade on my project."
@@ -1249,7 +556,11 @@
         "category": "phonics",
         "instruction": "Choose the Spelling Word that best completes each sentence:",
         "text": "See the bird ___ through the air. 🪂",
-        "options": ["glide", "swim", "place"],
+        "options": [
+          "glide",
+          "swim",
+          "place"
+        ],
         "answer": "glide",
         "hint": "Which L-blend word means to move smoothly in the air?",
         "explanation": "See the bird glide through the air."
@@ -1259,7 +570,11 @@
         "category": "phonics",
         "instruction": "Choose the Spelling Word that best completes each sentence:",
         "text": "The slow runner came in ___. 🏁",
-        "options": ["last", "just", "test"],
+        "options": [
+          "last",
+          "just",
+          "test"
+        ],
         "answer": "last",
         "hint": "Which -st word means behind all the others?",
         "explanation": "The slow runner came in last."
@@ -1269,7 +584,11 @@
         "category": "phonics",
         "instruction": "Choose the Spelling Word that best completes each sentence:",
         "text": "Jane did well on her math ___. 📝",
-        "options": ["test", "skin", "space"],
+        "options": [
+          "test",
+          "skin",
+          "space"
+        ],
         "answer": "test",
         "hint": "Which -st word is something you take in class?",
         "explanation": "Jane did well on her math test."
@@ -1279,7 +598,11 @@
         "category": "phonics",
         "instruction": "Choose the Spelling Word that best completes each sentence:",
         "text": "Cal likes to ___ in the pool. 🏊",
-        "options": ["swim", "glide", "drag"],
+        "options": [
+          "swim",
+          "glide",
+          "drag"
+        ],
         "answer": "swim",
         "hint": "Which sw- word tells what you do in a pool?",
         "explanation": "Cal likes to swim in the pool."
@@ -1289,7 +612,11 @@
         "category": "phonics",
         "instruction": "Choose the Spelling Word that best completes each sentence:",
         "text": "He got a sunburn on his ___. 🧴",
-        "options": ["skin", "stove", "globe"],
+        "options": [
+          "skin",
+          "stove",
+          "globe"
+        ],
         "answer": "skin",
         "hint": "Which sk- word gets protected by sunscreen?",
         "explanation": "He got a sunburn on his skin."
@@ -1299,7 +626,11 @@
         "category": "phonics",
         "instruction": "Choose the Spelling Word that best completes each sentence:",
         "text": "The library has a ___ of the world. 🌍",
-        "options": ["globe", "place", "grade"],
+        "options": [
+          "globe",
+          "place",
+          "grade"
+        ],
         "answer": "globe",
         "hint": "Which gl- word is a round model of Earth?",
         "explanation": "The library has a globe of the world."
@@ -1309,7 +640,11 @@
         "category": "vocabulary",
         "instruction": "Choose the correct Power Word for each description:",
         "text": "Excellent; very good.",
-        "options": ["ace", "mystery", "seeps"],
+        "options": [
+          "ace",
+          "mystery",
+          "seeps"
+        ],
         "answer": "ace",
         "hint": "Think of someone who is an expert at a sport.",
         "explanation": "\"ace\" means excellent, very good, or an expert."
@@ -1319,7 +654,11 @@
         "category": "vocabulary",
         "instruction": "Complete the sentence with the right Power Word:",
         "text": "The school is ___ near the park.",
-        "options": ["located", "eagerly", "ace"],
+        "options": [
+          "located",
+          "eagerly",
+          "ace"
+        ],
         "answer": "located",
         "hint": "Which Power Word tells where something is placed?",
         "explanation": "\"located\" means placed in a spot."
@@ -1329,7 +668,11 @@
         "category": "vocabulary",
         "instruction": "Choose the correct Power Word for each description:",
         "text": "Something difficult to understand or explain.",
-        "options": ["business", "mystery", "agency"],
+        "options": [
+          "business",
+          "mystery",
+          "agency"
+        ],
         "answer": "mystery",
         "hint": "Think of a puzzle or a secret story.",
         "explanation": "\"mystery\" means something difficult to understand or explain."
@@ -1339,7 +682,11 @@
         "category": "vocabulary",
         "instruction": "Complete the sentence with the right Power Word:",
         "text": "She waited ___ for her birthday party.",
-        "options": ["confidently", "eagerly", "seeps"],
+        "options": [
+          "confidently",
+          "eagerly",
+          "seeps"
+        ],
         "answer": "eagerly",
         "hint": "Which word means waiting with lots of excitement?",
         "explanation": "\"eagerly\" means with excitement."
@@ -1349,7 +696,11 @@
         "category": "vocabulary",
         "instruction": "Fill in the blank with the right Power Word:",
         "text": "The water ___ from the cracked pipe.",
-        "options": ["seeps", "ace", "located"],
+        "options": [
+          "seeps",
+          "ace",
+          "located"
+        ],
         "answer": "seeps",
         "hint": "Water moves slowly through tiny holes.",
         "explanation": "\"seeps\" means flows or leaks slowly."
@@ -1359,7 +710,11 @@
         "category": "vocabulary",
         "instruction": "Complete the sentence with the right Power Word:",
         "text": "He answered ___ because he was sure.",
-        "options": ["confidently", "eagerly", "mystery"],
+        "options": [
+          "confidently",
+          "eagerly",
+          "mystery"
+        ],
         "answer": "confidently",
         "hint": "Which word means feeling sure of yourself?",
         "explanation": "\"confidently\" means feeling sure of yourself."
@@ -1369,7 +724,11 @@
         "category": "vocabulary",
         "instruction": "Choose the correct Power Word for each description:",
         "text": "Placed in a particular spot.",
-        "options": ["located", "business", "eagerly"],
+        "options": [
+          "located",
+          "business",
+          "eagerly"
+        ],
         "answer": "located",
         "hint": "Which Power Word tells where something is found?",
         "explanation": "\"located\" means placed in a particular spot."
@@ -1379,7 +738,11 @@
         "category": "vocabulary",
         "instruction": "Choose the correct Power Word for each description:",
         "text": "Flows or leaks slowly through small holes.",
-        "options": ["seeps", "agency", "ace"],
+        "options": [
+          "seeps",
+          "agency",
+          "ace"
+        ],
         "answer": "seeps",
         "hint": "Water dripping through a tiny crack does this.",
         "explanation": "\"seeps\" means flows or leaks slowly through small holes."
@@ -1389,7 +752,11 @@
         "category": "vocabulary",
         "instruction": "Choose the correct Power Word for each description:",
         "text": "Wanting very much to do or have something.",
-        "options": ["eagerly", "confidently", "located"],
+        "options": [
+          "eagerly",
+          "confidently",
+          "located"
+        ],
         "answer": "eagerly",
         "hint": "Think of feeling very excited for something!",
         "explanation": "\"eagerly\" means wanting very much to do or have something."
@@ -1399,7 +766,11 @@
         "category": "vocabulary",
         "instruction": "Choose the correct Power Word for each description:",
         "text": "The making, buying, and selling of goods or services.",
-        "options": ["business", "mystery", "ace"],
+        "options": [
+          "business",
+          "mystery",
+          "ace"
+        ],
         "answer": "business",
         "hint": "Think of a company or store that makes or sells things.",
         "explanation": "\"business\" is the making, buying, and selling of goods or services."
@@ -1409,7 +780,11 @@
         "category": "vocabulary",
         "instruction": "Choose the correct Power Word for each description:",
         "text": "A business or organization that provides a service.",
-        "options": ["agency", "business", "mystery"],
+        "options": [
+          "agency",
+          "business",
+          "mystery"
+        ],
         "answer": "agency",
         "hint": "Think of a travel or detective office that helps people.",
         "explanation": "\"agency\" is a business or organization that provides a service."
@@ -1419,7 +794,11 @@
         "category": "vocabulary",
         "instruction": "Choose the correct Power Word for each description:",
         "text": "Sure of oneself and one's abilities.",
-        "options": ["confidently", "eagerly", "located"],
+        "options": [
+          "confidently",
+          "eagerly",
+          "located"
+        ],
         "answer": "confidently",
         "hint": "Stand tall and speak without doubt!",
         "explanation": "\"confidently\" means sure of oneself and one's abilities."
@@ -1429,7 +808,11 @@
         "category": "vocabulary",
         "instruction": "Fill in the blank with the right Power Word:",
         "text": "I waited ___ for my turn to play.",
-        "options": ["eagerly", "confidently", "located"],
+        "options": [
+          "eagerly",
+          "confidently",
+          "located"
+        ],
         "answer": "eagerly",
         "hint": "You couldn't wait to play next — with lots of excitement!",
         "explanation": "I waited eagerly for my turn to play."
@@ -1439,7 +822,11 @@
         "category": "vocabulary",
         "instruction": "Fill in the blank with the right Power Word:",
         "text": "We need to find a good travel ___ to plan our trip.",
-        "options": ["agency", "mystery", "seeps"],
+        "options": [
+          "agency",
+          "mystery",
+          "seeps"
+        ],
         "answer": "agency",
         "hint": "Which office or company helps people plan travel?",
         "explanation": "A travel agency provides a service to plan trips!"
@@ -1449,7 +836,11 @@
         "category": "vocabulary",
         "instruction": "Fill in the blank with the right Power Word:",
         "text": "She spoke ___ in front of the class.",
-        "options": ["confidently", "eagerly", "business"],
+        "options": [
+          "confidently",
+          "eagerly",
+          "business"
+        ],
         "answer": "confidently",
         "hint": "She felt sure of herself when speaking!",
         "explanation": "She spoke confidently in front of the class."
@@ -1459,7 +850,11 @@
         "category": "vocabulary",
         "instruction": "Fill in the blank with the right Power Word:",
         "text": "He is a very good baseball player, a real ___.",
-        "options": ["ace", "agency", "mystery"],
+        "options": [
+          "ace",
+          "agency",
+          "mystery"
+        ],
         "answer": "ace",
         "hint": "Which short word means an expert or star player?",
         "explanation": "An ace is a person who is very good at something!"
@@ -1469,7 +864,11 @@
         "category": "vocabulary",
         "instruction": "Power Words Match — Pick the Power Word from The Puddle Puzzle:",
         "text": "Which word means the opposite of pours out?",
-        "options": ["seeps", "eagerly", "ace"],
+        "options": [
+          "seeps",
+          "eagerly",
+          "ace"
+        ],
         "answer": "seeps",
         "hint": "Instead of pouring out fast, water slowly leaks little by little.",
         "explanation": "\"seeps\" means flows slowly — the opposite of pours out!"
@@ -1479,7 +878,11 @@
         "category": "vocabulary",
         "instruction": "Power Words Match — Pick the Power Word from The Puddle Puzzle:",
         "text": "Which word names a place where people work to help others?",
-        "options": ["agency", "mystery", "seeps"],
+        "options": [
+          "agency",
+          "mystery",
+          "seeps"
+        ],
         "answer": "agency",
         "hint": "This organization provides a helpful service.",
         "explanation": "An \"agency\" is a place or company where people work to help others."
@@ -1489,7 +892,11 @@
         "category": "vocabulary",
         "instruction": "Power Words Match — Pick the Power Word from The Puddle Puzzle:",
         "text": "Which word do you use to tell where something is?",
-        "options": ["located", "business", "confidently"],
+        "options": [
+          "located",
+          "business",
+          "confidently"
+        ],
         "answer": "located",
         "hint": "Where is your school? It is ___ near the park!",
         "explanation": "\"located\" tells where something is found or placed."
@@ -1499,7 +906,11 @@
         "category": "vocabulary",
         "instruction": "Power Words Match — Pick the Power Word from The Puddle Puzzle:",
         "text": "Which word names something that is unknown or hard to understand?",
-        "options": ["mystery", "agency", "eagerly"],
+        "options": [
+          "mystery",
+          "agency",
+          "eagerly"
+        ],
         "answer": "mystery",
         "hint": "Think of a puzzle you need clues to figure out!",
         "explanation": "A \"mystery\" is something unknown or hard to understand."
@@ -1509,7 +920,11 @@
         "category": "vocabulary",
         "instruction": "Power Words Match — Pick the Power Word from The Puddle Puzzle:",
         "text": "Which word describes how you act when you feel sure you can do something well?",
-        "options": ["confidently", "eagerly", "located"],
+        "options": [
+          "confidently",
+          "eagerly",
+          "located"
+        ],
         "answer": "confidently",
         "hint": "When you believe in yourself, you act ___!",
         "explanation": "\"confidently\" means sure of oneself and one's abilities."
@@ -1519,7 +934,11 @@
         "category": "vocabulary",
         "instruction": "Power Words Match — Pick the Power Word from The Puddle Puzzle:",
         "text": "Which word describes how you would act if you really wanted to go to the park?",
-        "options": ["eagerly", "confidently", "mystery"],
+        "options": [
+          "eagerly",
+          "confidently",
+          "mystery"
+        ],
         "answer": "eagerly",
         "hint": "When you really want something, you get ready with excitement!",
         "explanation": "\"eagerly\" means wanting very much to do something."
@@ -1529,7 +948,11 @@
         "category": "vocabulary",
         "instruction": "Power Words Match — Pick the Power Word from The Puddle Puzzle:",
         "text": "Which word describes what happens at a place where people shop?",
-        "options": ["business", "agency", "seeps"],
+        "options": [
+          "business",
+          "agency",
+          "seeps"
+        ],
         "answer": "business",
         "hint": "Making, buying, and selling goods is ___!",
         "explanation": "\"business\" is the making, buying, and selling of goods or services."
@@ -1539,7 +962,11 @@
         "category": "vocabulary",
         "instruction": "Power Words Match — Pick the Power Word from The Puddle Puzzle:",
         "text": "Which word means really good?",
-        "options": ["ace", "located", "business"],
+        "options": [
+          "ace",
+          "located",
+          "business"
+        ],
         "answer": "ace",
         "hint": "A very skilled player or top helper is an ___!",
         "explanation": "\"ace\" means excellent or really good."
@@ -1549,7 +976,11 @@
         "category": "nouns",
         "instruction": "Add -s or -es to make the plural:",
         "text": "What is the plural of \"dog\"?",
-        "options": ["dogs", "doges", "dog"],
+        "options": [
+          "dogs",
+          "doges",
+          "dog"
+        ],
         "answer": "dogs",
         "hint": "Most nouns just add -s.",
         "explanation": "Most nouns add -s: dog → dogs."
@@ -1559,7 +990,11 @@
         "category": "nouns",
         "instruction": "Add -s or -es to make the plural:",
         "text": "What is the plural of \"bus\"?",
-        "options": ["buss", "buses", "bus"],
+        "options": [
+          "buss",
+          "buses",
+          "bus"
+        ],
         "answer": "buses",
         "hint": "Look at the end of bus: it ends in s!",
         "explanation": "Nouns ending in s add -es: bus → buses."
@@ -1569,7 +1004,11 @@
         "category": "nouns",
         "instruction": "Add -s or -es to make the plural:",
         "text": "What is the plural of \"watch\"?",
-        "options": ["watchs", "watchies", "watches"],
+        "options": [
+          "watchs",
+          "watchies",
+          "watches"
+        ],
         "answer": "watches",
         "hint": "Watch ends in ch!",
         "explanation": "Nouns ending in ch add -es: watch → watches."
@@ -1579,7 +1018,11 @@
         "category": "nouns",
         "instruction": "Add -s or -es to make the plural:",
         "text": "What is the plural of \"glass\"?",
-        "options": ["glasses", "glass's", "glasss"],
+        "options": [
+          "glasses",
+          "glass's",
+          "glasss"
+        ],
         "answer": "glasses",
         "hint": "Glass ends in s!",
         "explanation": "Nouns ending in s add -es: glass → glasses."
@@ -1589,7 +1032,11 @@
         "category": "nouns",
         "instruction": "Know your noun rules:",
         "text": "A noun names a ___, place, animal, or thing.",
-        "options": ["person", "blend", "verb"],
+        "options": [
+          "person",
+          "blend",
+          "verb"
+        ],
         "answer": "person",
         "hint": "Think of the 4 things a noun names!",
         "explanation": "A noun names a person, place, animal, or thing."
@@ -1627,7 +1074,11 @@
         "category": "nouns",
         "instruction": "Look at the picture. Choose the singular or plural noun:",
         "text": "🍎  (One)",
-        "options": ["apple", "apples", "applees"],
+        "options": [
+          "apple",
+          "apples",
+          "applees"
+        ],
         "answer": "apple",
         "hint": "How many? Just ONE!",
         "explanation": "One apple is singular: apple."
@@ -1637,7 +1088,11 @@
         "category": "nouns",
         "instruction": "Look at the picture. Choose the singular or plural noun:",
         "text": "🍎 🍎 🍎  (More than one — 3)",
-        "options": ["apples", "apple", "appleses"],
+        "options": [
+          "apples",
+          "apple",
+          "appleses"
+        ],
         "answer": "apples",
         "hint": "There are 3 (more than one) → add -s!",
         "explanation": "Three is more than one, so add -s: apples."
@@ -1647,7 +1102,11 @@
         "category": "nouns",
         "instruction": "Look at the picture. Choose the singular or plural noun:",
         "text": "🐶  (One)",
-        "options": ["dog", "dogs", "doges"],
+        "options": [
+          "dog",
+          "dogs",
+          "doges"
+        ],
         "answer": "dog",
         "hint": "Just ONE puppy!",
         "explanation": "One dog is singular: dog."
@@ -1657,7 +1116,11 @@
         "category": "nouns",
         "instruction": "Look at the picture. Choose the singular or plural noun:",
         "text": "🐶 🐶  (More than one — 2)",
-        "options": ["dogs", "dog", "doges"],
+        "options": [
+          "dogs",
+          "dog",
+          "doges"
+        ],
         "answer": "dogs",
         "hint": "There are 2 → plural adds -s!",
         "explanation": "Two is more than one: dogs."
@@ -1667,7 +1130,11 @@
         "category": "nouns",
         "instruction": "Look at the picture. Choose the singular or plural noun:",
         "text": "📘  (One)",
-        "options": ["book", "books", "bookes"],
+        "options": [
+          "book",
+          "books",
+          "bookes"
+        ],
         "answer": "book",
         "hint": "Count the book: only ONE!",
         "explanation": "One book is singular: book."
@@ -1677,7 +1144,11 @@
         "category": "nouns",
         "instruction": "Look at the picture. Choose the singular or plural noun:",
         "text": "📘 📘 📘  (More than one — 3)",
-        "options": ["books", "book", "bookes"],
+        "options": [
+          "books",
+          "book",
+          "bookes"
+        ],
         "answer": "books",
         "hint": "More than one book → add -s!",
         "explanation": "Three books is plural: books."
@@ -1687,7 +1158,11 @@
         "category": "nouns",
         "instruction": "Look at the picture. Choose the singular or plural noun:",
         "text": "👧  (One)",
-        "options": ["girl", "girls", "girles"],
+        "options": [
+          "girl",
+          "girls",
+          "girles"
+        ],
         "answer": "girl",
         "hint": "Just ONE girl!",
         "explanation": "One girl is singular: girl."
@@ -1697,7 +1172,11 @@
         "category": "nouns",
         "instruction": "Look at the picture. Choose the singular or plural noun:",
         "text": "👧 👧 👧  (More than one — 3)",
-        "options": ["girls", "girl", "girles"],
+        "options": [
+          "girls",
+          "girl",
+          "girles"
+        ],
         "answer": "girls",
         "hint": "Three girls → plural adds -s!",
         "explanation": "Three is more than one: girls."
@@ -1707,7 +1186,11 @@
         "category": "nouns",
         "instruction": "Add -s or -es to make the plural:",
         "text": "What is the plural of \"cat\"? 🐱🐱",
-        "options": ["cats", "cates", "cat"],
+        "options": [
+          "cats",
+          "cates",
+          "cat"
+        ],
         "answer": "cats",
         "hint": "Most nouns just add -s!",
         "explanation": "Add -s to cat: cats."
@@ -1717,7 +1200,11 @@
         "category": "nouns",
         "instruction": "Add -s or -es to make the plural:",
         "text": "What is the plural of \"book\"? 📚",
-        "options": ["books", "bookes", "book"],
+        "options": [
+          "books",
+          "bookes",
+          "book"
+        ],
         "answer": "books",
         "hint": "Most nouns just add -s!",
         "explanation": "Add -s to book: books."
@@ -1727,7 +1214,11 @@
         "category": "nouns",
         "instruction": "Add -s or -es to make the plural:",
         "text": "What is the plural of \"chair\"? 🪑🪑",
-        "options": ["chairs", "chaires", "chair"],
+        "options": [
+          "chairs",
+          "chaires",
+          "chair"
+        ],
         "answer": "chairs",
         "hint": "Does chair end in s, x, ch, or sh? No, so just add -s!",
         "explanation": "Add -s to chair: chairs."
@@ -1737,7 +1228,11 @@
         "category": "nouns",
         "instruction": "Add -s or -es to make the plural:",
         "text": "What is the plural of \"tree\"? 🌳🌳",
-        "options": ["trees", "treees", "tree"],
+        "options": [
+          "trees",
+          "treees",
+          "tree"
+        ],
         "answer": "trees",
         "hint": "Most nouns just add -s!",
         "explanation": "Add -s to tree: trees."
@@ -1747,7 +1242,11 @@
         "category": "nouns",
         "instruction": "Add -s or -es to make the plural:",
         "text": "What is the plural of \"box\"? 📦📦",
-        "options": ["boxes", "boxs", "box"],
+        "options": [
+          "boxes",
+          "boxs",
+          "box"
+        ],
         "answer": "boxes",
         "hint": "Box ends in x!",
         "explanation": "Nouns ending in x add -es: box → boxes."
@@ -1757,7 +1256,11 @@
         "category": "nouns",
         "instruction": "Add -s or -es to make the plural:",
         "text": "What is the plural of \"brush\"? 🪥🪥",
-        "options": ["brushes", "brushs", "brush"],
+        "options": [
+          "brushes",
+          "brushs",
+          "brush"
+        ],
         "answer": "brushes",
         "hint": "Brush ends in sh!",
         "explanation": "Nouns ending in sh add -es: brush → brushes."
@@ -1767,7 +1270,11 @@
         "category": "nouns",
         "instruction": "To name each picture, add -s or -es to the one correct word:",
         "text": "🦊 🦊  (fox / frog)",
-        "options": ["foxes", "frogs", "foxs"],
+        "options": [
+          "foxes",
+          "frogs",
+          "foxs"
+        ],
         "answer": "foxes",
         "hint": "The picture shows foxes. Fox ends in x → add -es!",
         "explanation": "fox ends in x, so add -es: foxes!"
@@ -1777,7 +1284,11 @@
         "category": "nouns",
         "instruction": "To name each picture, add -s or -es to the one correct word:",
         "text": "🌍 🌍  (grade / globe)",
-        "options": ["globes", "grades", "globe"],
+        "options": [
+          "globes",
+          "grades",
+          "globe"
+        ],
         "answer": "globes",
         "hint": "Pick the world model (globe) and add -s for more than one!",
         "explanation": "There are two globes: globe + -s → globes!"
@@ -1787,7 +1298,11 @@
         "category": "nouns",
         "instruction": "To name each picture, add -s or -es to the one correct word:",
         "text": "🐍 🐍  (stake / snake)",
-        "options": ["snakes", "stakes", "snake"],
+        "options": [
+          "snakes",
+          "stakes",
+          "snake"
+        ],
         "answer": "snakes",
         "hint": "Pick the slithering animal and add -s for two!",
         "explanation": "There are two snakes: snake + -s → snakes!"
@@ -1797,7 +1312,11 @@
         "category": "nouns",
         "instruction": "To name each picture, add -s or -es to the one correct word:",
         "text": "🚌 🚌  (bus / gas)",
-        "options": ["buses", "gases", "buss"],
+        "options": [
+          "buses",
+          "gases",
+          "buss"
+        ],
         "answer": "buses",
         "hint": "Bus ends in s → add -es!",
         "explanation": "bus ends in s, so add -es: buses!"
@@ -1807,7 +1326,11 @@
         "category": "nouns",
         "instruction": "To name each picture, add -s or -es to the one correct word:",
         "text": "🇪🇬 🇪🇬  (flag / frog)",
-        "options": ["flags", "frogs", "flag"],
+        "options": [
+          "flags",
+          "frogs",
+          "flag"
+        ],
         "answer": "flags",
         "hint": "Pick flag and add -s for more than one!",
         "explanation": "There are two flags: flag + -s → flags!"
@@ -1817,7 +1340,11 @@
         "category": "nouns",
         "instruction": "To name each picture, add -s or -es to the one correct word:",
         "text": "🌹 🌹  (robe / rose)",
-        "options": ["roses", "robes", "rose"],
+        "options": [
+          "roses",
+          "robes",
+          "rose"
+        ],
         "answer": "roses",
         "hint": "Pick the flower (rose) and add -s for two!",
         "explanation": "There are two roses: rose + -s → roses!"
@@ -1827,7 +1354,11 @@
         "category": "agreement",
         "instruction": "Choose the correct verb for the sentence:",
         "text": "Plants and trees ___ in the forest.",
-        "options": ["grow", "grows", "growing"],
+        "options": [
+          "grow",
+          "grows",
+          "growing"
+        ],
         "answer": "grow",
         "hint": "Plants and trees = more than one subject!",
         "explanation": "Plural subject → no -s: Plants and trees grow."
@@ -1837,7 +1368,11 @@
         "category": "agreement",
         "instruction": "Choose the correct verb for the sentence:",
         "text": "Greta ___ for her backpack.",
-        "options": ["look", "looks", "looking"],
+        "options": [
+          "look",
+          "looks",
+          "looking"
+        ],
         "answer": "looks",
         "hint": "Greta is ONE person.",
         "explanation": "Singular subject → add -s: Greta looks."
@@ -1847,7 +1382,11 @@
         "category": "agreement",
         "instruction": "Choose the correct verb for the sentence:",
         "text": "The dart ___ the target.",
-        "options": ["miss", "misses", "missing"],
+        "options": [
+          "miss",
+          "misses",
+          "missing"
+        ],
         "answer": "misses",
         "hint": "The dart is ONE thing, and miss ends in s.",
         "explanation": "One thing + verb ending in s → add -es: misses."
@@ -1871,7 +1410,11 @@
         "category": "agreement",
         "instruction": "Choose the correct verb for the sentence:",
         "text": "He ___ orange juice every day.",
-        "options": ["drink", "drinks", "drinking"],
+        "options": [
+          "drink",
+          "drinks",
+          "drinking"
+        ],
         "answer": "drinks",
         "hint": "Remember: He, She, It — the -s must fit!",
         "explanation": "With \"He\", add -s: He drinks."
@@ -1881,7 +1424,11 @@
         "category": "agreement",
         "instruction": "Choose the correct verb for the sentence:",
         "text": "The worker ___ cement.",
-        "options": ["mix", "mixes", "mixs"],
+        "options": [
+          "mix",
+          "mixes",
+          "mixs"
+        ],
         "answer": "mixes",
         "hint": "The worker is ONE person, and mix ends in x.",
         "explanation": "Singular subject + verb ending in x → add -es: mixes."
@@ -1891,7 +1438,11 @@
         "category": "agreement",
         "instruction": "Choose the correct verb for the sentence:",
         "text": "Mom ___ my muddy shoes.",
-        "options": ["wash", "washes", "washing"],
+        "options": [
+          "wash",
+          "washes",
+          "washing"
+        ],
         "answer": "washes",
         "hint": "Mom is ONE person, and wash ends in sh.",
         "explanation": "Singular subject + verb ending in sh → add -es: washes."
@@ -1915,7 +1466,11 @@
         "category": "agreement",
         "instruction": "Choose the correct verb for each sentence:",
         "text": "My friend ___ the man a ticket.",
-        "options": ["hands", "hand", "handing"],
+        "options": [
+          "hands",
+          "hand",
+          "handing"
+        ],
         "answer": "hands",
         "hint": "Is \"My friend\" one person or more than one?",
         "explanation": "My friend is ONE person → add -s: hands."
@@ -1925,7 +1480,11 @@
         "category": "agreement",
         "instruction": "Choose the correct verb for each sentence:",
         "text": "We ___ for help finding our seats.",
-        "options": ["ask", "asks", "asking"],
+        "options": [
+          "ask",
+          "asks",
+          "asking"
+        ],
         "answer": "ask",
         "hint": "I, You, We, They — no -s, hooray!",
         "explanation": "With \"We\", use no -s: ask."
@@ -1935,7 +1494,11 @@
         "category": "agreement",
         "instruction": "Choose the correct verb for each sentence:",
         "text": "The kids ___ at the end of the movie.",
-        "options": ["cheer", "cheers", "cheering"],
+        "options": [
+          "cheer",
+          "cheers",
+          "cheering"
+        ],
         "answer": "cheer",
         "hint": "\"The kids\" means more than one!",
         "explanation": "Plural subject → no -s: The kids cheer."
@@ -1945,7 +1508,11 @@
         "category": "agreement",
         "instruction": "Choose the correct verb for each sentence:",
         "text": "My mom ___ the movie, too.",
-        "options": ["likes", "like", "liking"],
+        "options": [
+          "likes",
+          "like",
+          "liking"
+        ],
         "answer": "likes",
         "hint": "My mom is ONE person!",
         "explanation": "Singular subject → add -s: My mom likes."
@@ -1955,7 +1522,11 @@
         "category": "agreement",
         "instruction": "Choose the correct verb for each sentence:",
         "text": "My friends ___ to catch the bus.",
-        "options": ["run", "runs", "running"],
+        "options": [
+          "run",
+          "runs",
+          "running"
+        ],
         "answer": "run",
         "hint": "\"My friends\" is plural (more than one)!",
         "explanation": "More than one friend → no -s: My friends run."
@@ -1965,7 +1536,11 @@
         "category": "agreement",
         "instruction": "Choose the correct verb for each sentence:",
         "text": "Stars ___ up the sky.",
-        "options": ["light", "lights", "lighting"],
+        "options": [
+          "light",
+          "lights",
+          "lighting"
+        ],
         "answer": "light",
         "hint": "\"Stars\" is plural (more than one star)!",
         "explanation": "Plural subject → no -s: Stars light up the sky."
@@ -1975,7 +1550,11 @@
         "category": "agreement",
         "instruction": "Choose the correct verb for each sentence:",
         "text": "Dwayne ___ to catch the ball.",
-        "options": ["jumps", "jump", "jumping"],
+        "options": [
+          "jumps",
+          "jump",
+          "jumping"
+        ],
         "answer": "jumps",
         "hint": "Dwayne is ONE person!",
         "explanation": "Singular subject → add -s: Dwayne jumps."
@@ -1985,7 +1564,11 @@
         "category": "agreement",
         "instruction": "Choose the correct verb for each sentence:",
         "text": "Coach Alex ___ the skates.",
-        "options": ["fixes", "fix", "fixing"],
+        "options": [
+          "fixes",
+          "fix",
+          "fixing"
+        ],
         "answer": "fixes",
         "hint": "Coach Alex is ONE person, and fix ends in x.",
         "explanation": "One person + verb ending in x → add -es: fixes."
@@ -1995,7 +1578,11 @@
         "category": "agreement",
         "instruction": "Choose the correct verb for each sentence:",
         "text": "The goalie ___ over the puck.",
-        "options": ["hunches", "hunch", "hunching"],
+        "options": [
+          "hunches",
+          "hunch",
+          "hunching"
+        ],
         "answer": "hunches",
         "hint": "The goalie is ONE player, and hunch ends in ch.",
         "explanation": "One person + verb ending in ch → add -es: hunches."
@@ -2005,7 +1592,11 @@
         "category": "agreement",
         "instruction": "Choose the correct verb for each sentence:",
         "text": "The hockey players ___ onto the ice.",
-        "options": ["rush", "rushes", "rushing"],
+        "options": [
+          "rush",
+          "rushes",
+          "rushing"
+        ],
         "answer": "rush",
         "hint": "\"The hockey players\" is plural!",
         "explanation": "More than one player → no -es: rush."
@@ -2015,7 +1606,11 @@
         "category": "agreement",
         "instruction": "Choose the correct verb for each sentence:",
         "text": "The parents ___ the two teams play.",
-        "options": ["watch", "watches", "watching"],
+        "options": [
+          "watch",
+          "watches",
+          "watching"
+        ],
         "answer": "watch",
         "hint": "\"The parents\" means more than one parent!",
         "explanation": "Plural subject → no -es: watch."
@@ -2067,7 +1662,11 @@
         "category": "agreement",
         "instruction": "Choose the correct verb to match the subject:",
         "text": "I ___ for the ticket.",
-        "options": ["reach", "reaches", "reaching"],
+        "options": [
+          "reach",
+          "reaches",
+          "reaching"
+        ],
         "answer": "reach",
         "hint": "I, You, We, They — no -s or -es!",
         "explanation": "With \"I\", do not add -s or -es: I reach."
@@ -2077,7 +1676,11 @@
         "category": "agreement",
         "instruction": "Choose the correct verb to match the subject:",
         "text": "He ___ very cold.",
-        "options": ["looks", "look", "looking"],
+        "options": [
+          "looks",
+          "look",
+          "looking"
+        ],
         "answer": "looks",
         "hint": "He, She, It — the -s must fit!",
         "explanation": "With \"He\", add -s: He looks."
@@ -2087,7 +1690,11 @@
         "category": "agreement",
         "instruction": "Choose the correct verb to match the subject:",
         "text": "They ___ when we score.",
-        "options": ["cheer", "cheers", "cheering"],
+        "options": [
+          "cheer",
+          "cheers",
+          "cheering"
+        ],
         "answer": "cheer",
         "hint": "I, You, We, They — no -s, hooray!",
         "explanation": "With \"They\", do not add -s: They cheer."
@@ -2097,7 +1704,11 @@
         "category": "agreement",
         "instruction": "Choose the correct verb to match the subject:",
         "text": "You ___ the truth.",
-        "options": ["tell", "tells", "telling"],
+        "options": [
+          "tell",
+          "tells",
+          "telling"
+        ],
         "answer": "tell",
         "hint": "I, You, We, They — no -s, hooray!",
         "explanation": "With \"You\", do not add -s: You tell."
@@ -2107,7 +1718,11 @@
         "category": "agreement",
         "instruction": "Choose the correct verb to match the subject:",
         "text": "It ___ later than 6:00.",
-        "options": ["seems", "seem", "seeming"],
+        "options": [
+          "seems",
+          "seem",
+          "seeming"
+        ],
         "answer": "seems",
         "hint": "He, She, It — the -s must fit!",
         "explanation": "With \"It\", add -s: It seems."
@@ -2117,7 +1732,11 @@
         "category": "agreement",
         "instruction": "Choose the correct verb to match the subject:",
         "text": "Cows ___ in the field.",
-        "options": ["graze", "grazes", "grazing"],
+        "options": [
+          "graze",
+          "grazes",
+          "grazing"
+        ],
         "answer": "graze",
         "hint": "Cows = more than one cow!",
         "explanation": "Plural subject → no -s: Cows graze."
@@ -2127,7 +1746,11 @@
         "category": "agreement",
         "instruction": "Choose the correct verb to match the subject:",
         "text": "She ___ out a funny movie.",
-        "options": ["picks", "pick", "picking"],
+        "options": [
+          "picks",
+          "pick",
+          "picking"
+        ],
         "answer": "picks",
         "hint": "He, She, It — the -s must fit!",
         "explanation": "With \"She\", add -s: She picks."
@@ -2137,7 +1760,11 @@
         "category": "agreement",
         "instruction": "Choose the correct verb to match the subject:",
         "text": "The train ___ down the tracks.",
-        "options": ["chugs", "chug", "chugging"],
+        "options": [
+          "chugs",
+          "chug",
+          "chugging"
+        ],
         "answer": "chugs",
         "hint": "The train is ONE thing!",
         "explanation": "Singular subject → add -s: The train chugs."
@@ -2147,7 +1774,11 @@
         "category": "agreement",
         "instruction": "Choose the correct verb to match the subject:",
         "text": "Flowers ___ in the spring.",
-        "options": ["bloom", "blooms", "blooming"],
+        "options": [
+          "bloom",
+          "blooms",
+          "blooming"
+        ],
         "answer": "bloom",
         "hint": "Flowers = more than one!",
         "explanation": "Plural subject → no -s: Flowers bloom."
@@ -2251,7 +1882,11 @@
         "category": "agreement",
         "instruction": "Choose the correct present-tense verb:",
         "text": "He ___ the car. 🚗",
-        "options": ["wash", "washes", "washing"],
+        "options": [
+          "wash",
+          "washes",
+          "washing"
+        ],
         "answer": "washes",
         "hint": "\"He\" + wash (ends in sh) → add -es!",
         "explanation": "With \"He\" and wash, add -es: He washes the car."
@@ -2261,7 +1896,11 @@
         "category": "agreement",
         "instruction": "Choose the correct present-tense verb:",
         "text": "I ___ breakfast in the morning. 🥣",
-        "options": ["eat", "eats", "eating"],
+        "options": [
+          "eat",
+          "eats",
+          "eating"
+        ],
         "answer": "eat",
         "hint": "I, You, We, They — no -s, hooray!",
         "explanation": "With \"I\", use the base verb without -s: I eat."
@@ -2271,7 +1910,11 @@
         "category": "agreement",
         "instruction": "Choose the correct present-tense verb:",
         "text": "They ___ early. ⏰",
-        "options": ["sleeping", "sleeps", "sleep"],
+        "options": [
+          "sleeping",
+          "sleeps",
+          "sleep"
+        ],
         "answer": "sleep",
         "hint": "I, You, We, They — no -s, hooray!",
         "explanation": "With \"They\", use the base verb without -s: They sleep."
@@ -2281,7 +1924,11 @@
         "category": "agreement",
         "instruction": "Choose the correct present-tense verb:",
         "text": "Hend ___ her teeth in the morning. 🦷",
-        "options": ["brush", "brushes", "brushing"],
+        "options": [
+          "brush",
+          "brushes",
+          "brushing"
+        ],
         "answer": "brushes",
         "hint": "Hend is ONE person, and brush ends in sh!",
         "explanation": "Singular subject + sh ending → add -es: Hend brushes."
@@ -2291,7 +1938,11 @@
         "category": "agreement",
         "instruction": "Choose the correct present-tense verb:",
         "text": "Ahmed ___ a story. 📖",
-        "options": ["read", "reads", "reading"],
+        "options": [
+          "read",
+          "reads",
+          "reading"
+        ],
         "answer": "reads",
         "hint": "Ahmed is ONE person!",
         "explanation": "Singular subject → add -s: Ahmed reads."
@@ -2301,7 +1952,11 @@
         "category": "agreement",
         "instruction": "Choose the correct present-tense verb:",
         "text": "Ali ___ after school. ⚽",
-        "options": ["play", "plays", "playing"],
+        "options": [
+          "play",
+          "plays",
+          "playing"
+        ],
         "answer": "plays",
         "hint": "Ali is ONE person!",
         "explanation": "Singular subject → add -s: Ali plays."
@@ -2311,7 +1966,11 @@
         "category": "agreement",
         "instruction": "Choose the correct present-tense verb:",
         "text": "I ___ up at seven o'clock. 🛏️",
-        "options": ["wake", "wakes", "waking"],
+        "options": [
+          "wake",
+          "wakes",
+          "waking"
+        ],
         "answer": "wake",
         "hint": "I, You, We, They — no -s, hooray!",
         "explanation": "With \"I\", keep the base verb without -s: I wake."
@@ -2321,7 +1980,11 @@
         "category": "agreement",
         "instruction": "Choose the correct present-tense verb:",
         "text": "She ___ in her notebook. 📓",
-        "options": ["write", "writing", "writes"],
+        "options": [
+          "write",
+          "writing",
+          "writes"
+        ],
         "answer": "writes",
         "hint": "He, She, It — the -s must fit!",
         "explanation": "With \"She\", add -s: She writes."
@@ -2331,7 +1994,11 @@
         "category": "agreement",
         "instruction": "Choose the correct present-tense verb:",
         "text": "Aya ___ her desk. 🪑",
-        "options": ["clean", "cleans", "cleaning"],
+        "options": [
+          "clean",
+          "cleans",
+          "cleaning"
+        ],
         "answer": "cleans",
         "hint": "Aya is ONE person!",
         "explanation": "Singular subject → add -s: Aya cleans."
@@ -2341,7 +2008,11 @@
         "category": "agreement",
         "instruction": "Choose the correct present-tense verb:",
         "text": "I ___ a picture. 🎨",
-        "options": ["draws", "drawing", "draw"],
+        "options": [
+          "draws",
+          "drawing",
+          "draw"
+        ],
         "answer": "draw",
         "hint": "I, You, We, They — no -s, hooray!",
         "explanation": "With \"I\", keep the base verb without -s: I draw."
@@ -2351,7 +2022,11 @@
         "category": "agreement",
         "instruction": "Choose the correct present-tense verb:",
         "text": "They ___ on chairs. 🪑",
-        "options": ["sit", "sitting", "sits"],
+        "options": [
+          "sit",
+          "sitting",
+          "sits"
+        ],
         "answer": "sit",
         "hint": "I, You, We, They — no -s, hooray!",
         "explanation": "With \"They\", keep the base verb without -s: They sit."
@@ -2361,7 +2036,11 @@
         "category": "agreement",
         "instruction": "Choose the correct present-tense verb:",
         "text": "My teacher ___ me at school. 👩‍🏫",
-        "options": ["teach", "teaches", "teaching"],
+        "options": [
+          "teach",
+          "teaches",
+          "teaching"
+        ],
         "answer": "teaches",
         "hint": "My teacher is ONE person, and teach ends in ch!",
         "explanation": "Singular subject + ch ending → add -es: My teacher teaches."
@@ -2371,7 +2050,11 @@
         "category": "agreement",
         "instruction": "Choose the correct present-tense verb:",
         "text": "My mother ___ me. ❤️",
-        "options": ["help", "helping", "helps"],
+        "options": [
+          "help",
+          "helping",
+          "helps"
+        ],
         "answer": "helps",
         "hint": "My mother is ONE person!",
         "explanation": "Singular subject → add -s: My mother helps."

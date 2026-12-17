@@ -104,29 +104,14 @@ export function selectWeekQuizQuestions(quizConfig, explicitPlayerId = null, ter
 
 /**
  * Helper to turn any structured week JSON file (like week1.json or future week2.json)
- * into clickable Q2 English lesson, worksheet practice & quiz topics.
+ * into clickable Q2 English worksheet practice & quiz topics.
  */
 export function createWeekTopics(weekData) {
   const weekId = weekData.weekId || 'week1';
   const weekTitle = weekData.weekTitle || 'Week 1';
   const weekSubtitle = weekData.weekSubtitle || '';
 
-  const lessonTopics = (weekData.lessons || []).map((lesson) => ({
-    id: lesson.id,
-    weekId,
-    weekTitle,
-    weekSubtitle,
-    mode: 'lesson',
-    title: lesson.title,
-    icon: lesson.icon || '📖',
-    description: lesson.description,
-    hint: lesson.hint,
-    cardCount: (lesson.cards || []).length,
-    lessonData: lesson,
-    levels: [1]
-  }));
-
-  const topics = [...lessonTopics];
+  const topics = [];
 
   if (weekData.quiz && Array.isArray(weekData.practices)) {
     weekData.practices.forEach((practice) => {
@@ -190,7 +175,7 @@ export default {
   icon: '📚',
   color: '#EC4899',
   lightColor: '#FDF2F8',
-  description: 'Week 1 lessons, flashcards, worksheet practices, and quiz for Grade 2 superstars!',
+  description: 'Week 1 worksheet practices and final quiz for Grade 2 superstars!',
   topics: [
     ...createWeekTopics(week1Data)
   ]

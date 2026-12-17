@@ -112,9 +112,9 @@ describe('School Term Registry, Routes, Migration & UI Isolation', () => {
     ]);
     expect(q2Subjects.map((s) => s.icon)).toEqual(['📚', '🔢', '🔬', '🌍', '🇩🇪', '📖']);
 
-    // English is active with Week 1 topics (4 lessons + 4 worksheet practices + 1 final quiz)
+    // English is active with Week 1 worksheet practices and final quiz (4 practices + 1 final quiz)
     expect(isSubjectActive(q2Subjects[0])).toBe(true);
-    expect(q2Subjects[0].topics.length).toBe(9);
+    expect(q2Subjects[0].topics.length).toBe(5);
 
     // Math is active with Operations Revision (4 topics) + Measuring Revision (4 topics)
     expect(isSubjectActive(q2Subjects[1])).toBe(true);
@@ -132,9 +132,9 @@ describe('School Term Registry, Routes, Migration & UI Isolation', () => {
     expect(isSubjectActive(q2Subjects[4])).toBe(true);
     expect(q2Subjects[4].topics.length).toBe(7);
 
-    // Reading is unlocked with Week 1 Elements of Drama (3 lessons + 3 practices + 1 final quiz)
+    // Reading is unlocked with Week 1 Elements of Drama practices and final quiz (3 practices + 1 final quiz)
     expect(isSubjectActive(q2Subjects[5])).toBe(true);
-    expect(q2Subjects[5].topics.length).toBe(7);
+    expect(q2Subjects[5].topics.length).toBe(4);
   });
 
   it('3. every Q1 topic (and Q1 Review) is reachable via its canonical /#/q1/<subject>/<topic> route', () => {
@@ -418,10 +418,11 @@ describe('School Term Registry, Routes, Migration & UI Isolation', () => {
     expect(parentHtml).toContain('8');
   });
 
-  it('9. Q2 English Week 1 validates all 4 flashcard lessons, mini-activities, 4 worksheet practices, and 142-question bank (sampling 10 with >=2 per category)', () => {
+  it('9. Q2 English Week 1 validates 4 worksheet practices and 142-question bank without lessons (sampling 10 with >=2 per category)', () => {
     const q2English = getSubjectByTermAndId('q2', 'english');
     expect(isSubjectActive(q2English)).toBe(true);
-    expect(week1Data.lessons.length).toBe(4);
+    expect(q2English.topics.length).toBe(5);
+    expect(week1Data.lessons).toBeUndefined();
     expect(week1Data.practices.length).toBe(4);
     expect(week1Data.quiz.questions.length).toBe(142);
 
@@ -486,24 +487,12 @@ describe('School Term Registry, Routes, Migration & UI Isolation', () => {
       })
     ));
     expect(topicsHtml).toContain('Week 1');
-    expect(topicsHtml).toContain('Lesson 1: Blends with L, R, S');
+    expect(topicsHtml).not.toContain('Lesson 1: Blends with L, R, S');
     expect(topicsHtml).toContain('Worksheet 1: Blends &amp; Spelling');
     expect(topicsHtml).toContain('Worksheet 4: Subject-Verb &amp; Writing');
     expect(topicsHtml).toContain('Week 1 Final Quiz');
 
-    const lessonTopic = getTopicByTermSubjectAndId('q2', 'english', 'w1_lesson1_blends');
-    expect(lessonTopic).toBeTruthy();
-    const flashcardHtml = clean(renderToString(
-      React.createElement(FlashcardLesson, {
-        player: { name: 'Maya', avatar: 'fox', stars: 0 },
-        termId: 'q2',
-        subject: q2English,
-        topic: lessonTopic,
-        settings: { soundEnabled: true, spokenPraiseEnabled: true }
-      })
-    ));
-    expect(flashcardHtml).toContain(`Card 1 of ${week1Data.lessons[0].cards.length}`);
-    expect(flashcardHtml).toContain('Sort it!');
+    expect(getTopicByTermSubjectAndId('q2', 'english', 'w1_lesson1_blends')).toBeNull();
 
     const quizTopic = getTopicByTermSubjectAndId('q2', 'english', 'w1_final_quiz');
     const summaryHtml = clean(renderToString(
@@ -529,54 +518,44 @@ describe('School Term Registry, Routes, Migration & UI Isolation', () => {
     expect(summaryHtml).toContain('Practice the ones I missed (2)');
   });
 
-  it('10. every card in all 4 Week 1 lessons has a visible example sentence with highlighted target word(s) on the front card', () => {
+  it('10. FlashcardLesson renders visible example sentences with highlighted target word(s) on the front card', () => {
     const clean = (html) => html.replace(/<!-- -->/g, '');
     const q2English = getSubjectByTermAndId('q2', 'english');
-
-    week1Data.lessons.forEach((lesson) => {
-      expect(lesson.cards.length).toBeGreaterThan(0);
-
-      lesson.cards.forEach((card) => {
-        expect(typeof card.example).toBe('string');
-        expect(card.example.trim().length).toBeGreaterThan(8);
-
-        const targets = card.highlightWords?.length
-          ? card.highlightWords
-          : card.word
-            ? [card.word]
-            : [];
-
-        if (targets.length > 0) {
-          const { tokens } = tokenizeExampleSentence(card.example, targets);
-          const highlighted = tokens.filter((t) => t.type === 'word' && t.isTarget);
-          expect(highlighted.length).toBeGreaterThan(0);
+    const sampleLesson = {
+      id: 'sample_lesson',
+      title: 'Sample Lesson',
+      icon: '📖',
+      cards: [
+        {
+          id: 'blend-l-clip',
+          word: 'clip',
+          example: 'I use a clip to hold my paper.',
+          highlightWords: ['clip'],
+          explanation: 'cl says /kl/ as in clip.'
         }
+      ]
+    };
 
-        // Render card as first card in FlashcardLesson to ensure front shows example text
-        const html = clean(renderToString(
-          React.createElement(FlashcardLesson, {
-            player: { name: 'Maya', avatar: 'fox', stars: 0 },
-            termId: 'q2',
-            subject: q2English,
-            topic: {
-              id: `${lesson.id}_${card.id}`,
-              title: lesson.title,
-              icon: lesson.icon,
-              lessonData: { ...lesson, cards: [card] }
-            },
-            settings: { soundEnabled: true, spokenPraiseEnabled: true }
-          })
-        ));
-        expect(html).toContain('flashcard-front-example-text');
-        if (targets.length > 0) {
-          expect(html).toContain('sentence-target-word');
-        }
-      });
-    });
+    const { tokens } = tokenizeExampleSentence(sampleLesson.cards[0].example, ['clip']);
+    const highlighted = tokens.filter((t) => t.type === 'word' && t.isTarget);
+    expect(highlighted.length).toBe(1);
 
-    // Verify specific clip sentence updated per user prompt
-    const clipCard = week1Data.lessons[0].cards.find((c) => c.id === 'blend-l-clip');
-    expect(clipCard.example).toBe('I use a clip to hold my paper.');
+    const html = clean(renderToString(
+      React.createElement(FlashcardLesson, {
+        player: { name: 'Maya', avatar: 'fox', stars: 0 },
+        termId: 'q2',
+        subject: q2English,
+        topic: {
+          id: 'sample_lesson_clip',
+          title: sampleLesson.title,
+          icon: sampleLesson.icon,
+          lessonData: sampleLesson
+        },
+        settings: { soundEnabled: true, spokenPraiseEnabled: true }
+      })
+    ));
+    expect(html).toContain('flashcard-front-example-text');
+    expect(html).toContain('sentence-target-word');
   });
 
   it('11. speech audio helper resolves GitHub Pages subpaths cleanly, sequences clips on one Audio element, and falls back to Web Speech for dynamic texts', () => {
@@ -701,34 +680,36 @@ describe('School Term Registry, Routes, Migration & UI Isolation', () => {
         expect(fs.statSync(mp3Path).size).toBeGreaterThan(100);
       };
 
-      // Every Q2 English Week 1 card, mini-activity & worksheet/quiz question/passage/options
-      week1Data.lessons.forEach((lesson) => {
-        lesson.cards.forEach((card) => {
-          assertAudioClipExists(card.word || card.frontTitle);
-          assertAudioClipExists(card.explanation);
-          assertAudioClipExists(card.example);
-          (card.examples || []).forEach((ex) => assertAudioClipExists(ex));
+      // Every Q2 English Week 1 worksheet/quiz question/passage/options
+      if (Array.isArray(week1Data.lessons)) {
+        week1Data.lessons.forEach((lesson) => {
+          lesson.cards.forEach((card) => {
+            assertAudioClipExists(card.word || card.frontTitle);
+            assertAudioClipExists(card.explanation);
+            assertAudioClipExists(card.example);
+            (card.examples || []).forEach((ex) => assertAudioClipExists(ex));
+          });
+          const act = lesson.activity;
+          if (act?.type === 'sort_buckets') {
+            act.items.forEach((it) => assertAudioClipExists(it.word));
+          } else if (act?.type === 'tap_plural') {
+            act.items.forEach((it) => {
+              assertAudioClipExists(`What is the plural of ${it.singular}?`);
+              it.options.forEach((opt) => assertAudioClipExists(opt));
+            });
+          } else if (act?.type === 'fix_sentence') {
+            act.items.forEach((it) => {
+              assertAudioClipExists(`Fix the sentence: ${it.wrongSentence}`);
+              it.options.forEach((opt) => assertAudioClipExists(opt));
+            });
+          } else if (act?.type === 'match_pairs') {
+            act.allPairs.forEach(([w, m]) => {
+              assertAudioClipExists(w);
+              assertAudioClipExists(m);
+            });
+          }
         });
-        const act = lesson.activity;
-        if (act?.type === 'sort_buckets') {
-          act.items.forEach((it) => assertAudioClipExists(it.word));
-        } else if (act?.type === 'tap_plural') {
-          act.items.forEach((it) => {
-            assertAudioClipExists(`What is the plural of ${it.singular}?`);
-            it.options.forEach((opt) => assertAudioClipExists(opt));
-          });
-        } else if (act?.type === 'fix_sentence') {
-          act.items.forEach((it) => {
-            assertAudioClipExists(`Fix the sentence: ${it.wrongSentence}`);
-            it.options.forEach((opt) => assertAudioClipExists(opt));
-          });
-        } else if (act?.type === 'match_pairs') {
-          act.allPairs.forEach(([w, m]) => {
-            assertAudioClipExists(w);
-            assertAudioClipExists(m);
-          });
-        }
-      });
+      }
       week1Data.quiz.questions.forEach((q) => {
         if (q.instruction) assertAudioClipExists(q.instruction.replace(/[:]+$/, ''));
         if (q.passage?.title) assertAudioClipExists(q.passage.title);
@@ -782,28 +763,30 @@ describe('School Term Registry, Routes, Migration & UI Isolation', () => {
         if (q.explanation) assertAudioClipExists(q.explanation, 'en-US');
       });
 
-      // Every Q2 Reading Week 1 (Elements of Drama) card, mini-activity, passage, and quiz item
-      readingWeek1Data.lessons.forEach((lesson) => {
-        lesson.cards.forEach((card) => {
-          assertAudioClipExists(card.word || card.frontTitle, 'en-US');
-          assertAudioClipExists(card.explanation, 'en-US');
-          assertAudioClipExists(card.example, 'en-US');
+      // Every Q2 Reading Week 1 (Elements of Drama) practice, passage, and quiz item
+      if (Array.isArray(readingWeek1Data.lessons)) {
+        readingWeek1Data.lessons.forEach((lesson) => {
+          lesson.cards.forEach((card) => {
+            assertAudioClipExists(card.word || card.frontTitle, 'en-US');
+            assertAudioClipExists(card.explanation, 'en-US');
+            assertAudioClipExists(card.example, 'en-US');
+          });
+          const act = lesson.activity;
+          if (act?.type === 'match_pairs') {
+            act.allPairs.forEach(([left, right]) => {
+              assertAudioClipExists(left, 'en-US');
+              assertAudioClipExists(right, 'en-US');
+            });
+          } else if (act?.type === 'tap_choice') {
+            act.items.forEach((it) => {
+              assertAudioClipExists(it.prompt, 'en-US');
+              if (it.targetText) assertAudioClipExists(it.targetText, 'en-US');
+              it.options.forEach((opt) => assertAudioClipExists(opt, 'en-US'));
+              assertAudioClipExists(it.explanation, 'en-US');
+            });
+          }
         });
-        const act = lesson.activity;
-        if (act?.type === 'match_pairs') {
-          act.allPairs.forEach(([left, right]) => {
-            assertAudioClipExists(left, 'en-US');
-            assertAudioClipExists(right, 'en-US');
-          });
-        } else if (act?.type === 'tap_choice') {
-          act.items.forEach((it) => {
-            assertAudioClipExists(it.prompt, 'en-US');
-            if (it.targetText) assertAudioClipExists(it.targetText, 'en-US');
-            it.options.forEach((opt) => assertAudioClipExists(opt, 'en-US'));
-            assertAudioClipExists(it.explanation, 'en-US');
-          });
-        }
-      });
+      }
       readingWeek1Data.quiz.questions.forEach((q) => {
         if (q.instruction) assertAudioClipExists(q.instruction.replace(/[:]+$/, ''), 'en-US');
         if (q.passage?.title) assertAudioClipExists(q.passage.title, 'en-US');
@@ -1000,56 +983,16 @@ describe('School Term Registry, Routes, Migration & UI Isolation', () => {
     expect(colorLessonHtml).toContain('Color Splash Pop!');
   });
 
-  it('14. Q2 Reading Week 1 (Elements of Drama) validates all 3 flashcard lessons (20 cards with target highlights), 3 practices, 45-question bank, and mini script passages', () => {
+  it('14. Q2 Reading Week 1 (Elements of Drama) validates 3 practices, 45-question bank, and mini script passages without lessons', () => {
     const q2Reading = getSubjectByTermAndId('q2', 'reading');
     expect(isSubjectActive(q2Reading)).toBe(true);
     expect(q2Reading.icon).toBe('📖');
-    expect(q2Reading.topics.length).toBe(7);
-    expect(readingWeek1Data.lessons.length).toBe(3);
+    expect(q2Reading.topics.length).toBe(4);
+    expect(readingWeek1Data.lessons).toBeUndefined();
     expect(readingWeek1Data.practices.length).toBe(3);
     expect(readingWeek1Data.quiz.questions.length).toBe(45);
 
     const clean = (html) => html.replace(/<!-- -->/g, '');
-    let totalCards = 0;
-
-    readingWeek1Data.lessons.forEach((lesson) => {
-      lesson.cards.forEach((card) => {
-        totalCards += 1;
-        expect(typeof card.example).toBe('string');
-        expect(card.example.trim().length).toBeGreaterThan(8);
-        expect(typeof card.explanation).toBe('string');
-        expect(card.explanation.trim().length).toBeGreaterThan(8);
-
-        const targets = card.highlightWords?.length
-          ? card.highlightWords
-          : card.word
-            ? [card.word]
-            : [];
-        expect(targets.length).toBeGreaterThan(0);
-
-        const { tokens } = tokenizeExampleSentence(card.example, targets);
-        const highlighted = tokens.filter((t) => t.type === 'word' && t.isTarget);
-        expect(highlighted.length).toBeGreaterThan(0);
-
-        const html = clean(renderToString(
-          React.createElement(FlashcardLesson, {
-            player: { name: 'Maya', avatar: 'fox', stars: 0 },
-            termId: 'q2',
-            subject: q2Reading,
-            topic: {
-              id: `${lesson.id}_${card.id}`,
-              title: lesson.title,
-              icon: lesson.icon,
-              lessonData: { ...lesson, cards: [card] }
-            },
-            settings: { soundEnabled: true, spokenPraiseEnabled: true }
-          })
-        ));
-        expect(html).toContain('flashcard-front-example-text');
-        expect(html).toContain('sentence-target-word');
-      });
-    });
-    expect(totalCards).toBe(20);
 
     // Validate all 45 quiz questions
     const seenIds = new Set();
@@ -1104,9 +1047,12 @@ describe('School Term Registry, Routes, Migration & UI Isolation', () => {
         subject: q2Reading
       })
     ));
-    expect(topicsHtml).toContain('Lesson 1: What is Drama? (Story vs. Play)');
-    expect(topicsHtml).toContain('Lesson 2: The 8 Elements of Drama');
-    expect(topicsHtml).toContain('Lesson 3: Scenes &amp; Reading a Mini Script');
+    expect(topicsHtml).not.toContain('Lesson 1: What is Drama? (Story vs. Play)');
+    expect(topicsHtml).not.toContain('Lesson 2: The 8 Elements of Drama');
+    expect(topicsHtml).not.toContain('Lesson 3: Scenes &amp; Reading a Mini Script');
+    expect(topicsHtml).toContain('Practice 1: Drama &amp; Story vs. Play');
+    expect(topicsHtml).toContain('Practice 2: The 8 Elements of Drama');
+    expect(topicsHtml).toContain('Practice 3: Scenes &amp; Mini Script Detective');
     expect(topicsHtml).toContain('Week 1 Final Quiz: Elements of Drama');
 
     const scriptQ = readingWeek1Data.quiz.questions.find((q) => q.id === 'q2-rd-w1-scn-05');
