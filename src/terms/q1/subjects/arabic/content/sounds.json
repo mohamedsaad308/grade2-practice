@@ -1,0 +1,880 @@
+{
+  "weekId": "ar_sec2_sounds",
+  "weekTitle": "2. Letter Sounds & Harakat (الأصوات)",
+  "weekSubtitle": "Learn how Fatha (ـَ), Kasra (ـِ), Damma (ـُ), Sukun (ـْ), and Long Vowels (ا و ي) change every letter sound!",
+  "sectionIcon": "🎵",
+  "lessons": [
+    {
+      "id": "q1_ar_lesson_short_vowels",
+      "title": "Lesson 1: Short Vowels — Fatha, Kasra & Damma (ـَ  ـِ  ـُ)",
+      "icon": "😮",
+      "lang": "ar-EG",
+      "description": "Meet the 3 fun short vowel signs: Fatha opens wide (/a/), Kasra smiles low (/i/), and Damma makes a circle (/u/)!",
+      "hint": "Fatha = line on TOP; Kasra = line BELOW; Damma = little curl on TOP!",
+      "cards": [
+        {
+          "id": "ar-har-fatha-rule",
+          "kind": "intro",
+          "groupLabel": "Vowel 1 • الفَتْحَة (Fatha)",
+          "frontTitle": "Fatha (ـَ) — Open Wide!",
+          "emoji": "😮⬆️",
+          "frontHint": "A small slanted line ABOVE the letter makes an /a/ sound!",
+          "backTitle": "Fatha Sound: /a/",
+          "explanation": "Fatha sits ON TOP of a letter and tells your mouth to open happily for a short /a/ sound — like بَ (ba), تَ (ta), سَ (sa)!",
+          "example": "بَطَّة",
+          "exampleLang": "ar-EG",
+          "highlightWords": [
+            "بَطَّة"
+          ],
+          "exampleTranslation": "Batta (Duck) starts with Fatha بَ (ba)!",
+          "arabicVisual": {
+            "type": "haraka_sound",
+            "syllable": "بَ",
+            "harakaName": "Fatha (ـَ)",
+            "mouthCue": "😮 Open mouth up! Short /a/",
+            "exampleWord": "بَطَّة",
+            "exampleEmoji": "🦆",
+            "badgeColor": "#059669"
+          },
+          "tip": "Think \"Fatha = Face opens UP!\""
+        },
+        {
+          "id": "ar-har-kasra-rule",
+          "kind": "intro",
+          "groupLabel": "Vowel 2 • الكَسْرَة (Kasra)",
+          "frontTitle": "Kasra (ـِ) — Smile Low!",
+          "emoji": "😊⬇️",
+          "frontHint": "A small slanted line UNDER the letter makes an /i/ sound!",
+          "backTitle": "Kasra Sound: /i/",
+          "explanation": "Kasra sits UNDER a letter and makes you smile wide for a short /i/ (like \"in\") sound — بِ (bi), تِ (ti), سِ (si)!",
+          "example": "بِنْت",
+          "exampleLang": "ar-EG",
+          "highlightWords": [
+            "بِنْت"
+          ],
+          "exampleTranslation": "Bint (Girl) starts with Kasra بِ (bi)!",
+          "arabicVisual": {
+            "type": "haraka_sound",
+            "syllable": "بِ",
+            "harakaName": "Kasra (ـِ)",
+            "mouthCue": "😊 Smile wide down low! Short /i/",
+            "exampleWord": "بِنْت",
+            "exampleEmoji": "👧",
+            "badgeColor": "#0284C7"
+          },
+          "tip": "Kasra sits DOWN below the letter!"
+        },
+        {
+          "id": "ar-har-damma-rule",
+          "kind": "intro",
+          "groupLabel": "Vowel 3 • الضَّمَّة (Damma)",
+          "frontTitle": "Damma (ـُ) — Little O Lips!",
+          "emoji": "😗⭕",
+          "frontHint": "A tiny curly loop ABOVE the letter makes a /u/ sound!",
+          "backTitle": "Damma Sound: /u/",
+          "explanation": "Damma looks like a tiny Waaw (و) sitting ON TOP of a letter and makes a round /u/ (like \"put\") sound — بُ (bu), تُ (tu), سُ (su)!",
+          "example": "بُرْتُقَال",
+          "exampleLang": "ar-EG",
+          "highlightWords": [
+            "بُرْتُقَال"
+          ],
+          "exampleTranslation": "Burtuqaal (Orange) starts with Damma بُ (bu)!",
+          "arabicVisual": {
+            "type": "haraka_sound",
+            "syllable": "بُ",
+            "harakaName": "Damma (ـُ)",
+            "mouthCue": "😗 Make a circle! Short /u/",
+            "exampleWord": "بُرْتُقَال",
+            "exampleEmoji": "🍊",
+            "badgeColor": "#D97706"
+          },
+          "tip": "Damma curls just like a tiny و on top!"
+        },
+        {
+          "id": "ar-har-alif-trio",
+          "kind": "vocab",
+          "groupLabel": "Alif Sounds • أَ  إِ  أُ",
+          "word": "أَ  •  إِ  •  أُ",
+          "wordLang": "ar-EG",
+          "emoji": "🦁🪡👂",
+          "transcription": "a • i • u",
+          "translation": "أَسَد (Lion) • إِبْرَة (Needle) • أُذُن (Ear)",
+          "explanation": "With Fatha (أَ) hamza sits on top; with Kasra (إِ) hamza moves under; with Damma (أُ) hamza sits on top!",
+          "example": "أَسَد",
+          "exampleLang": "ar-EG",
+          "highlightWords": [
+            "أَسَد"
+          ],
+          "exampleTranslation": "Asad (Lion) starts with أَ!"
+        },
+        {
+          "id": "ar-har-taa-trio",
+          "kind": "vocab",
+          "groupLabel": "Taa Sounds • تَ  تِ  تُ",
+          "word": "تَ  •  تِ  •  تُ",
+          "wordLang": "ar-EG",
+          "emoji": "🌴🐊🍎",
+          "transcription": "ta • ti • tu",
+          "translation": "تَمْر (Dates) • تِمْسَاح (Crocodile) • تُفَّاح (Apple)",
+          "explanation": "One letter ت makes three different sounds depending on its Haraka: ta, ti, tu!",
+          "example": "تِمْسَاح",
+          "exampleLang": "ar-EG",
+          "highlightWords": [
+            "تِمْسَاح"
+          ],
+          "exampleTranslation": "Timsaah (Crocodile) starts with تِ (ti)!"
+        },
+        {
+          "id": "ar-har-seen-trio",
+          "kind": "vocab",
+          "groupLabel": "Seen Sounds • سَ  سِ  سُ",
+          "word": "سَ  •  سِ  •  سُ",
+          "wordLang": "ar-EG",
+          "emoji": "🐟🎪🐢",
+          "transcription": "sa • si • su",
+          "translation": "سَمَكَة (Fish) • سِيرْك (Circus) • سُلَحْفَاة (Turtle)",
+          "explanation": "Hear how س changes sound: سَ (sa) in سَمَكَة, سِ (si) in سِيرْك, and سُ (su) in سُلَحْفَاة!",
+          "example": "سُلَحْفَاة",
+          "exampleLang": "ar-EG",
+          "highlightWords": [
+            "سُلَحْفَاة"
+          ],
+          "exampleTranslation": "Sulafaah (Turtle) starts with سُ (su)!"
+        }
+      ],
+      "activity": {
+        "type": "tap_choice",
+        "instruction": "Listen carefully and tap the matching Haraka or syllable sound!",
+        "title": "Haraka Sound Pop! 🎵",
+        "itemLang": "ar-EG",
+        "optionsLang": "ar-EG",
+        "items": [
+          {
+            "id": "ar-mini-har-1",
+            "prompt": "Listen to the word and pick the starting sound with Fatha, Kasra, or Damma:",
+            "targetText": "بَطَّة",
+            "options": [
+              "بَ",
+              "بِ",
+              "بُ"
+            ],
+            "answer": "بَ",
+            "explanation": "بَطَّة (Duck) begins with Fatha بَ (ba)!"
+          },
+          {
+            "id": "ar-mini-har-2",
+            "prompt": "Listen to the word and pick the starting sound:",
+            "targetText": "بِنْت",
+            "options": [
+              "بِ",
+              "بَ",
+              "بُ"
+            ],
+            "answer": "بِ",
+            "explanation": "بِنْت (Girl) begins with Kasra بِ (bi)!"
+          },
+          {
+            "id": "ar-mini-har-3",
+            "prompt": "Listen to the word and pick the starting sound:",
+            "targetText": "تُفَّاح",
+            "options": [
+              "تُ",
+              "تَ",
+              "تِ"
+            ],
+            "answer": "تُ",
+            "explanation": "تُفَّاح (Apple) begins with Damma تُ (tu)!"
+          },
+          {
+            "id": "ar-mini-har-4",
+            "prompt": "Listen to the word and pick the starting sound:",
+            "targetText": "أَسَد",
+            "options": [
+              "أَ",
+              "إِ",
+              "أُ"
+            ],
+            "answer": "أَ",
+            "explanation": "أَسَد (Lion) begins with Fatha أَ (a)!"
+          },
+          {
+            "id": "ar-mini-har-5",
+            "prompt": "Listen to the word and pick the starting sound:",
+            "targetText": "تِمْسَاح",
+            "options": [
+              "تِ",
+              "تَ",
+              "تُ"
+            ],
+            "answer": "تِ",
+            "explanation": "تِمْسَاح (Crocodile) begins with Kasra تِ (ti)!"
+          },
+          {
+            "id": "ar-mini-har-6",
+            "prompt": "Listen to the word and pick the starting sound:",
+            "targetText": "سُلَحْفَاة",
+            "options": [
+              "سُ",
+              "سَ",
+              "سِ"
+            ],
+            "answer": "سُ",
+            "explanation": "سُلَحْفَاة (Turtle) begins with Damma سُ (su)!"
+          }
+        ]
+      }
+    },
+    {
+      "id": "q1_ar_lesson_sukun_long",
+      "title": "Lesson 2: Sukun (ـْ) & Long Vowels (ا  و  ي)",
+      "icon": "🎶",
+      "lang": "ar-EG",
+      "description": "Learn the gentle Sukun stop sign (ـْ) and how Long Alif (ـَا), Long Waw (ـُو), and Long Ya (ـِي) stretch sounds long!",
+      "hint": "Short vowels are quick (1 beat); Long Mudood stretch out (2+ beats)! Sukun pauses softly!",
+      "cards": [
+        {
+          "id": "ar-sukun-rule",
+          "kind": "intro",
+          "groupLabel": "Quiet Sign • السُّكُون (Sukun)",
+          "frontTitle": "Sukun (ـْ) — Gentle Stop!",
+          "emoji": "✋🤫",
+          "frontHint": "A tiny empty circle ABOVE a letter means stop smoothly — no vowel!",
+          "backTitle": "Sukun Pause",
+          "explanation": "Sukun (ـْ) sits on a letter to stop its sound gently, like لْ in كَلْب (kalb - dog) or مْ in شَمْس (shams - sun)!",
+          "example": "شَمْس",
+          "exampleLang": "ar-EG",
+          "highlightWords": [
+            "شَمْس"
+          ],
+          "exampleTranslation": "Shams (Sun) pauses on مْ with Sukun!",
+          "arabicVisual": {
+            "type": "haraka_sound",
+            "syllable": "مْ",
+            "harakaName": "Sukun (ـْ)",
+            "mouthCue": "✋ Gentle stop! No vowel sound",
+            "exampleWord": "شَمْس",
+            "exampleEmoji": "☀️",
+            "badgeColor": "#7C3AED"
+          },
+          "tip": "A letter with Sukun always hugs the letter before it!"
+        },
+        {
+          "id": "ar-madd-alif-rule",
+          "kind": "intro",
+          "groupLabel": "Long Vowel 1 • مَدّ بِالأَلِف",
+          "frontTitle": "Long Alif (ـَا) — Stretch /aa/!",
+          "emoji": "🎶⬆️",
+          "frontHint": "Fatha + Alif (ا) stretches /a/ nice and long!",
+          "backTitle": "Long Alif (ـَا)",
+          "explanation": "When Fatha is followed by Alif (ـَا), hold the /aa/ sound twice as long: بَا (baa), تَا (taa), كِتَاب (kitaab)!",
+          "example": "كِتَاب",
+          "exampleLang": "ar-EG",
+          "highlightWords": [
+            "كِتَاب"
+          ],
+          "exampleTranslation": "Kitaab (Book) stretches تَا long!",
+          "arabicVisual": {
+            "type": "haraka_sound",
+            "syllable": "بَا",
+            "harakaName": "Long Alif (ـَا)",
+            "mouthCue": "🎶 Stretch open /aaa/ for 2 beats!",
+            "exampleWord": "كِتَاب",
+            "exampleEmoji": "📖",
+            "badgeColor": "#059669"
+          }
+        },
+        {
+          "id": "ar-madd-waw-rule",
+          "kind": "intro",
+          "groupLabel": "Long Vowel 2 • مَدّ بِالوَاو",
+          "frontTitle": "Long Waw (ـُو) — Stretch /oo/!",
+          "emoji": "🎶⭕",
+          "frontHint": "Damma + Waw (و) stretches /oo/ nice and long!",
+          "backTitle": "Long Waw (ـُو)",
+          "explanation": "When Damma is followed by Waw (ـُو), hold the /oo/ sound long: بُو (boo), تُوت (toot - berries), عُصْفُور (bird)!",
+          "example": "عُصْفُور",
+          "exampleLang": "ar-EG",
+          "highlightWords": [
+            "عُصْفُور"
+          ],
+          "exampleTranslation": "Usfoor (Bird) stretches فُو long!",
+          "arabicVisual": {
+            "type": "haraka_sound",
+            "syllable": "بُو",
+            "harakaName": "Long Waw (ـُو)",
+            "mouthCue": "🎶 Stretch /oooo/ for 2 beats!",
+            "exampleWord": "عُصْفُور",
+            "exampleEmoji": "🐦",
+            "badgeColor": "#D97706"
+          }
+        },
+        {
+          "id": "ar-madd-yaa-rule",
+          "kind": "intro",
+          "groupLabel": "Long Vowel 3 • مَدّ بِاليَاء",
+          "frontTitle": "Long Ya (ـِي) — Stretch /ee/!",
+          "emoji": "🎶😊",
+          "frontHint": "Kasra + Ya (ي) stretches /ee/ nice and long!",
+          "backTitle": "Long Ya (ـِي)",
+          "explanation": "When Kasra is followed by Ya (ـِي), hold the /ee/ sound long: بِي (bee), تِين (teen - fig), فِيل (feel - elephant)!",
+          "example": "فِيل",
+          "exampleLang": "ar-EG",
+          "highlightWords": [
+            "فِيل"
+          ],
+          "exampleTranslation": "Feel (Elephant) stretches فِي long!",
+          "arabicVisual": {
+            "type": "haraka_sound",
+            "syllable": "بِي",
+            "harakaName": "Long Ya (ـِي)",
+            "mouthCue": "🎶 Stretch /eeee/ for 2 beats!",
+            "exampleWord": "فِيل",
+            "exampleEmoji": "🐘",
+            "badgeColor": "#0284C7"
+          }
+        }
+      ],
+      "activity": {
+        "type": "tap_choice",
+        "instruction": "Listen to the word and pick which Long Vowel or Sukun it has!",
+        "title": "Long Vowels & Sukun Quest! 🎶",
+        "itemLang": "ar-EG",
+        "optionsLang": "en-US",
+        "items": [
+          {
+            "id": "ar-mini-lng-1",
+            "prompt": "Which long vowel stretches inside:",
+            "targetText": "فِيل",
+            "options": [
+              "Long Ya (ـِي)",
+              "Long Alif (ـَا)",
+              "Long Waw (ـُو)"
+            ],
+            "answer": "Long Ya (ـِي)",
+            "explanation": "فِيل (feel) stretches Kasra + Ya (فِي)!"
+          },
+          {
+            "id": "ar-mini-lng-2",
+            "prompt": "Which long vowel stretches inside:",
+            "targetText": "كِتَاب",
+            "options": [
+              "Long Alif (ـَا)",
+              "Long Ya (ـِي)",
+              "Long Waw (ـُو)"
+            ],
+            "answer": "Long Alif (ـَا)",
+            "explanation": "كِتَاب (kitaab) stretches Fatha + Alif (تَا)!"
+          },
+          {
+            "id": "ar-mini-lng-3",
+            "prompt": "Which long vowel stretches inside:",
+            "targetText": "تُوت",
+            "options": [
+              "Long Waw (ـُو)",
+              "Long Alif (ـَا)",
+              "Long Ya (ـِي)"
+            ],
+            "answer": "Long Waw (ـُو)",
+            "explanation": "تُوت (toot) stretches Damma + Waw (تُو)!"
+          },
+          {
+            "id": "ar-mini-lng-4",
+            "prompt": "Which letter pauses softly with Sukun (ـْ) inside:",
+            "targetText": "شَمْس",
+            "options": [
+              "م (Meem)",
+              "ش (Sheen)",
+              "س (Seen)"
+            ],
+            "answer": "م (Meem)",
+            "explanation": "شَمْس (shams) has a Sukun circle above مْ!"
+          }
+        ]
+      }
+    }
+  ],
+  "practices": [
+    {
+      "id": "q1_ar_practice_short_vowels",
+      "category": "short_vowels",
+      "practiceLabel": "Sounds Practice 1",
+      "title": "Practice 1: 😮 Short Vowels (Fatha, Kasra, Damma)",
+      "icon": "😮",
+      "description": "Identify Fatha (ـَ), Kasra (ـِ), and Damma (ـُ) sounds and match starting Harakat!",
+      "hint": "Fatha is on TOP (/a/), Kasra is BELOW (/i/), and Damma curls on TOP (/u/)!",
+      "questionCount": 10
+    },
+    {
+      "id": "q1_ar_practice_sukun_long",
+      "category": "sukun_long",
+      "practiceLabel": "Sounds Practice 2",
+      "title": "Practice 2: 🎶 Sukun & Long Vowels (ا  و  ي)",
+      "icon": "🎶",
+      "description": "Spot Sukun pause letters and distinguish Long Alif, Long Waw, and Long Ya words!",
+      "hint": "Long Alif follows Fatha (ـَا), Long Waw follows Damma (ـُو), and Long Ya follows Kasra (ـِي)!",
+      "questionCount": 10
+    }
+  ],
+  "quiz": {
+    "id": "q1_ar_quiz_sounds",
+    "title": "Section 2 Quiz: Letter Sounds Master",
+    "icon": "🏆",
+    "description": "10 mixed questions testing Fatha, Kasra, Damma, Sukun, and Long Vowels!",
+    "hint": "Listen to how short or long the vowel sounds, and look closely above and below each letter!",
+    "questions": [
+      {
+        "id": "q1-ar-snd-sv01",
+        "category": "short_vowels",
+        "instruction": "Look at the Haraka sign and choose its name:",
+        "text": "Which short vowel sits ABOVE a letter for a short /a/ sound?",
+        "options": [
+          "Fatha (ـَ)",
+          "Kasra (ـِ)",
+          "Damma (ـُ)",
+          "Sukun (ـْ)"
+        ],
+        "answer": "Fatha (ـَ)",
+        "hint": "Mouth opens wide up!",
+        "explanation": "Fatha (ـَ) sits on top and makes a short /a/ sound.",
+        "arabicVisual": {
+          "type": "haraka_sound",
+          "syllable": "بَ",
+          "harakaName": "?",
+          "mouthCue": "😮 Open mouth up! Short /a/",
+          "badgeColor": "#059669"
+        }
+      },
+      {
+        "id": "q1-ar-snd-sv02",
+        "category": "short_vowels",
+        "instruction": "Look at the Haraka sign and choose its name:",
+        "text": "Which short vowel sits UNDER a letter for a short /i/ sound?",
+        "options": [
+          "Kasra (ـِ)",
+          "Fatha (ـَ)",
+          "Damma (ـُ)",
+          "Sukun (ـْ)"
+        ],
+        "answer": "Kasra (ـِ)",
+        "hint": "Only one short vowel sits UNDER the letter!",
+        "explanation": "Kasra (ـِ) sits under the letter and makes a short /i/ sound.",
+        "arabicVisual": {
+          "type": "haraka_sound",
+          "syllable": "بِ",
+          "harakaName": "?",
+          "mouthCue": "😊 Smile wide down low! Short /i/",
+          "badgeColor": "#0284C7"
+        }
+      },
+      {
+        "id": "q1-ar-snd-sv03",
+        "category": "short_vowels",
+        "instruction": "Look at the Haraka sign and choose its name:",
+        "text": "Which short vowel looks like a tiny curl ABOVE a letter for /u/?",
+        "options": [
+          "Damma (ـُ)",
+          "Fatha (ـَ)",
+          "Kasra (ـِ)",
+          "Sukun (ـْ)"
+        ],
+        "answer": "Damma (ـُ)",
+        "hint": "Make a little circle with your lips!",
+        "explanation": "Damma (ـُ) sits on top like a tiny و and makes a short /u/ sound.",
+        "arabicVisual": {
+          "type": "haraka_sound",
+          "syllable": "بُ",
+          "harakaName": "?",
+          "mouthCue": "😗 Make a circle! Short /u/",
+          "badgeColor": "#D97706"
+        }
+      },
+      {
+        "id": "q1-ar-snd-sv04",
+        "category": "short_vowels",
+        "instruction": "Listen and choose the matching starting syllable:",
+        "text": "بَطَّة",
+        "textLang": "ar-EG",
+        "optionsLang": "ar-EG",
+        "options": [
+          "بَ",
+          "بِ",
+          "بُ"
+        ],
+        "answer": "بَ",
+        "hint": "Listen to the first /ba/ sound in Batta!",
+        "explanation": "بَطَّة (Duck) begins with Fatha بَ!"
+      },
+      {
+        "id": "q1-ar-snd-sv05",
+        "category": "short_vowels",
+        "instruction": "Listen and choose the matching starting syllable:",
+        "text": "بِنْت",
+        "textLang": "ar-EG",
+        "optionsLang": "ar-EG",
+        "options": [
+          "بِ",
+          "بَ",
+          "بُ"
+        ],
+        "answer": "بِ",
+        "hint": "Listen to the first /bi/ sound in Bint!",
+        "explanation": "بِنْت (Girl) begins with Kasra بِ!"
+      },
+      {
+        "id": "q1-ar-snd-sv06",
+        "category": "short_vowels",
+        "instruction": "Listen and choose the matching starting syllable:",
+        "text": "بُرْتُقَال",
+        "textLang": "ar-EG",
+        "optionsLang": "ar-EG",
+        "options": [
+          "بُ",
+          "بَ",
+          "بِ"
+        ],
+        "answer": "بُ",
+        "hint": "Listen to the first /bu/ sound in Burtuqaal!",
+        "explanation": "بُرْتُقَال (Orange) begins with Damma بُ!"
+      },
+      {
+        "id": "q1-ar-snd-sv07",
+        "category": "short_vowels",
+        "instruction": "Listen and choose the matching starting syllable:",
+        "text": "أَسَد",
+        "textLang": "ar-EG",
+        "optionsLang": "ar-EG",
+        "options": [
+          "أَ",
+          "إِ",
+          "أُ"
+        ],
+        "answer": "أَ",
+        "hint": "Lion (Asad) begins with Fatha!",
+        "explanation": "أَسَد starts with Fatha أَ!"
+      },
+      {
+        "id": "q1-ar-snd-sv08",
+        "category": "short_vowels",
+        "instruction": "Listen and choose the matching starting syllable:",
+        "text": "إِبْرَة",
+        "textLang": "ar-EG",
+        "optionsLang": "ar-EG",
+        "options": [
+          "إِ",
+          "أَ",
+          "أُ"
+        ],
+        "answer": "إِ",
+        "hint": "With Kasra, hamza drops underneath!",
+        "explanation": "إِبْرَة (Needle) starts with Kasra إِ!"
+      },
+      {
+        "id": "q1-ar-snd-sv09",
+        "category": "short_vowels",
+        "instruction": "Listen and choose the matching starting syllable:",
+        "text": "أُذُن",
+        "textLang": "ar-EG",
+        "optionsLang": "ar-EG",
+        "options": [
+          "أُ",
+          "أَ",
+          "إِ"
+        ],
+        "answer": "أُ",
+        "hint": "Ear (Udhun) starts with rounded Damma!",
+        "explanation": "أُذُن starts with Damma أُ!"
+      },
+      {
+        "id": "q1-ar-snd-sv10",
+        "category": "short_vowels",
+        "instruction": "Listen and choose the matching starting syllable:",
+        "text": "تَمْر",
+        "textLang": "ar-EG",
+        "optionsLang": "ar-EG",
+        "options": [
+          "تَ",
+          "تِ",
+          "تُ"
+        ],
+        "answer": "تَ",
+        "hint": "Tamr (Dates) begins with Fatha /ta/!",
+        "explanation": "تَمْر starts with Fatha تَ!"
+      },
+      {
+        "id": "q1-ar-snd-sv11",
+        "category": "short_vowels",
+        "instruction": "Listen and choose the matching starting syllable:",
+        "text": "تِمْسَاح",
+        "textLang": "ar-EG",
+        "optionsLang": "ar-EG",
+        "options": [
+          "تِ",
+          "تَ",
+          "تُ"
+        ],
+        "answer": "تِ",
+        "hint": "Timsaah (Crocodile) begins with Kasra /ti/!",
+        "explanation": "تِمْسَاح starts with Kasra تِ!"
+      },
+      {
+        "id": "q1-ar-snd-sv12",
+        "category": "short_vowels",
+        "instruction": "Listen and choose the matching starting syllable:",
+        "text": "تُفَّاح",
+        "textLang": "ar-EG",
+        "optionsLang": "ar-EG",
+        "options": [
+          "تُ",
+          "تَ",
+          "تِ"
+        ],
+        "answer": "تُ",
+        "hint": "Tuffaah (Apple) begins with Damma /tu/!",
+        "explanation": "تُفَّاح starts with Damma تُ!"
+      },
+      {
+        "id": "q1-ar-snd-sv13",
+        "category": "short_vowels",
+        "instruction": "Listen and choose the matching starting syllable:",
+        "text": "سَمَكَة",
+        "textLang": "ar-EG",
+        "optionsLang": "ar-EG",
+        "options": [
+          "سَ",
+          "سِ",
+          "سُ"
+        ],
+        "answer": "سَ",
+        "hint": "Samaka (Fish) opens with Fatha /sa/!",
+        "explanation": "سَمَكَة starts with Fatha سَ!"
+      },
+      {
+        "id": "q1-ar-snd-sv14",
+        "category": "short_vowels",
+        "instruction": "Listen and choose the matching starting syllable:",
+        "text": "سُلَحْفَاة",
+        "textLang": "ar-EG",
+        "optionsLang": "ar-EG",
+        "options": [
+          "سُ",
+          "سَ",
+          "سِ"
+        ],
+        "answer": "سُ",
+        "hint": "Sulafaah (Turtle) rounds with Damma /su/!",
+        "explanation": "سُلَحْفَاة starts with Damma سُ!"
+      },
+      {
+        "id": "q1-ar-snd-sv15",
+        "category": "short_vowels",
+        "instruction": "Which word starts with a Kasra (ـِ)?",
+        "text": "Find the word with Kasra at the start:",
+        "optionsLang": "ar-EG",
+        "options": [
+          "حِصَان",
+          "جَمَل",
+          "خَرُوف",
+          "أَرْنَب"
+        ],
+        "answer": "حِصَان",
+        "hint": "Listen for the /i/ sound: Hisaan (Horse)!",
+        "explanation": "حِصَان begins with Kasra حِ (hi)!"
+      },
+      {
+        "id": "q1-ar-snd-sl01",
+        "category": "sukun_long",
+        "instruction": "What does the little circle Sukun (ـْ) tell you to do?",
+        "text": "What does Sukun (ـْ) do to a letter?",
+        "options": [
+          "Pause gently with no vowel",
+          "Stretch the sound super long",
+          "Open mouth wide for /a/",
+          "Smile wide for /i/"
+        ],
+        "answer": "Pause gently with no vowel",
+        "hint": "Sukun means quiet / still!",
+        "explanation": "Sukun tells you to stop gently on the consonant with no vowel!",
+        "arabicVisual": {
+          "type": "haraka_sound",
+          "syllable": "بْ",
+          "harakaName": "Sukun (ـْ)",
+          "mouthCue": "✋ Quiet Pause!",
+          "exampleWord": "كَلْب",
+          "exampleEmoji": "🐶",
+          "badgeColor": "#7C3AED"
+        }
+      },
+      {
+        "id": "q1-ar-snd-sl02",
+        "category": "sukun_long",
+        "instruction": "Spot the letter carrying Sukun (ـْ):",
+        "text": "شَمْس",
+        "textLang": "ar-EG",
+        "options": [
+          "م (Meem)",
+          "ش (Sheen)",
+          "س (Seen)"
+        ],
+        "answer": "م (Meem)",
+        "hint": "Say shams slowly — you pause on the middle letter!",
+        "explanation": "شَمْس has a Sukun circle on top of مْ!"
+      },
+      {
+        "id": "q1-ar-snd-sl03",
+        "category": "sukun_long",
+        "instruction": "Spot the letter carrying Sukun (ـْ):",
+        "text": "كَلْب",
+        "textLang": "ar-EG",
+        "options": [
+          "ل (Laam)",
+          "ك (Kaaf)",
+          "ب (Baa)"
+        ],
+        "answer": "ل (Laam)",
+        "hint": "Say kalb — you pause on the middle letter!",
+        "explanation": "كَلْب has a Sukun circle on top of لْ!"
+      },
+      {
+        "id": "q1-ar-snd-sl04",
+        "category": "sukun_long",
+        "instruction": "Which Long Vowel stretches inside this word?",
+        "text": "كِتَاب",
+        "textLang": "ar-EG",
+        "options": [
+          "Long Alif (ـَا)",
+          "Long Waw (ـُو)",
+          "Long Ya (ـِي)"
+        ],
+        "answer": "Long Alif (ـَا)",
+        "hint": "Look at the tall stick ا after Fatha!",
+        "explanation": "كِتَاب (Book) stretches تَا with Long Alif!"
+      },
+      {
+        "id": "q1-ar-snd-sl05",
+        "category": "sukun_long",
+        "instruction": "Which Long Vowel stretches inside this word?",
+        "text": "فِيل",
+        "textLang": "ar-EG",
+        "options": [
+          "Long Ya (ـِي)",
+          "Long Alif (ـَا)",
+          "Long Waw (ـُو)"
+        ],
+        "answer": "Long Ya (ـِي)",
+        "hint": "Listen to the long /eeee/ sound!",
+        "explanation": "فِيل (Elephant) stretches فِي with Long Ya!"
+      },
+      {
+        "id": "q1-ar-snd-sl06",
+        "category": "sukun_long",
+        "instruction": "Which Long Vowel stretches inside this word?",
+        "text": "عُصْفُور",
+        "textLang": "ar-EG",
+        "options": [
+          "Long Waw (ـُو)",
+          "Long Alif (ـَا)",
+          "Long Ya (ـِي)"
+        ],
+        "answer": "Long Waw (ـُو)",
+        "hint": "Listen to the long /oooo/ sound before ر!",
+        "explanation": "عُصْفُور (Bird) stretches فُو with Long Waw!"
+      },
+      {
+        "id": "q1-ar-snd-sl07",
+        "category": "sukun_long",
+        "instruction": "Which word has a Long Alif (ـَا) stretch?",
+        "text": "Find the word with Long Alif (ـَا):",
+        "optionsLang": "ar-EG",
+        "options": [
+          "بَاب",
+          "فِيل",
+          "تُوت",
+          "بِنْت"
+        ],
+        "answer": "بَاب",
+        "hint": "Listen for the long /aaa/ sound: Baab (Door)!",
+        "explanation": "بَاب stretches بَا long with Long Alif!"
+      },
+      {
+        "id": "q1-ar-snd-sl08",
+        "category": "sukun_long",
+        "instruction": "Which word has a Long Ya (ـِي) stretch?",
+        "text": "Find the word with Long Ya (ـِي):",
+        "optionsLang": "ar-EG",
+        "options": [
+          "تِين",
+          "بَاب",
+          "تُوت",
+          "جَمَل"
+        ],
+        "answer": "تِين",
+        "hint": "Listen for the long /eee/ sound: Teen (Fig)!",
+        "explanation": "تِين stretches تِي long with Long Ya!"
+      },
+      {
+        "id": "q1-ar-snd-sl09",
+        "category": "sukun_long",
+        "instruction": "Which word has a Long Waw (ـُو) stretch?",
+        "text": "Find the word with Long Waw (ـُو):",
+        "optionsLang": "ar-EG",
+        "options": [
+          "خَرُوف",
+          "أَرْنَب",
+          "فِيل",
+          "كِتَاب"
+        ],
+        "answer": "خَرُوف",
+        "hint": "Listen for the long /ooo/ sound: Kharoof (Sheep)!",
+        "explanation": "خَرُوف stretches رُو long with Long Waw!"
+      },
+      {
+        "id": "q1-ar-snd-sl10",
+        "category": "sukun_long",
+        "instruction": "Short vs Long sound! Which syllable is LONG (2 beats)?",
+        "text": "Pick the LONG /baa/ sound:",
+        "optionsLang": "ar-EG",
+        "options": [
+          "بَا",
+          "بَ",
+          "بِ",
+          "بُ"
+        ],
+        "answer": "بَا",
+        "hint": "Long sounds bring along an extra Alif (ا), Waw (و), or Ya (ي)!",
+        "explanation": "بَا has Long Alif, so it stretches twice as long as بَ!"
+      },
+      {
+        "id": "q1-ar-snd-sl11",
+        "category": "sukun_long",
+        "instruction": "Short vs Long sound! Which syllable is LONG (2 beats)?",
+        "text": "Pick the LONG /boo/ sound:",
+        "optionsLang": "ar-EG",
+        "options": [
+          "بُو",
+          "بُ",
+          "بَ",
+          "بِ"
+        ],
+        "answer": "بُو",
+        "hint": "Damma + Waw stretches /oooo/!",
+        "explanation": "بُو has Long Waw, stretching الدَّمَّة long!"
+      },
+      {
+        "id": "q1-ar-snd-sl12",
+        "category": "sukun_long",
+        "instruction": "Short vs Long sound! Which syllable is LONG (2 beats)?",
+        "text": "Pick the LONG /bee/ sound:",
+        "optionsLang": "ar-EG",
+        "options": [
+          "بِي",
+          "بِ",
+          "بَ",
+          "بُ"
+        ],
+        "answer": "بِي",
+        "hint": "Kasra + Ya stretches /eeee/!",
+        "explanation": "بِي has Long Ya, stretching Kasra long!"
+      }
+    ]
+  }
+}

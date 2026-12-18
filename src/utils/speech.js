@@ -108,7 +108,7 @@ function indexManifest(rawManifest) {
   if (rawManifest && typeof rawManifest === 'object') {
     for (const [key, val] of Object.entries(rawManifest)) {
       if (typeof val === 'string' && val.trim()) {
-        const prefixMatch = key.match(/^(de|en):([\s\S]*)$/);
+        const prefixMatch = key.match(/^(de|ar|en):([\s\S]*)$/);
         if (prefixMatch) {
           const langPrefix = prefixMatch[1];
           const cleaned = cleanTextForSpeech(prefixMatch[2]);
@@ -192,7 +192,8 @@ export function getManifestAudioPath(text, lang = 'en-US') {
   const cleaned = cleanTextForSpeech(text);
   if (!cleaned) return null;
 
-  const langPrefix = String(lang || '').toLowerCase().startsWith('de') ? 'de' : null;
+  const normLang = String(lang || '').toLowerCase();
+  const langPrefix = normLang.startsWith('de') ? 'de' : normLang.startsWith('ar') ? 'ar' : null;
   if (langPrefix) {
     const prefixed = `${langPrefix}:${cleaned}`;
     if (manifestCache[prefixed]) return manifestCache[prefixed];

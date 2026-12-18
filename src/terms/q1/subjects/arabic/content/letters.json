@@ -1,0 +1,1749 @@
+{
+  "weekId": "ar_sec1_letters",
+  "weekTitle": "1. Arabic Letters (حروف الهجاء)",
+  "weekSubtitle": "Learn all 28 Arabic letters from Alif (أ) to Yaa (ي) with pictures, games & native pronunciation!",
+  "sectionIcon": "🔤",
+  "lessons": [
+    {
+      "id": "q1_ar_lesson_letters_1",
+      "title": "Lesson 1: Letters أ to خ (Alif to Khaa)",
+      "icon": "🐇",
+      "lang": "ar-EG",
+      "description": "Explore the first 7 Arabic letters with friendly animal & fruit pictures and match them!",
+      "hint": "Notice the dots! ب has 1 dot below, ت has 2 dots above, ث has 3 dots above.",
+      "cards": [
+        {
+          "id": "ar-card-alif",
+          "kind": "vocab",
+          "groupLabel": "Arabic Letter • Alif (أَلِف)",
+          "word": "أ",
+          "wordLang": "ar-EG",
+          "emoji": "🐇",
+          "transcription": "Alif (أَلِف)",
+          "translation": "أَرْنَب = Rabbit",
+          "explanation": "Alif (أَلِف) makes the /a/ as in apple sound! Example word: أَرْنَب (Rabbit).",
+          "example": "أَرْنَب",
+          "exampleLang": "ar-EG",
+          "highlightWords": [
+            "أَرْنَب"
+          ],
+          "exampleTranslation": "🐇 Rabbit",
+          "arabicVisual": {
+            "type": "letter_card",
+            "letter": "أ",
+            "name": "Alif (أَلِف)",
+            "soundHint": "/a/ as in apple",
+            "emoji": "🐇",
+            "word": "أَرْنَب",
+            "wordMeaning": "Rabbit",
+            "accent": "#059669"
+          },
+          "tip": "Spot the dots and shape of أ inside أَرْنَب!"
+        },
+        {
+          "id": "ar-card-baa",
+          "kind": "vocab",
+          "groupLabel": "Arabic Letter • Baa (بَاء)",
+          "word": "ب",
+          "wordLang": "ar-EG",
+          "emoji": "🦆",
+          "transcription": "Baa (بَاء)",
+          "translation": "بَطَّة = Duck",
+          "explanation": "Baa (بَاء) makes the /b/ as in ball sound! Example word: بَطَّة (Duck).",
+          "example": "بَطَّة",
+          "exampleLang": "ar-EG",
+          "highlightWords": [
+            "بَطَّة"
+          ],
+          "exampleTranslation": "🦆 Duck",
+          "arabicVisual": {
+            "type": "letter_card",
+            "letter": "ب",
+            "name": "Baa (بَاء)",
+            "soundHint": "/b/ as in ball",
+            "emoji": "🦆",
+            "word": "بَطَّة",
+            "wordMeaning": "Duck",
+            "accent": "#0284C7"
+          },
+          "tip": "Spot the dots and shape of ب inside بَطَّة!"
+        },
+        {
+          "id": "ar-card-taa",
+          "kind": "vocab",
+          "groupLabel": "Arabic Letter • Taa (تَاء)",
+          "word": "ت",
+          "wordLang": "ar-EG",
+          "emoji": "🍎",
+          "transcription": "Taa (تَاء)",
+          "translation": "تُفَّاح = Apple",
+          "explanation": "Taa (تَاء) makes the /t/ as in tiger sound! Example word: تُفَّاح (Apple).",
+          "example": "تُفَّاح",
+          "exampleLang": "ar-EG",
+          "highlightWords": [
+            "تُفَّاح"
+          ],
+          "exampleTranslation": "🍎 Apple",
+          "arabicVisual": {
+            "type": "letter_card",
+            "letter": "ت",
+            "name": "Taa (تَاء)",
+            "soundHint": "/t/ as in tiger",
+            "emoji": "🍎",
+            "word": "تُفَّاح",
+            "wordMeaning": "Apple",
+            "accent": "#DC2626"
+          },
+          "tip": "Spot the dots and shape of ت inside تُفَّاح!"
+        },
+        {
+          "id": "ar-card-thaa",
+          "kind": "vocab",
+          "groupLabel": "Arabic Letter • Thaa (ثَاء)",
+          "word": "ث",
+          "wordLang": "ar-EG",
+          "emoji": "🦊",
+          "transcription": "Thaa (ثَاء)",
+          "translation": "ثَعْلَب = Fox",
+          "explanation": "Thaa (ثَاء) makes the /th/ as in think sound! Example word: ثَعْلَب (Fox).",
+          "example": "ثَعْلَب",
+          "exampleLang": "ar-EG",
+          "highlightWords": [
+            "ثَعْلَب"
+          ],
+          "exampleTranslation": "🦊 Fox",
+          "arabicVisual": {
+            "type": "letter_card",
+            "letter": "ث",
+            "name": "Thaa (ثَاء)",
+            "soundHint": "/th/ as in think",
+            "emoji": "🦊",
+            "word": "ثَعْلَب",
+            "wordMeaning": "Fox",
+            "accent": "#EA580C"
+          },
+          "tip": "Spot the dots and shape of ث inside ثَعْلَب!"
+        },
+        {
+          "id": "ar-card-jeem",
+          "kind": "vocab",
+          "groupLabel": "Arabic Letter • Jeem (جِيم)",
+          "word": "ج",
+          "wordLang": "ar-EG",
+          "emoji": "🐪",
+          "transcription": "Jeem (جِيم)",
+          "translation": "جَمَل = Camel",
+          "explanation": "Jeem (جِيم) makes the /j/ as in jump sound! Example word: جَمَل (Camel).",
+          "example": "جَمَل",
+          "exampleLang": "ar-EG",
+          "highlightWords": [
+            "جَمَل"
+          ],
+          "exampleTranslation": "🐪 Camel",
+          "arabicVisual": {
+            "type": "letter_card",
+            "letter": "ج",
+            "name": "Jeem (جِيم)",
+            "soundHint": "/j/ as in jump",
+            "emoji": "🐪",
+            "word": "جَمَل",
+            "wordMeaning": "Camel",
+            "accent": "#D97706"
+          },
+          "tip": "Spot the dots and shape of ج inside جَمَل!"
+        },
+        {
+          "id": "ar-card-haa",
+          "kind": "vocab",
+          "groupLabel": "Arabic Letter • Haa (حَاء)",
+          "word": "ح",
+          "wordLang": "ar-EG",
+          "emoji": "🐴",
+          "transcription": "Haa (حَاء)",
+          "translation": "حِصَان = Horse",
+          "explanation": "Haa (حَاء) makes the breathy /h/ from throat sound! Example word: حِصَان (Horse).",
+          "example": "حِصَان",
+          "exampleLang": "ar-EG",
+          "highlightWords": [
+            "حِصَان"
+          ],
+          "exampleTranslation": "🐴 Horse",
+          "arabicVisual": {
+            "type": "letter_card",
+            "letter": "ح",
+            "name": "Haa (حَاء)",
+            "soundHint": "breathy /h/ from throat",
+            "emoji": "🐴",
+            "word": "حِصَان",
+            "wordMeaning": "Horse",
+            "accent": "#7C3AED"
+          },
+          "tip": "Spot the dots and shape of ح inside حِصَان!"
+        },
+        {
+          "id": "ar-card-khaa",
+          "kind": "vocab",
+          "groupLabel": "Arabic Letter • Khaa (خَاء)",
+          "word": "خ",
+          "wordLang": "ar-EG",
+          "emoji": "🐑",
+          "transcription": "Khaa (خَاء)",
+          "translation": "خَرُوف = Sheep",
+          "explanation": "Khaa (خَاء) makes the /kh/ like gentle snoring sound! Example word: خَرُوف (Sheep).",
+          "example": "خَرُوف",
+          "exampleLang": "ar-EG",
+          "highlightWords": [
+            "خَرُوف"
+          ],
+          "exampleTranslation": "🐑 Sheep",
+          "arabicVisual": {
+            "type": "letter_card",
+            "letter": "خ",
+            "name": "Khaa (خَاء)",
+            "soundHint": "/kh/ like gentle snoring",
+            "emoji": "🐑",
+            "word": "خَرُوف",
+            "wordMeaning": "Sheep",
+            "accent": "#0D9488"
+          },
+          "tip": "Spot the dots and shape of خ inside خَرُوف!"
+        }
+      ],
+      "activity": {
+        "type": "match_pairs",
+        "instruction": "Match each Arabic letter to its picture word!",
+        "title": "Match the Arabic Letters! 🧩",
+        "leftTitle": "Arabic Letter",
+        "rightTitle": "Picture Word",
+        "leftLang": "ar-EG",
+        "rightLang": "ar-EG",
+        "pairCount": 4,
+        "successNoun": "Arabic Letters",
+        "moreButtonLabel": "🔄 Match More Letters",
+        "allPairs": [
+          [
+            "أ",
+            "أَرْنَب 🐇"
+          ],
+          [
+            "ب",
+            "بَطَّة 🦆"
+          ],
+          [
+            "ت",
+            "تُفَّاح 🍎"
+          ],
+          [
+            "ث",
+            "ثَعْلَب 🦊"
+          ],
+          [
+            "ج",
+            "جَمَل 🐪"
+          ],
+          [
+            "ح",
+            "حِصَان 🐴"
+          ],
+          [
+            "خ",
+            "خَرُوف 🐑"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "q1_ar_lesson_letters_2",
+      "title": "Lesson 2: Letters د to ص (Daal to Saad)",
+      "icon": "🦒",
+      "lang": "ar-EG",
+      "description": "Meet the next 7 Arabic letters from Daal (د) to Saad (ص) with fun audio & matching!",
+      "hint": "Notice twin pairs: د/ذ, ر/ز, س/ش — dots tell them apart!",
+      "cards": [
+        {
+          "id": "ar-card-daal",
+          "kind": "vocab",
+          "groupLabel": "Arabic Letter • Daal (دَال)",
+          "word": "د",
+          "wordLang": "ar-EG",
+          "emoji": "🐻",
+          "transcription": "Daal (دَال)",
+          "translation": "دُبّ = Bear",
+          "explanation": "Daal (دَال) makes the /d/ as in door sound! Example word: دُبّ (Bear).",
+          "example": "دُبّ",
+          "exampleLang": "ar-EG",
+          "highlightWords": [
+            "دُبّ"
+          ],
+          "exampleTranslation": "🐻 Bear",
+          "arabicVisual": {
+            "type": "letter_card",
+            "letter": "د",
+            "name": "Daal (دَال)",
+            "soundHint": "/d/ as in door",
+            "emoji": "🐻",
+            "word": "دُبّ",
+            "wordMeaning": "Bear",
+            "accent": "#92400E"
+          },
+          "tip": "Spot the dots and shape of د inside دُبّ!"
+        },
+        {
+          "id": "ar-card-dhaal",
+          "kind": "vocab",
+          "groupLabel": "Arabic Letter • Dhaal (ذَال)",
+          "word": "ذ",
+          "wordLang": "ar-EG",
+          "emoji": "🐺",
+          "transcription": "Dhaal (ذَال)",
+          "translation": "ذِئْب = Wolf",
+          "explanation": "Dhaal (ذَال) makes the /th/ as in this sound! Example word: ذِئْب (Wolf).",
+          "example": "ذِئْب",
+          "exampleLang": "ar-EG",
+          "highlightWords": [
+            "ذِئْب"
+          ],
+          "exampleTranslation": "🐺 Wolf",
+          "arabicVisual": {
+            "type": "letter_card",
+            "letter": "ذ",
+            "name": "Dhaal (ذَال)",
+            "soundHint": "/th/ as in this",
+            "emoji": "🐺",
+            "word": "ذِئْب",
+            "wordMeaning": "Wolf",
+            "accent": "#475569"
+          },
+          "tip": "Spot the dots and shape of ذ inside ذِئْب!"
+        },
+        {
+          "id": "ar-card-raa",
+          "kind": "vocab",
+          "groupLabel": "Arabic Letter • Raa (رَاء)",
+          "word": "ر",
+          "wordLang": "ar-EG",
+          "emoji": "🌺",
+          "transcription": "Raa (رَاء)",
+          "translation": "رُمَّان = Pomegranate",
+          "explanation": "Raa (رَاء) makes the rolled /r/ as in run sound! Example word: رُمَّان (Pomegranate).",
+          "example": "رُمَّان",
+          "exampleLang": "ar-EG",
+          "highlightWords": [
+            "رُمَّان"
+          ],
+          "exampleTranslation": "🌺 Pomegranate",
+          "arabicVisual": {
+            "type": "letter_card",
+            "letter": "ر",
+            "name": "Raa (رَاء)",
+            "soundHint": "rolled /r/ as in run",
+            "emoji": "🌺",
+            "word": "رُمَّان",
+            "wordMeaning": "Pomegranate",
+            "accent": "#E11D48"
+          },
+          "tip": "Spot the dots and shape of ر inside رُمَّان!"
+        },
+        {
+          "id": "ar-card-zaay",
+          "kind": "vocab",
+          "groupLabel": "Arabic Letter • Zaay (زَاي)",
+          "word": "ز",
+          "wordLang": "ar-EG",
+          "emoji": "🦒",
+          "transcription": "Zaay (زَاي)",
+          "translation": "زَرَافَة = Giraffe",
+          "explanation": "Zaay (زَاي) makes the /z/ like buzzing bee sound! Example word: زَرَافَة (Giraffe).",
+          "example": "زَرَافَة",
+          "exampleLang": "ar-EG",
+          "highlightWords": [
+            "زَرَافَة"
+          ],
+          "exampleTranslation": "🦒 Giraffe",
+          "arabicVisual": {
+            "type": "letter_card",
+            "letter": "ز",
+            "name": "Zaay (زَاي)",
+            "soundHint": "/z/ like buzzing bee",
+            "emoji": "🦒",
+            "word": "زَرَافَة",
+            "wordMeaning": "Giraffe",
+            "accent": "#CA8A04"
+          },
+          "tip": "Spot the dots and shape of ز inside زَرَافَة!"
+        },
+        {
+          "id": "ar-card-seen",
+          "kind": "vocab",
+          "groupLabel": "Arabic Letter • Seen (سِين)",
+          "word": "س",
+          "wordLang": "ar-EG",
+          "emoji": "🐟",
+          "transcription": "Seen (سِين)",
+          "translation": "سَمَكَة = Fish",
+          "explanation": "Seen (سِين) makes the /s/ as in sun sound! Example word: سَمَكَة (Fish).",
+          "example": "سَمَكَة",
+          "exampleLang": "ar-EG",
+          "highlightWords": [
+            "سَمَكَة"
+          ],
+          "exampleTranslation": "🐟 Fish",
+          "arabicVisual": {
+            "type": "letter_card",
+            "letter": "س",
+            "name": "Seen (سِين)",
+            "soundHint": "/s/ as in sun",
+            "emoji": "🐟",
+            "word": "سَمَكَة",
+            "wordMeaning": "Fish",
+            "accent": "#0284C7"
+          },
+          "tip": "Spot the dots and shape of س inside سَمَكَة!"
+        },
+        {
+          "id": "ar-card-sheen",
+          "kind": "vocab",
+          "groupLabel": "Arabic Letter • Sheen (شِين)",
+          "word": "ش",
+          "wordLang": "ar-EG",
+          "emoji": "☀️",
+          "transcription": "Sheen (شِين)",
+          "translation": "شَمْس = Sun",
+          "explanation": "Sheen (شِين) makes the /sh/ as in shine sound! Example word: شَمْس (Sun).",
+          "example": "شَمْس",
+          "exampleLang": "ar-EG",
+          "highlightWords": [
+            "شَمْس"
+          ],
+          "exampleTranslation": "☀️ Sun",
+          "arabicVisual": {
+            "type": "letter_card",
+            "letter": "ش",
+            "name": "Sheen (شِين)",
+            "soundHint": "/sh/ as in shine",
+            "emoji": "☀️",
+            "word": "شَمْس",
+            "wordMeaning": "Sun",
+            "accent": "#F59E0B"
+          },
+          "tip": "Spot the dots and shape of ش inside شَمْس!"
+        },
+        {
+          "id": "ar-card-saad",
+          "kind": "vocab",
+          "groupLabel": "Arabic Letter • Saad (صَاد)",
+          "word": "ص",
+          "wordLang": "ar-EG",
+          "emoji": "🦅",
+          "transcription": "Saad (صَاد)",
+          "translation": "صَقْر = Falcon",
+          "explanation": "Saad (صَاد) makes the deep bold /s/ sound! Example word: صَقْر (Falcon).",
+          "example": "صَقْر",
+          "exampleLang": "ar-EG",
+          "highlightWords": [
+            "صَقْر"
+          ],
+          "exampleTranslation": "🦅 Falcon",
+          "arabicVisual": {
+            "type": "letter_card",
+            "letter": "ص",
+            "name": "Saad (صَاد)",
+            "soundHint": "deep bold /s/",
+            "emoji": "🦅",
+            "word": "صَقْر",
+            "wordMeaning": "Falcon",
+            "accent": "#4338CA"
+          },
+          "tip": "Spot the dots and shape of ص inside صَقْر!"
+        }
+      ],
+      "activity": {
+        "type": "match_pairs",
+        "instruction": "Match each Arabic letter to its picture word!",
+        "title": "Match the Arabic Letters! 🧩",
+        "leftTitle": "Arabic Letter",
+        "rightTitle": "Picture Word",
+        "leftLang": "ar-EG",
+        "rightLang": "ar-EG",
+        "pairCount": 4,
+        "successNoun": "Arabic Letters",
+        "moreButtonLabel": "🔄 Match More Letters",
+        "allPairs": [
+          [
+            "د",
+            "دُبّ 🐻"
+          ],
+          [
+            "ذ",
+            "ذِئْب 🐺"
+          ],
+          [
+            "ر",
+            "رُمَّان 🌺"
+          ],
+          [
+            "ز",
+            "زَرَافَة 🦒"
+          ],
+          [
+            "س",
+            "سَمَكَة 🐟"
+          ],
+          [
+            "ش",
+            "شَمْس ☀️"
+          ],
+          [
+            "ص",
+            "صَقْر 🦅"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "q1_ar_lesson_letters_3",
+      "title": "Lesson 3: Letters ض to ق (Daad to Qaaf)",
+      "icon": "🐘",
+      "lang": "ar-EG",
+      "description": "Learn the next 7 Arabic letters from Daad (ض) to Qaaf (ق) with native pronunciation!",
+      "hint": "Look at twin pairs: ط/ظ and ع/غ — one has a dot on top!",
+      "cards": [
+        {
+          "id": "ar-card-daad",
+          "kind": "vocab",
+          "groupLabel": "Arabic Letter • Daad (ضَاد)",
+          "word": "ض",
+          "wordLang": "ar-EG",
+          "emoji": "🐸",
+          "transcription": "Daad (ضَاد)",
+          "translation": "ضِفْدَع = Frog",
+          "explanation": "Daad (ضَاد) makes the deep bold /d/ sound! Example word: ضِفْدَع (Frog).",
+          "example": "ضِفْدَع",
+          "exampleLang": "ar-EG",
+          "highlightWords": [
+            "ضِفْدَع"
+          ],
+          "exampleTranslation": "🐸 Frog",
+          "arabicVisual": {
+            "type": "letter_card",
+            "letter": "ض",
+            "name": "Daad (ضَاد)",
+            "soundHint": "deep bold /d/",
+            "emoji": "🐸",
+            "word": "ضِفْدَع",
+            "wordMeaning": "Frog",
+            "accent": "#16A34A"
+          },
+          "tip": "Spot the dots and shape of ض inside ضِفْدَع!"
+        },
+        {
+          "id": "ar-card-ttaa",
+          "kind": "vocab",
+          "groupLabel": "Arabic Letter • Ttaa (طَاء)",
+          "word": "ط",
+          "wordLang": "ar-EG",
+          "emoji": "✈️",
+          "transcription": "Ttaa (طَاء)",
+          "translation": "طَائِرَة = Airplane",
+          "explanation": "Ttaa (طَاء) makes the deep bold /t/ sound! Example word: طَائِرَة (Airplane).",
+          "example": "طَائِرَة",
+          "exampleLang": "ar-EG",
+          "highlightWords": [
+            "طَائِرَة"
+          ],
+          "exampleTranslation": "✈️ Airplane",
+          "arabicVisual": {
+            "type": "letter_card",
+            "letter": "ط",
+            "name": "Ttaa (طَاء)",
+            "soundHint": "deep bold /t/",
+            "emoji": "✈️",
+            "word": "طَائِرَة",
+            "wordMeaning": "Airplane",
+            "accent": "#2563EB"
+          },
+          "tip": "Spot the dots and shape of ط inside طَائِرَة!"
+        },
+        {
+          "id": "ar-card-dhaa",
+          "kind": "vocab",
+          "groupLabel": "Arabic Letter • Dhaa (ظَاء)",
+          "word": "ظ",
+          "wordLang": "ar-EG",
+          "emoji": "✉️",
+          "transcription": "Dhaa (ظَاء)",
+          "translation": "ظَرْف = Envelope",
+          "explanation": "Dhaa (ظَاء) makes the deep /th/ as in though sound! Example word: ظَرْف (Envelope).",
+          "example": "ظَرْف",
+          "exampleLang": "ar-EG",
+          "highlightWords": [
+            "ظَرْف"
+          ],
+          "exampleTranslation": "✉️ Envelope",
+          "arabicVisual": {
+            "type": "letter_card",
+            "letter": "ظ",
+            "name": "Dhaa (ظَاء)",
+            "soundHint": "deep /th/ as in though",
+            "emoji": "✉️",
+            "word": "ظَرْف",
+            "wordMeaning": "Envelope",
+            "accent": "#7C3AED"
+          },
+          "tip": "Spot the dots and shape of ظ inside ظَرْف!"
+        },
+        {
+          "id": "ar-card-ayn",
+          "kind": "vocab",
+          "groupLabel": "Arabic Letter • Ayn (عَيْن)",
+          "word": "ع",
+          "wordLang": "ar-EG",
+          "emoji": "👁️",
+          "transcription": "Ayn (عَيْن)",
+          "translation": "عَيْن = Eye",
+          "explanation": "Ayn (عَيْن) makes the deep throat /aa/ sound! Example word: عَيْن (Eye).",
+          "example": "عَيْن",
+          "exampleLang": "ar-EG",
+          "highlightWords": [
+            "عَيْن"
+          ],
+          "exampleTranslation": "👁️ Eye",
+          "arabicVisual": {
+            "type": "letter_card",
+            "letter": "ع",
+            "name": "Ayn (عَيْن)",
+            "soundHint": "deep throat /aa/",
+            "emoji": "👁️",
+            "word": "عَيْن",
+            "wordMeaning": "Eye",
+            "accent": "#0891B2"
+          },
+          "tip": "Spot the dots and shape of ع inside عَيْن!"
+        },
+        {
+          "id": "ar-card-ghayn",
+          "kind": "vocab",
+          "groupLabel": "Arabic Letter • Ghayn (غَيْن)",
+          "word": "غ",
+          "wordLang": "ar-EG",
+          "emoji": "🦌",
+          "transcription": "Ghayn (غَيْن)",
+          "translation": "غَزَال = Gazelle",
+          "explanation": "Ghayn (غَيْن) makes the /gh/ like gargling sound! Example word: غَزَال (Gazelle).",
+          "example": "غَزَال",
+          "exampleLang": "ar-EG",
+          "highlightWords": [
+            "غَزَال"
+          ],
+          "exampleTranslation": "🦌 Gazelle",
+          "arabicVisual": {
+            "type": "letter_card",
+            "letter": "غ",
+            "name": "Ghayn (غَيْن)",
+            "soundHint": "/gh/ like gargling",
+            "emoji": "🦌",
+            "word": "غَزَال",
+            "wordMeaning": "Gazelle",
+            "accent": "#B45309"
+          },
+          "tip": "Spot the dots and shape of غ inside غَزَال!"
+        },
+        {
+          "id": "ar-card-faa",
+          "kind": "vocab",
+          "groupLabel": "Arabic Letter • Faa (فَاء)",
+          "word": "ف",
+          "wordLang": "ar-EG",
+          "emoji": "🐘",
+          "transcription": "Faa (فَاء)",
+          "translation": "فِيل = Elephant",
+          "explanation": "Faa (فَاء) makes the /f/ as in fun sound! Example word: فِيل (Elephant).",
+          "example": "فِيل",
+          "exampleLang": "ar-EG",
+          "highlightWords": [
+            "فِيل"
+          ],
+          "exampleTranslation": "🐘 Elephant",
+          "arabicVisual": {
+            "type": "letter_card",
+            "letter": "ف",
+            "name": "Faa (فَاء)",
+            "soundHint": "/f/ as in fun",
+            "emoji": "🐘",
+            "word": "فِيل",
+            "wordMeaning": "Elephant",
+            "accent": "#64748B"
+          },
+          "tip": "Spot the dots and shape of ف inside فِيل!"
+        },
+        {
+          "id": "ar-card-qaaf",
+          "kind": "vocab",
+          "groupLabel": "Arabic Letter • Qaaf (قَاف)",
+          "word": "ق",
+          "wordLang": "ar-EG",
+          "emoji": "✏️",
+          "transcription": "Qaaf (قَاف)",
+          "translation": "قَلَم = Pen / Pencil",
+          "explanation": "Qaaf (قَاف) makes the deep back /q/ sound! Example word: قَلَم (Pen / Pencil).",
+          "example": "قَلَم",
+          "exampleLang": "ar-EG",
+          "highlightWords": [
+            "قَلَم"
+          ],
+          "exampleTranslation": "✏️ Pen / Pencil",
+          "arabicVisual": {
+            "type": "letter_card",
+            "letter": "ق",
+            "name": "Qaaf (قَاف)",
+            "soundHint": "deep back /q/",
+            "emoji": "✏️",
+            "word": "قَلَم",
+            "wordMeaning": "Pen / Pencil",
+            "accent": "#059669"
+          },
+          "tip": "Spot the dots and shape of ق inside قَلَم!"
+        }
+      ],
+      "activity": {
+        "type": "match_pairs",
+        "instruction": "Match each Arabic letter to its picture word!",
+        "title": "Match the Arabic Letters! 🧩",
+        "leftTitle": "Arabic Letter",
+        "rightTitle": "Picture Word",
+        "leftLang": "ar-EG",
+        "rightLang": "ar-EG",
+        "pairCount": 4,
+        "successNoun": "Arabic Letters",
+        "moreButtonLabel": "🔄 Match More Letters",
+        "allPairs": [
+          [
+            "ض",
+            "ضِفْدَع 🐸"
+          ],
+          [
+            "ط",
+            "طَائِرَة ✈️"
+          ],
+          [
+            "ظ",
+            "ظَرْف ✉️"
+          ],
+          [
+            "ع",
+            "عَيْن 👁️"
+          ],
+          [
+            "غ",
+            "غَزَال 🦌"
+          ],
+          [
+            "ف",
+            "فِيل 🐘"
+          ],
+          [
+            "ق",
+            "قَلَم ✏️"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "q1_ar_lesson_letters_4",
+      "title": "Lesson 4: Letters ك to ي (Kaaf to Yaa)",
+      "icon": "🐝",
+      "lang": "ar-EG",
+      "description": "Finish the alphabet with the last 7 Arabic letters from Kaaf (ك) to Yaa (ي)!",
+      "hint": "ي has 2 dots underneath, while ن has 1 dot on top like a smiley bowl!",
+      "cards": [
+        {
+          "id": "ar-card-kaaf",
+          "kind": "vocab",
+          "groupLabel": "Arabic Letter • Kaaf (كَاف)",
+          "word": "ك",
+          "wordLang": "ar-EG",
+          "emoji": "🐶",
+          "transcription": "Kaaf (كَاف)",
+          "translation": "كَلْب = Dog",
+          "explanation": "Kaaf (كَاف) makes the /k/ as in kite sound! Example word: كَلْب (Dog).",
+          "example": "كَلْب",
+          "exampleLang": "ar-EG",
+          "highlightWords": [
+            "كَلْب"
+          ],
+          "exampleTranslation": "🐶 Dog",
+          "arabicVisual": {
+            "type": "letter_card",
+            "letter": "ك",
+            "name": "Kaaf (كَاف)",
+            "soundHint": "/k/ as in kite",
+            "emoji": "🐶",
+            "word": "كَلْب",
+            "wordMeaning": "Dog",
+            "accent": "#D97706"
+          },
+          "tip": "Spot the dots and shape of ك inside كَلْب!"
+        },
+        {
+          "id": "ar-card-laam",
+          "kind": "vocab",
+          "groupLabel": "Arabic Letter • Laam (لَام)",
+          "word": "ل",
+          "wordLang": "ar-EG",
+          "emoji": "🍋",
+          "transcription": "Laam (لَام)",
+          "translation": "لَيْمُون = Lemon",
+          "explanation": "Laam (لَام) makes the /l/ as in lemon sound! Example word: لَيْمُون (Lemon).",
+          "example": "لَيْمُون",
+          "exampleLang": "ar-EG",
+          "highlightWords": [
+            "لَيْمُون"
+          ],
+          "exampleTranslation": "🍋 Lemon",
+          "arabicVisual": {
+            "type": "letter_card",
+            "letter": "ل",
+            "name": "Laam (لَام)",
+            "soundHint": "/l/ as in lemon",
+            "emoji": "🍋",
+            "word": "لَيْمُون",
+            "wordMeaning": "Lemon",
+            "accent": "#EAB308"
+          },
+          "tip": "Spot the dots and shape of ل inside لَيْمُون!"
+        },
+        {
+          "id": "ar-card-meem",
+          "kind": "vocab",
+          "groupLabel": "Arabic Letter • Meem (مِيم)",
+          "word": "م",
+          "wordLang": "ar-EG",
+          "emoji": "🍌",
+          "transcription": "Meem (مِيم)",
+          "translation": "مَوْز = Banana",
+          "explanation": "Meem (مِيم) makes the /m/ as in moon sound! Example word: مَوْز (Banana).",
+          "example": "مَوْز",
+          "exampleLang": "ar-EG",
+          "highlightWords": [
+            "مَوْز"
+          ],
+          "exampleTranslation": "🍌 Banana",
+          "arabicVisual": {
+            "type": "letter_card",
+            "letter": "م",
+            "name": "Meem (مِيم)",
+            "soundHint": "/m/ as in moon",
+            "emoji": "🍌",
+            "word": "مَوْز",
+            "wordMeaning": "Banana",
+            "accent": "#CA8A04"
+          },
+          "tip": "Spot the dots and shape of م inside مَوْز!"
+        },
+        {
+          "id": "ar-card-noon",
+          "kind": "vocab",
+          "groupLabel": "Arabic Letter • Noon (نُون)",
+          "word": "ن",
+          "wordLang": "ar-EG",
+          "emoji": "🐝",
+          "transcription": "Noon (نُون)",
+          "translation": "نَحْلَة = Bee",
+          "explanation": "Noon (نُون) makes the /n/ as in nest sound! Example word: نَحْلَة (Bee).",
+          "example": "نَحْلَة",
+          "exampleLang": "ar-EG",
+          "highlightWords": [
+            "نَحْلَة"
+          ],
+          "exampleTranslation": "🐝 Bee",
+          "arabicVisual": {
+            "type": "letter_card",
+            "letter": "ن",
+            "name": "Noon (نُون)",
+            "soundHint": "/n/ as in nest",
+            "emoji": "🐝",
+            "word": "نَحْلَة",
+            "wordMeaning": "Bee",
+            "accent": "#F59E0B"
+          },
+          "tip": "Spot the dots and shape of ن inside نَحْلَة!"
+        },
+        {
+          "id": "ar-card-ha_round",
+          "kind": "vocab",
+          "groupLabel": "Arabic Letter • Haa (هَاء)",
+          "word": "هـ",
+          "wordLang": "ar-EG",
+          "emoji": "🐱",
+          "transcription": "Haa (هَاء)",
+          "translation": "هِرَّة = Cat",
+          "explanation": "Haa (هَاء) makes the soft /h/ as in hat sound! Example word: هِرَّة (Cat).",
+          "example": "هِرَّة",
+          "exampleLang": "ar-EG",
+          "highlightWords": [
+            "هِرَّة"
+          ],
+          "exampleTranslation": "🐱 Cat",
+          "arabicVisual": {
+            "type": "letter_card",
+            "letter": "هـ",
+            "name": "Haa (هَاء)",
+            "soundHint": "soft /h/ as in hat",
+            "emoji": "🐱",
+            "word": "هِرَّة",
+            "wordMeaning": "Cat",
+            "accent": "#EC4899"
+          },
+          "tip": "Spot the dots and shape of هـ inside هِرَّة!"
+        },
+        {
+          "id": "ar-card-waaw",
+          "kind": "vocab",
+          "groupLabel": "Arabic Letter • Waaw (وَاو)",
+          "word": "و",
+          "wordLang": "ar-EG",
+          "emoji": "🌹",
+          "transcription": "Waaw (وَاو)",
+          "translation": "وَرْدَة = Flower",
+          "explanation": "Waaw (وَاو) makes the /w/ as in water sound! Example word: وَرْدَة (Flower).",
+          "example": "وَرْدَة",
+          "exampleLang": "ar-EG",
+          "highlightWords": [
+            "وَرْدَة"
+          ],
+          "exampleTranslation": "🌹 Flower",
+          "arabicVisual": {
+            "type": "letter_card",
+            "letter": "و",
+            "name": "Waaw (وَاو)",
+            "soundHint": "/w/ as in water",
+            "emoji": "🌹",
+            "word": "وَرْدَة",
+            "wordMeaning": "Flower",
+            "accent": "#E11D48"
+          },
+          "tip": "Spot the dots and shape of و inside وَرْدَة!"
+        },
+        {
+          "id": "ar-card-yaa",
+          "kind": "vocab",
+          "groupLabel": "Arabic Letter • Yaa (يَاء)",
+          "word": "ي",
+          "wordLang": "ar-EG",
+          "emoji": "✋",
+          "transcription": "Yaa (يَاء)",
+          "translation": "يَد = Hand",
+          "explanation": "Yaa (يَاء) makes the /y/ as in yes sound! Example word: يَد (Hand).",
+          "example": "يَد",
+          "exampleLang": "ar-EG",
+          "highlightWords": [
+            "يَد"
+          ],
+          "exampleTranslation": "✋ Hand",
+          "arabicVisual": {
+            "type": "letter_card",
+            "letter": "ي",
+            "name": "Yaa (يَاء)",
+            "soundHint": "/y/ as in yes",
+            "emoji": "✋",
+            "word": "يَد",
+            "wordMeaning": "Hand",
+            "accent": "#4F46E5"
+          },
+          "tip": "Spot the dots and shape of ي inside يَد!"
+        }
+      ],
+      "activity": {
+        "type": "match_pairs",
+        "instruction": "Match each Arabic letter to its picture word!",
+        "title": "Match the Arabic Letters! 🧩",
+        "leftTitle": "Arabic Letter",
+        "rightTitle": "Picture Word",
+        "leftLang": "ar-EG",
+        "rightLang": "ar-EG",
+        "pairCount": 4,
+        "successNoun": "Arabic Letters",
+        "moreButtonLabel": "🔄 Match More Letters",
+        "allPairs": [
+          [
+            "ك",
+            "كَلْب 🐶"
+          ],
+          [
+            "ل",
+            "لَيْمُون 🍋"
+          ],
+          [
+            "م",
+            "مَوْز 🍌"
+          ],
+          [
+            "ن",
+            "نَحْلَة 🐝"
+          ],
+          [
+            "هـ",
+            "هِرَّة 🐱"
+          ],
+          [
+            "و",
+            "وَرْدَة 🌹"
+          ],
+          [
+            "ي",
+            "يَد ✋"
+          ]
+        ]
+      }
+    }
+  ],
+  "practices": [
+    {
+      "id": "q1_ar_practice_letters",
+      "category": "",
+      "practiceLabel": "Alphabet Practice",
+      "title": "Practice: 🦁 Letter & Picture Safari",
+      "icon": "✏️",
+      "description": "Practice matching all 28 Arabic letters with their sounds and picture words!",
+      "hint": "Tap Listen 🔊 to hear the Arabic letter or word clearly, and watch out for dot positions!",
+      "questionCount": 10
+    }
+  ],
+  "quiz": {
+    "id": "q1_ar_quiz_letters",
+    "title": "Section 1 Quiz: Alphabet Star Challenge",
+    "icon": "🏆",
+    "description": "10 mixed questions testing Arabic letters across the whole alphabet (أ to ي)!",
+    "hint": "Remember letter shapes, dots, and starting picture words!",
+    "questions": [
+      {
+        "id": "q1-ar-let-alif",
+        "category": "letters_1",
+        "instruction": "Which Arabic letter starts this picture word?",
+        "text": "🐇 أَرْنَب (Rabbit)",
+        "speechText": "أَرْنَب",
+        "textLang": "ar-EG",
+        "optionsLang": "ar-EG",
+        "options": [
+          "أ",
+          "ب",
+          "ح",
+          "س"
+        ],
+        "answer": "أ",
+        "hint": "Listen to the first sound of أَرْنَب: /a/ as in apple.",
+        "explanation": "أَرْنَب (Rabbit) starts with Alif (أَلِف) (أ)!",
+        "arabicVisual": {
+          "type": "letter_card",
+          "letter": "؟",
+          "name": "Rabbit",
+          "soundHint": "/a/ as in apple",
+          "emoji": "🐇",
+          "word": "أَرْنَب",
+          "wordMeaning": "Rabbit",
+          "accent": "#059669"
+        }
+      },
+      {
+        "id": "q1-ar-let-baa",
+        "category": "letters_1",
+        "instruction": "Find the picture word that begins with this letter:",
+        "text": "ب",
+        "textLang": "ar-EG",
+        "optionsLang": "ar-EG",
+        "options": [
+          "بَطَّة",
+          "تُفَّاح",
+          "خَرُوف",
+          "شَمْس"
+        ],
+        "answer": "بَطَّة",
+        "hint": "Baa (بَاء) makes the /b/ as in ball sound!",
+        "explanation": "ب (Baa (بَاء)) starts the word بَطَّة (Duck 🦆)!",
+        "arabicVisual": {
+          "type": "letter_card",
+          "letter": "ب",
+          "name": "Baa (بَاء)",
+          "soundHint": "/b/ as in ball",
+          "accent": "#0284C7"
+        }
+      },
+      {
+        "id": "q1-ar-let-taa",
+        "category": "letters_1",
+        "instruction": "Which Arabic letter starts this picture word?",
+        "text": "🍎 تُفَّاح (Apple)",
+        "speechText": "تُفَّاح",
+        "textLang": "ar-EG",
+        "optionsLang": "ar-EG",
+        "options": [
+          "ت",
+          "ث",
+          "د",
+          "ص"
+        ],
+        "answer": "ت",
+        "hint": "Listen to the first sound of تُفَّاح: /t/ as in tiger.",
+        "explanation": "تُفَّاح (Apple) starts with Taa (تَاء) (ت)!",
+        "arabicVisual": {
+          "type": "letter_card",
+          "letter": "؟",
+          "name": "Apple",
+          "soundHint": "/t/ as in tiger",
+          "emoji": "🍎",
+          "word": "تُفَّاح",
+          "wordMeaning": "Apple",
+          "accent": "#DC2626"
+        }
+      },
+      {
+        "id": "q1-ar-let-thaa",
+        "category": "letters_1",
+        "instruction": "Find the picture word that begins with this letter:",
+        "text": "ث",
+        "textLang": "ar-EG",
+        "optionsLang": "ar-EG",
+        "options": [
+          "ثَعْلَب",
+          "جَمَل",
+          "ذِئْب",
+          "ضِفْدَع"
+        ],
+        "answer": "ثَعْلَب",
+        "hint": "Thaa (ثَاء) makes the /th/ as in think sound!",
+        "explanation": "ث (Thaa (ثَاء)) starts the word ثَعْلَب (Fox 🦊)!",
+        "arabicVisual": {
+          "type": "letter_card",
+          "letter": "ث",
+          "name": "Thaa (ثَاء)",
+          "soundHint": "/th/ as in think",
+          "accent": "#EA580C"
+        }
+      },
+      {
+        "id": "q1-ar-let-jeem",
+        "category": "letters_1",
+        "instruction": "Which Arabic letter starts this picture word?",
+        "text": "🐪 جَمَل (Camel)",
+        "speechText": "جَمَل",
+        "textLang": "ar-EG",
+        "optionsLang": "ar-EG",
+        "options": [
+          "ج",
+          "ح",
+          "ر",
+          "ط"
+        ],
+        "answer": "ج",
+        "hint": "Listen to the first sound of جَمَل: /j/ as in jump.",
+        "explanation": "جَمَل (Camel) starts with Jeem (جِيم) (ج)!",
+        "arabicVisual": {
+          "type": "letter_card",
+          "letter": "؟",
+          "name": "Camel",
+          "soundHint": "/j/ as in jump",
+          "emoji": "🐪",
+          "word": "جَمَل",
+          "wordMeaning": "Camel",
+          "accent": "#D97706"
+        }
+      },
+      {
+        "id": "q1-ar-let-haa",
+        "category": "letters_1",
+        "instruction": "Find the picture word that begins with this letter:",
+        "text": "ح",
+        "textLang": "ar-EG",
+        "optionsLang": "ar-EG",
+        "options": [
+          "حِصَان",
+          "خَرُوف",
+          "زَرَافَة",
+          "ظَرْف"
+        ],
+        "answer": "حِصَان",
+        "hint": "Haa (حَاء) makes the breathy /h/ from throat sound!",
+        "explanation": "ح (Haa (حَاء)) starts the word حِصَان (Horse 🐴)!",
+        "arabicVisual": {
+          "type": "letter_card",
+          "letter": "ح",
+          "name": "Haa (حَاء)",
+          "soundHint": "breathy /h/ from throat",
+          "accent": "#7C3AED"
+        }
+      },
+      {
+        "id": "q1-ar-let-khaa",
+        "category": "letters_1",
+        "instruction": "Which Arabic letter starts this picture word?",
+        "text": "🐑 خَرُوف (Sheep)",
+        "speechText": "خَرُوف",
+        "textLang": "ar-EG",
+        "optionsLang": "ar-EG",
+        "options": [
+          "خ",
+          "د",
+          "س",
+          "ع"
+        ],
+        "answer": "خ",
+        "hint": "Listen to the first sound of خَرُوف: /kh/ like gentle snoring.",
+        "explanation": "خَرُوف (Sheep) starts with Khaa (خَاء) (خ)!",
+        "arabicVisual": {
+          "type": "letter_card",
+          "letter": "؟",
+          "name": "Sheep",
+          "soundHint": "/kh/ like gentle snoring",
+          "emoji": "🐑",
+          "word": "خَرُوف",
+          "wordMeaning": "Sheep",
+          "accent": "#0D9488"
+        }
+      },
+      {
+        "id": "q1-ar-let-daal",
+        "category": "letters_2",
+        "instruction": "Find the picture word that begins with this letter:",
+        "text": "د",
+        "textLang": "ar-EG",
+        "optionsLang": "ar-EG",
+        "options": [
+          "دُبّ",
+          "ذِئْب",
+          "شَمْس",
+          "غَزَال"
+        ],
+        "answer": "دُبّ",
+        "hint": "Daal (دَال) makes the /d/ as in door sound!",
+        "explanation": "د (Daal (دَال)) starts the word دُبّ (Bear 🐻)!",
+        "arabicVisual": {
+          "type": "letter_card",
+          "letter": "د",
+          "name": "Daal (دَال)",
+          "soundHint": "/d/ as in door",
+          "accent": "#92400E"
+        }
+      },
+      {
+        "id": "q1-ar-let-dhaal",
+        "category": "letters_2",
+        "instruction": "Which Arabic letter starts this picture word?",
+        "text": "🐺 ذِئْب (Wolf)",
+        "speechText": "ذِئْب",
+        "textLang": "ar-EG",
+        "optionsLang": "ar-EG",
+        "options": [
+          "ذ",
+          "ر",
+          "ص",
+          "ف"
+        ],
+        "answer": "ذ",
+        "hint": "Listen to the first sound of ذِئْب: /th/ as in this.",
+        "explanation": "ذِئْب (Wolf) starts with Dhaal (ذَال) (ذ)!",
+        "arabicVisual": {
+          "type": "letter_card",
+          "letter": "؟",
+          "name": "Wolf",
+          "soundHint": "/th/ as in this",
+          "emoji": "🐺",
+          "word": "ذِئْب",
+          "wordMeaning": "Wolf",
+          "accent": "#475569"
+        }
+      },
+      {
+        "id": "q1-ar-let-raa",
+        "category": "letters_2",
+        "instruction": "Find the picture word that begins with this letter:",
+        "text": "ر",
+        "textLang": "ar-EG",
+        "optionsLang": "ar-EG",
+        "options": [
+          "رُمَّان",
+          "زَرَافَة",
+          "ضِفْدَع",
+          "قَلَم"
+        ],
+        "answer": "رُمَّان",
+        "hint": "Raa (رَاء) makes the rolled /r/ as in run sound!",
+        "explanation": "ر (Raa (رَاء)) starts the word رُمَّان (Pomegranate 🌺)!",
+        "arabicVisual": {
+          "type": "letter_card",
+          "letter": "ر",
+          "name": "Raa (رَاء)",
+          "soundHint": "rolled /r/ as in run",
+          "accent": "#E11D48"
+        }
+      },
+      {
+        "id": "q1-ar-let-zaay",
+        "category": "letters_2",
+        "instruction": "Which Arabic letter starts this picture word?",
+        "text": "🦒 زَرَافَة (Giraffe)",
+        "speechText": "زَرَافَة",
+        "textLang": "ar-EG",
+        "optionsLang": "ar-EG",
+        "options": [
+          "ز",
+          "س",
+          "ط",
+          "ك"
+        ],
+        "answer": "ز",
+        "hint": "Listen to the first sound of زَرَافَة: /z/ like buzzing bee.",
+        "explanation": "زَرَافَة (Giraffe) starts with Zaay (زَاي) (ز)!",
+        "arabicVisual": {
+          "type": "letter_card",
+          "letter": "؟",
+          "name": "Giraffe",
+          "soundHint": "/z/ like buzzing bee",
+          "emoji": "🦒",
+          "word": "زَرَافَة",
+          "wordMeaning": "Giraffe",
+          "accent": "#CA8A04"
+        }
+      },
+      {
+        "id": "q1-ar-let-seen",
+        "category": "letters_2",
+        "instruction": "Find the picture word that begins with this letter:",
+        "text": "س",
+        "textLang": "ar-EG",
+        "optionsLang": "ar-EG",
+        "options": [
+          "سَمَكَة",
+          "شَمْس",
+          "ظَرْف",
+          "لَيْمُون"
+        ],
+        "answer": "سَمَكَة",
+        "hint": "Seen (سِين) makes the /s/ as in sun sound!",
+        "explanation": "س (Seen (سِين)) starts the word سَمَكَة (Fish 🐟)!",
+        "arabicVisual": {
+          "type": "letter_card",
+          "letter": "س",
+          "name": "Seen (سِين)",
+          "soundHint": "/s/ as in sun",
+          "accent": "#0284C7"
+        }
+      },
+      {
+        "id": "q1-ar-let-sheen",
+        "category": "letters_2",
+        "instruction": "Which Arabic letter starts this picture word?",
+        "text": "☀️ شَمْس (Sun)",
+        "speechText": "شَمْس",
+        "textLang": "ar-EG",
+        "optionsLang": "ar-EG",
+        "options": [
+          "ش",
+          "ص",
+          "ع",
+          "م"
+        ],
+        "answer": "ش",
+        "hint": "Listen to the first sound of شَمْس: /sh/ as in shine.",
+        "explanation": "شَمْس (Sun) starts with Sheen (شِين) (ش)!",
+        "arabicVisual": {
+          "type": "letter_card",
+          "letter": "؟",
+          "name": "Sun",
+          "soundHint": "/sh/ as in shine",
+          "emoji": "☀️",
+          "word": "شَمْس",
+          "wordMeaning": "Sun",
+          "accent": "#F59E0B"
+        }
+      },
+      {
+        "id": "q1-ar-let-saad",
+        "category": "letters_2",
+        "instruction": "Find the picture word that begins with this letter:",
+        "text": "ص",
+        "textLang": "ar-EG",
+        "optionsLang": "ar-EG",
+        "options": [
+          "صَقْر",
+          "ضِفْدَع",
+          "غَزَال",
+          "نَحْلَة"
+        ],
+        "answer": "صَقْر",
+        "hint": "Saad (صَاد) makes the deep bold /s/ sound!",
+        "explanation": "ص (Saad (صَاد)) starts the word صَقْر (Falcon 🦅)!",
+        "arabicVisual": {
+          "type": "letter_card",
+          "letter": "ص",
+          "name": "Saad (صَاد)",
+          "soundHint": "deep bold /s/",
+          "accent": "#4338CA"
+        }
+      },
+      {
+        "id": "q1-ar-let-daad",
+        "category": "letters_3",
+        "instruction": "Which Arabic letter starts this picture word?",
+        "text": "🐸 ضِفْدَع (Frog)",
+        "speechText": "ضِفْدَع",
+        "textLang": "ar-EG",
+        "optionsLang": "ar-EG",
+        "options": [
+          "ض",
+          "ط",
+          "ف",
+          "هـ"
+        ],
+        "answer": "ض",
+        "hint": "Listen to the first sound of ضِفْدَع: deep bold /d/.",
+        "explanation": "ضِفْدَع (Frog) starts with Daad (ضَاد) (ض)!",
+        "arabicVisual": {
+          "type": "letter_card",
+          "letter": "؟",
+          "name": "Frog",
+          "soundHint": "deep bold /d/",
+          "emoji": "🐸",
+          "word": "ضِفْدَع",
+          "wordMeaning": "Frog",
+          "accent": "#16A34A"
+        }
+      },
+      {
+        "id": "q1-ar-let-ttaa",
+        "category": "letters_3",
+        "instruction": "Find the picture word that begins with this letter:",
+        "text": "ط",
+        "textLang": "ar-EG",
+        "optionsLang": "ar-EG",
+        "options": [
+          "طَائِرَة",
+          "ظَرْف",
+          "قَلَم",
+          "وَرْدَة"
+        ],
+        "answer": "طَائِرَة",
+        "hint": "Ttaa (طَاء) makes the deep bold /t/ sound!",
+        "explanation": "ط (Ttaa (طَاء)) starts the word طَائِرَة (Airplane ✈️)!",
+        "arabicVisual": {
+          "type": "letter_card",
+          "letter": "ط",
+          "name": "Ttaa (طَاء)",
+          "soundHint": "deep bold /t/",
+          "accent": "#2563EB"
+        }
+      },
+      {
+        "id": "q1-ar-let-dhaa",
+        "category": "letters_3",
+        "instruction": "Which Arabic letter starts this picture word?",
+        "text": "✉️ ظَرْف (Envelope)",
+        "speechText": "ظَرْف",
+        "textLang": "ar-EG",
+        "optionsLang": "ar-EG",
+        "options": [
+          "ظ",
+          "ع",
+          "ك",
+          "ي"
+        ],
+        "answer": "ظ",
+        "hint": "Listen to the first sound of ظَرْف: deep /th/ as in though.",
+        "explanation": "ظَرْف (Envelope) starts with Dhaa (ظَاء) (ظ)!",
+        "arabicVisual": {
+          "type": "letter_card",
+          "letter": "؟",
+          "name": "Envelope",
+          "soundHint": "deep /th/ as in though",
+          "emoji": "✉️",
+          "word": "ظَرْف",
+          "wordMeaning": "Envelope",
+          "accent": "#7C3AED"
+        }
+      },
+      {
+        "id": "q1-ar-let-ayn",
+        "category": "letters_3",
+        "instruction": "Find the picture word that begins with this letter:",
+        "text": "ع",
+        "textLang": "ar-EG",
+        "optionsLang": "ar-EG",
+        "options": [
+          "عَيْن",
+          "غَزَال",
+          "لَيْمُون",
+          "أَرْنَب"
+        ],
+        "answer": "عَيْن",
+        "hint": "Ayn (عَيْن) makes the deep throat /aa/ sound!",
+        "explanation": "ع (Ayn (عَيْن)) starts the word عَيْن (Eye 👁️)!",
+        "arabicVisual": {
+          "type": "letter_card",
+          "letter": "ع",
+          "name": "Ayn (عَيْن)",
+          "soundHint": "deep throat /aa/",
+          "accent": "#0891B2"
+        }
+      },
+      {
+        "id": "q1-ar-let-ghayn",
+        "category": "letters_3",
+        "instruction": "Which Arabic letter starts this picture word?",
+        "text": "🦌 غَزَال (Gazelle)",
+        "speechText": "غَزَال",
+        "textLang": "ar-EG",
+        "optionsLang": "ar-EG",
+        "options": [
+          "غ",
+          "ف",
+          "م",
+          "ب"
+        ],
+        "answer": "غ",
+        "hint": "Listen to the first sound of غَزَال: /gh/ like gargling.",
+        "explanation": "غَزَال (Gazelle) starts with Ghayn (غَيْن) (غ)!",
+        "arabicVisual": {
+          "type": "letter_card",
+          "letter": "؟",
+          "name": "Gazelle",
+          "soundHint": "/gh/ like gargling",
+          "emoji": "🦌",
+          "word": "غَزَال",
+          "wordMeaning": "Gazelle",
+          "accent": "#B45309"
+        }
+      },
+      {
+        "id": "q1-ar-let-faa",
+        "category": "letters_3",
+        "instruction": "Find the picture word that begins with this letter:",
+        "text": "ف",
+        "textLang": "ar-EG",
+        "optionsLang": "ar-EG",
+        "options": [
+          "فِيل",
+          "قَلَم",
+          "نَحْلَة",
+          "تُفَّاح"
+        ],
+        "answer": "فِيل",
+        "hint": "Faa (فَاء) makes the /f/ as in fun sound!",
+        "explanation": "ف (Faa (فَاء)) starts the word فِيل (Elephant 🐘)!",
+        "arabicVisual": {
+          "type": "letter_card",
+          "letter": "ف",
+          "name": "Faa (فَاء)",
+          "soundHint": "/f/ as in fun",
+          "accent": "#64748B"
+        }
+      },
+      {
+        "id": "q1-ar-let-qaaf",
+        "category": "letters_3",
+        "instruction": "Which Arabic letter starts this picture word?",
+        "text": "✏️ قَلَم (Pen / Pencil)",
+        "speechText": "قَلَم",
+        "textLang": "ar-EG",
+        "optionsLang": "ar-EG",
+        "options": [
+          "ق",
+          "ك",
+          "هـ",
+          "ث"
+        ],
+        "answer": "ق",
+        "hint": "Listen to the first sound of قَلَم: deep back /q/.",
+        "explanation": "قَلَم (Pen / Pencil) starts with Qaaf (قَاف) (ق)!",
+        "arabicVisual": {
+          "type": "letter_card",
+          "letter": "؟",
+          "name": "Pen / Pencil",
+          "soundHint": "deep back /q/",
+          "emoji": "✏️",
+          "word": "قَلَم",
+          "wordMeaning": "Pen / Pencil",
+          "accent": "#059669"
+        }
+      },
+      {
+        "id": "q1-ar-let-kaaf",
+        "category": "letters_4",
+        "instruction": "Find the picture word that begins with this letter:",
+        "text": "ك",
+        "textLang": "ar-EG",
+        "optionsLang": "ar-EG",
+        "options": [
+          "كَلْب",
+          "لَيْمُون",
+          "وَرْدَة",
+          "جَمَل"
+        ],
+        "answer": "كَلْب",
+        "hint": "Kaaf (كَاف) makes the /k/ as in kite sound!",
+        "explanation": "ك (Kaaf (كَاف)) starts the word كَلْب (Dog 🐶)!",
+        "arabicVisual": {
+          "type": "letter_card",
+          "letter": "ك",
+          "name": "Kaaf (كَاف)",
+          "soundHint": "/k/ as in kite",
+          "accent": "#D97706"
+        }
+      },
+      {
+        "id": "q1-ar-let-laam",
+        "category": "letters_4",
+        "instruction": "Which Arabic letter starts this picture word?",
+        "text": "🍋 لَيْمُون (Lemon)",
+        "speechText": "لَيْمُون",
+        "textLang": "ar-EG",
+        "optionsLang": "ar-EG",
+        "options": [
+          "ل",
+          "م",
+          "ي",
+          "ح"
+        ],
+        "answer": "ل",
+        "hint": "Listen to the first sound of لَيْمُون: /l/ as in lemon.",
+        "explanation": "لَيْمُون (Lemon) starts with Laam (لَام) (ل)!",
+        "arabicVisual": {
+          "type": "letter_card",
+          "letter": "؟",
+          "name": "Lemon",
+          "soundHint": "/l/ as in lemon",
+          "emoji": "🍋",
+          "word": "لَيْمُون",
+          "wordMeaning": "Lemon",
+          "accent": "#EAB308"
+        }
+      },
+      {
+        "id": "q1-ar-let-meem",
+        "category": "letters_4",
+        "instruction": "Find the picture word that begins with this letter:",
+        "text": "م",
+        "textLang": "ar-EG",
+        "optionsLang": "ar-EG",
+        "options": [
+          "مَوْز",
+          "نَحْلَة",
+          "أَرْنَب",
+          "خَرُوف"
+        ],
+        "answer": "مَوْز",
+        "hint": "Meem (مِيم) makes the /m/ as in moon sound!",
+        "explanation": "م (Meem (مِيم)) starts the word مَوْز (Banana 🍌)!",
+        "arabicVisual": {
+          "type": "letter_card",
+          "letter": "م",
+          "name": "Meem (مِيم)",
+          "soundHint": "/m/ as in moon",
+          "accent": "#CA8A04"
+        }
+      },
+      {
+        "id": "q1-ar-let-noon",
+        "category": "letters_4",
+        "instruction": "Which Arabic letter starts this picture word?",
+        "text": "🐝 نَحْلَة (Bee)",
+        "speechText": "نَحْلَة",
+        "textLang": "ar-EG",
+        "optionsLang": "ar-EG",
+        "options": [
+          "ن",
+          "هـ",
+          "ب",
+          "د"
+        ],
+        "answer": "ن",
+        "hint": "Listen to the first sound of نَحْلَة: /n/ as in nest.",
+        "explanation": "نَحْلَة (Bee) starts with Noon (نُون) (ن)!",
+        "arabicVisual": {
+          "type": "letter_card",
+          "letter": "؟",
+          "name": "Bee",
+          "soundHint": "/n/ as in nest",
+          "emoji": "🐝",
+          "word": "نَحْلَة",
+          "wordMeaning": "Bee",
+          "accent": "#F59E0B"
+        }
+      },
+      {
+        "id": "q1-ar-let-ha_round",
+        "category": "letters_4",
+        "instruction": "Find the picture word that begins with this letter:",
+        "text": "هـ",
+        "textLang": "ar-EG",
+        "optionsLang": "ar-EG",
+        "options": [
+          "هِرَّة",
+          "وَرْدَة",
+          "تُفَّاح",
+          "ذِئْب"
+        ],
+        "answer": "هِرَّة",
+        "hint": "Haa (هَاء) makes the soft /h/ as in hat sound!",
+        "explanation": "هـ (Haa (هَاء)) starts the word هِرَّة (Cat 🐱)!",
+        "arabicVisual": {
+          "type": "letter_card",
+          "letter": "هـ",
+          "name": "Haa (هَاء)",
+          "soundHint": "soft /h/ as in hat",
+          "accent": "#EC4899"
+        }
+      },
+      {
+        "id": "q1-ar-let-waaw",
+        "category": "letters_4",
+        "instruction": "Which Arabic letter starts this picture word?",
+        "text": "🌹 وَرْدَة (Flower)",
+        "speechText": "وَرْدَة",
+        "textLang": "ar-EG",
+        "optionsLang": "ar-EG",
+        "options": [
+          "و",
+          "ي",
+          "ث",
+          "ر"
+        ],
+        "answer": "و",
+        "hint": "Listen to the first sound of وَرْدَة: /w/ as in water.",
+        "explanation": "وَرْدَة (Flower) starts with Waaw (وَاو) (و)!",
+        "arabicVisual": {
+          "type": "letter_card",
+          "letter": "؟",
+          "name": "Flower",
+          "soundHint": "/w/ as in water",
+          "emoji": "🌹",
+          "word": "وَرْدَة",
+          "wordMeaning": "Flower",
+          "accent": "#E11D48"
+        }
+      },
+      {
+        "id": "q1-ar-let-yaa",
+        "category": "letters_4",
+        "instruction": "Find the picture word that begins with this letter:",
+        "text": "ي",
+        "textLang": "ar-EG",
+        "optionsLang": "ar-EG",
+        "options": [
+          "يَد",
+          "أَرْنَب",
+          "جَمَل",
+          "زَرَافَة"
+        ],
+        "answer": "يَد",
+        "hint": "Yaa (يَاء) makes the /y/ as in yes sound!",
+        "explanation": "ي (Yaa (يَاء)) starts the word يَد (Hand ✋)!",
+        "arabicVisual": {
+          "type": "letter_card",
+          "letter": "ي",
+          "name": "Yaa (يَاء)",
+          "soundHint": "/y/ as in yes",
+          "accent": "#4F46E5"
+        }
+      }
+    ]
+  }
+}

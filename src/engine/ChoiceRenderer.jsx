@@ -3,6 +3,7 @@ import { playPop } from '../utils/audio.js';
 import SocialStudiesVisual from '../components/SocialStudiesVisual.jsx';
 import ColorSplashVisual from '../components/ColorSplashVisual.jsx';
 import MeasuringVisual from '../components/MeasuringVisual.jsx';
+import ArabicVisual from '../components/ArabicVisual.jsx';
 
 function escapeRegex(string) {
   return string.replace(/[/\-\\^$*+?.()|[\]{}]/g, '\\$&');
@@ -137,6 +138,13 @@ export default function ChoiceRenderer({
         {question.measuringVisual && (
           <div className="choice-measuring-visual-wrap">
             <MeasuringVisual visual={question.measuringVisual} />
+          </div>
+        )}
+
+        {/* Optional Arabic Visual (Letter cards, Harakat sounds, Shapes, Word blending) */}
+        {question.arabicVisual && (
+          <div className="choice-arabic-visual-wrap">
+            <ArabicVisual visual={question.arabicVisual} />
           </div>
         )}
 

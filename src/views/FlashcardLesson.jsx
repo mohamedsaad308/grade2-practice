@@ -3,6 +3,7 @@ import PracticeHeader from '../components/PracticeHeader.jsx';
 import Mascot from '../components/Mascot.jsx';
 import ConfettiCanvas from '../components/ConfettiCanvas.jsx';
 import ColorSplashVisual from '../components/ColorSplashVisual.jsx';
+import ArabicVisual from '../components/ArabicVisual.jsx';
 import MatchRenderer from '../engine/MatchRenderer.jsx';
 import { playPop, playSuccessSound, playGentleWrongSound } from '../utils/audio.js';
 import {
@@ -442,6 +443,9 @@ export default function FlashcardLesson({
     };
 
     const renderCardVisual = () => {
+      if (card.arabicVisual) {
+        return <ArabicVisual visual={card.arabicVisual} />;
+      }
       if (card.colorVisual) {
         return <ColorSplashVisual visual={card.colorVisual} size={102} />;
       }
@@ -563,7 +567,9 @@ export default function FlashcardLesson({
         <span className="flashcard-category-pill pill-rule">
           {card.groupLabel || (card.kind === 'intro' ? 'Lesson Guide' : 'Grammar Rule')}
         </span>
-        {card.colorVisual ? (
+        {card.arabicVisual ? (
+          <ArabicVisual visual={card.arabicVisual} />
+        ) : card.colorVisual ? (
           <ColorSplashVisual visual={card.colorVisual} size={96} />
         ) : (
           <div className="flashcard-big-emoji flashcard-emoji-wide" aria-hidden="true">

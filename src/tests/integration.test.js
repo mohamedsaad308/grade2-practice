@@ -114,6 +114,11 @@ describe('End-to-End User Flow & Player Lifecycle', () => {
     expect(isSubjectActive(readingSubj)).toBe(true);
     expect(readingSubj.topics.length).toBe(2);
 
+    const arabicSubj = getSubjectByTermAndId('q1', 'arabic');
+    expect(arabicSubj).toBeDefined();
+    expect(isSubjectActive(arabicSubj)).toBe(true);
+    expect(arabicSubj.topics.length).toBe(18);
+
     const q2Math = getSubjectByTermAndId('q2', 'math');
     expect(q2Math).toBeDefined();
     expect(isSubjectActive(q2Math)).toBe(true);

@@ -88,6 +88,14 @@ import {
   selectMeasuringQuizQuestions as selectMathMeasuringQuizQuestions,
   selectPracticeCategoryQuestions as selectMathPracticeCategoryQuestions
 } from '../terms/q2/subjects/math/index.js';
+import arabicLettersData from '../terms/q1/subjects/arabic/content/letters.json';
+import arabicSoundsData from '../terms/q1/subjects/arabic/content/sounds.json';
+import arabicShapesData from '../terms/q1/subjects/arabic/content/shapes.json';
+import arabicWordsData from '../terms/q1/subjects/arabic/content/words.json';
+import {
+  selectArabicPracticeQuestions,
+  selectArabicQuizQuestions
+} from '../terms/q1/subjects/arabic/index.js';
 
 describe('School Term Registry, Routes, Migration & UI Isolation', () => {
   beforeEach(() => {
@@ -680,6 +688,42 @@ describe('School Term Registry, Routes, Migration & UI Isolation', () => {
         q.options.forEach((opt) => assertAudioClipExists(opt));
         if (q.hint) assertAudioClipExists(q.hint);
         if (q.explanation) assertAudioClipExists(q.explanation);
+      });
+
+      // Every Q1 Arabic section (letters, sounds, shapes, words) card, activity, and quiz item (native ar-EG + en-US clips)
+      [arabicLettersData, arabicSoundsData, arabicShapesData, arabicWordsData].forEach((sec) => {
+        (sec.lessons || []).forEach((lesson) => {
+          const lessonLang = lesson.lang || 'ar-EG';
+          (lesson.cards || []).forEach((card) => {
+            const cardLang = card.lang || lessonLang;
+            if (card.word) assertAudioClipExists(card.word, card.wordLang || cardLang);
+            else if (card.frontTitle) assertAudioClipExists(card.frontTitle, card.frontTitleLang || cardLang);
+            if (card.explanation) assertAudioClipExists(card.explanation, 'en-US');
+            if (card.example) assertAudioClipExists(card.example, card.exampleLang || cardLang);
+          });
+          const act = lesson.activity;
+          if (act?.type === 'match_pairs') {
+            (act.allPairs || []).forEach(([left, right]) => {
+              assertAudioClipExists(left, act.leftLang || lessonLang);
+              assertAudioClipExists(right, act.rightLang || 'en-US');
+            });
+          } else if (act?.type === 'tap_choice') {
+            (act.items || []).forEach((it) => {
+              assertAudioClipExists(it.prompt, 'en-US');
+              if (it.targetText) assertAudioClipExists(it.targetText, it.itemLang || act.itemLang || lessonLang);
+              (it.options || []).forEach((opt) => assertAudioClipExists(opt, it.optionsLang || act.optionsLang || 'en-US'));
+              if (it.explanation) assertAudioClipExists(it.explanation, 'en-US');
+            });
+          }
+        });
+        (sec.quiz?.questions || []).forEach((q) => {
+          if (q.instruction) assertAudioClipExists(q.instruction.replace(/[:]+$/, ''), q.instructionLang || 'en-US');
+          if (q.speechText) assertAudioClipExists(q.speechText, q.textLang || 'en-US');
+          if (q.text) assertAudioClipExists(q.text, q.textLang || 'en-US');
+          (q.options || []).forEach((opt) => assertAudioClipExists(opt, q.optionsLang || 'en-US'));
+          if (q.hint) assertAudioClipExists(q.hint, 'en-US');
+          if (q.explanation) assertAudioClipExists(q.explanation, 'en-US');
+        });
       });
 
       // Every Q2 German Week 1 card, mini-activity, and quiz item (native de-DE + en-US clips)
@@ -1510,5 +1554,128 @@ describe('School Term Registry, Routes, Migration & UI Isolation', () => {
     expect(sectionHtml).toContain('Part 5A: Grammar — Subject-Verb Agreement');
     expect(sectionHtml).toContain('Part 5B: Grammar — Nouns &amp; Proper Nouns');
     expect(sectionHtml).toContain('Q2 Practice Questions Final Quiz');
+  });
+
+  it('21. Q1 Arabic validates 4 interactive sections (Letters, Harakat Sounds, Shapes, First Words), section picker UI, flashcards, ArabicVisual cards, and quizzes', () => {
+    const q1Arabic = getSubjectByTermAndId('q1', 'arabic');
+    expect(q1Arabic).toBeDefined();
+    expect(isSubjectActive(q1Arabic)).toBe(true);
+    expect(q1Arabic.sectionPicker).toBe(true);
+    expect(q1Arabic.icon).toBe('🌙');
+    expect(q1Arabic.topics.length).toBe(18);
+
+    expect(arabicLettersData.lessons.length).toBe(4);
+    expect(arabicLettersData.quiz.questions.length).toBe(28);
+    expect(arabicSoundsData.lessons.length).toBe(2);
+    expect(arabicSoundsData.quiz.questions.length).toBe(27);
+    expect(arabicShapesData.lessons.length).toBe(1);
+    expect(arabicShapesData.quiz.questions.length).toBe(14);
+    expect(arabicWordsData.lessons.length).toBe(2);
+    expect(arabicWordsData.quiz.questions.length).toBe(16);
+
+    const clean = (html) => html.replace(/<!-- -->/g, '');
+    const q1Term = getTermById('q1');
+
+    // HomeView for Q1 includes Arabic card
+    const q1HomeHtml = clean(renderToString(
+      React.createElement(HomeView, {
+        player: { name: 'Maya', avatar: 'fox', stars: 0 },
+        activeTermId: 'q1'
+      })
+    ));
+    expect(q1HomeHtml).toContain('Arabic');
+
+    // Initial Q1 Arabic view renders 4 clean Section Picker cards without dumping all 18 activities
+    const pickerHtml = clean(renderToString(
+      React.createElement(SubjectTopicsView, {
+        player: { name: 'Maya', avatar: 'fox', stars: 0 },
+        term: q1Term,
+        subject: q1Arabic
+      })
+    ));
+    expect(pickerHtml).toContain('1. Arabic Letters');
+    expect(pickerHtml).toContain('2. Letter Sounds &amp; Harakat');
+    expect(pickerHtml).toContain('3. Letter Shapes &amp; Positions');
+    expect(pickerHtml).toContain('4. First Words &amp; Blending');
+    expect(pickerHtml).not.toContain('Lesson 1: Letters أ to خ');
+
+    // Opening Section 2 (Sounds & Harakat) shows its lessons, practices, and quiz
+    const soundsSectionHtml = clean(renderToString(
+      React.createElement(SubjectTopicsView, {
+        player: { name: 'Maya', avatar: 'fox', stars: 0 },
+        term: q1Term,
+        subject: q1Arabic,
+        initialSectionKey: 'ar_sec2_sounds'
+      })
+    ));
+    expect(soundsSectionHtml).toContain('All Arabic Sections');
+    expect(soundsSectionHtml).toContain('Short Vowels — Fatha, Kasra &amp; Damma');
+    expect(soundsSectionHtml).toContain('Sukun (ـْ) &amp; Long Vowels');
+    expect(soundsSectionHtml).toContain('Section 2 Quiz: Letter Sounds Master');
+
+    // Validate all questions across all 4 sections + FlashcardLesson & QuestionDispatcher rendering
+    [arabicLettersData, arabicSoundsData, arabicShapesData, arabicWordsData].forEach((sec) => {
+      const seenIds = new Set();
+      sec.quiz.questions.forEach((q) => {
+        expect(seenIds.has(q.id)).toBe(false);
+        seenIds.add(q.id);
+        expect(q.options.length).toBeGreaterThanOrEqual(2);
+        expect(new Set(q.options).size).toBe(q.options.length);
+        expect(q.options).toContain(q.answer);
+      });
+
+      sec.practices.forEach((pr) => {
+        const picked = selectArabicPracticeQuestions(sec.quiz, pr, null, 'q1');
+        expect(picked.length).toBe(10);
+        picked.forEach((q) => {
+          const html = renderToString(
+            React.createElement(QuestionDispatcher, {
+              question: q,
+              onSubmit: () => {},
+              disabled: false,
+              soundEnabled: false
+            })
+          );
+          expect(html.length).toBeGreaterThan(40);
+        });
+      });
+
+      const sampled = selectArabicQuizQuestions(sec.quiz, [], null, 'q1');
+      expect(sampled.length).toBe(10);
+
+      sec.lessons.forEach((lesson) => {
+        const firstCardHtml = clean(renderToString(
+          React.createElement(FlashcardLesson, {
+            player: { name: 'Maya', avatar: 'fox', stars: 0 },
+            termId: 'q1',
+            subject: q1Arabic,
+            topic: {
+              id: lesson.id,
+              title: lesson.title,
+              icon: lesson.icon,
+              lessonData: lesson
+            },
+            settings: { soundEnabled: true, spokenPraiseEnabled: true }
+          })
+        ));
+        expect(firstCardHtml).toContain('Card 1 of');
+      });
+    });
+
+    // Verify ArabicVisual renders cleanly for letter_card, haraka_sound, letter_shapes, and word_blend
+    const harakaQ = arabicSoundsData.quiz.questions.find((q) => q.arabicVisual?.type === 'haraka_sound');
+    const shapeQ = arabicShapesData.quiz.questions.find((q) => q.arabicVisual?.type === 'letter_shapes');
+    const blendQ = arabicWordsData.quiz.questions.find((q) => q.arabicVisual?.type === 'word_blend');
+    [harakaQ, shapeQ, blendQ].forEach((q) => {
+      const html = renderToString(
+        React.createElement(QuestionDispatcher, {
+          question: { ...q, type: 'choice' },
+          onSubmit: () => {},
+          disabled: false,
+          soundEnabled: false
+        })
+      );
+      expect(html).toContain('arabic-visual-card');
+    });
   });
 });

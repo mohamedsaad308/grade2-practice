@@ -6200,6 +6200,273 @@ input, button, textarea, a, [role="button"] {
   border: 2px solid #C7D2FE;
 }
 
+/* ==========================================================================
+   Q1 Arabic Visual Cards (Letters, Harakat Vowels, Shapes & Word Blending)
+   ========================================================================== */
+.choice-arabic-visual-wrap {
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  margin-bottom: 0.75rem;
+}
+
+.arabic-visual-card {
+  width: 100%;
+  max-width: 480px;
+  background: linear-gradient(180deg, #ECFDF5 0%, #FFFFFF 100%);
+  border: 2px solid #A7F3D0;
+  border-radius: 18px;
+  padding: 0.9rem 1rem;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.65rem;
+  box-shadow: 0 4px 12px rgba(5, 150, 105, 0.08);
+}
+
+.arabic-letter-hero-row {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 1.25rem;
+  flex-wrap: wrap;
+}
+
+.arabic-letter-tile {
+  min-width: 84px;
+  height: 84px;
+  padding: 0 0.75rem;
+  border-radius: 20px;
+  background: #FFFFFF;
+  border: 3px solid var(--ar-accent, #059669);
+  color: var(--ar-accent, #047857);
+  font-size: 3rem;
+  font-weight: 900;
+  line-height: 1.1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 5px 0 rgba(5, 150, 105, 0.18);
+}
+
+.arabic-word-preview {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  background: #FFFFFF;
+  border: 2px solid #D1FAE5;
+  border-radius: 16px;
+  padding: 0.5rem 0.9rem;
+  gap: 0.15rem;
+}
+
+.arabic-preview-emoji {
+  font-size: 2rem;
+  line-height: 1.1;
+}
+
+.arabic-preview-word {
+  font-size: 1.65rem;
+  font-weight: 900;
+  color: #064E3B;
+}
+
+.arabic-preview-en {
+  font-size: 0.85rem;
+  font-weight: 700;
+  color: #047857;
+}
+
+.arabic-meta-pills {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 0.45rem;
+}
+
+.arabic-pill {
+  padding: 0.25rem 0.7rem;
+  border-radius: 9999px;
+  font-size: 0.88rem;
+  font-weight: 800;
+}
+
+.arabic-pill-name {
+  background: #D1FAE5;
+  color: #065F46;
+}
+
+.arabic-pill-sound {
+  background: #E0F2FE;
+  color: #0369A1;
+}
+
+.arabic-haraka-top {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 1rem;
+  width: 100%;
+  flex-wrap: wrap;
+}
+
+.arabic-haraka-syllable {
+  min-width: 86px;
+  height: 86px;
+  border-radius: 20px;
+  background: #FFFFFF;
+  border: 3px solid #0284C7;
+  font-size: 3rem;
+  font-weight: 900;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 5px 0 rgba(2, 132, 199, 0.16);
+}
+
+.arabic-haraka-info {
+  flex: 1;
+  min-width: 180px;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 0.35rem;
+  text-align: left;
+}
+
+.arabic-haraka-badge {
+  color: #FFFFFF;
+  padding: 0.25rem 0.75rem;
+  border-radius: 9999px;
+  font-size: 0.9rem;
+  font-weight: 800;
+}
+
+.arabic-haraka-cue {
+  margin: 0;
+  font-size: 0.98rem;
+  font-weight: 800;
+  color: #0F172A;
+}
+
+.arabic-haraka-example {
+  display: flex;
+  align-items: center;
+  gap: 0.4rem;
+  background: #F8FAFC;
+  border: 1px solid #E2E8F0;
+  padding: 0.25rem 0.65rem;
+  border-radius: 10px;
+}
+
+.arabic-inline-word {
+  font-size: 1.45rem;
+  font-weight: 900;
+  color: #0F172A;
+}
+
+.arabic-shapes-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  width: 100%;
+  flex-wrap: wrap;
+  gap: 0.4rem;
+}
+
+.arabic-shapes-note {
+  font-size: 0.85rem;
+  font-weight: 700;
+  color: #047857;
+}
+
+.arabic-shapes-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(60px, 1fr));
+  gap: 0.5rem;
+  width: 100%;
+  direction: rtl;
+}
+
+.arabic-shape-box {
+  background: #FFFFFF;
+  border: 2px solid #CBD5E1;
+  border-radius: 14px;
+  padding: 0.5rem 0.25rem;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.25rem;
+}
+
+.arabic-shape-active {
+  border-color: #059669;
+  background: #ECFDF5;
+  box-shadow: 0 3px 0 rgba(5, 150, 105, 0.2);
+}
+
+.arabic-shape-muted {
+  opacity: 0.65;
+}
+
+.arabic-shape-glyph {
+  font-size: 2rem;
+  font-weight: 900;
+  color: #064E3B;
+  line-height: 1.25;
+}
+
+.arabic-shape-label {
+  font-size: 0.75rem;
+  font-weight: 800;
+  color: #475569;
+  direction: ltr;
+}
+
+.arabic-blend-tiles {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.45rem;
+  flex-wrap: wrap;
+}
+
+.arabic-blend-tile {
+  min-width: 52px;
+  height: 52px;
+  padding: 0 0.55rem;
+  background: #FFFFFF;
+  border: 2px solid #34D399;
+  border-radius: 14px;
+  font-size: 2rem;
+  font-weight: 900;
+  color: #065F46;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.arabic-blend-plus {
+  font-size: 1.25rem;
+  font-weight: 900;
+  color: #059669;
+}
+
+.arabic-blend-result {
+  display: flex;
+  align-items: center;
+  gap: 0.65rem;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+
+.arabic-blend-full-word {
+  font-size: 2.15rem;
+  font-weight: 900;
+  color: #064E3B;
+}
+
+
 
 
 

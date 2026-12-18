@@ -2,6 +2,7 @@ import math from './subjects/math/index.js';
 import english from './subjects/english/index.js';
 import reading from './subjects/reading/index.js';
 import social_studies from './subjects/social_studies/index.js';
+import arabic from './subjects/arabic/index.js';
 import { shuffle, pickRandom, getQuestionSignature } from '../../utils/mathHelpers.js';
 import { getRecentQuestionSignatures } from '../../player/playerStorage.js';
 
@@ -9,7 +10,8 @@ const q1Subjects = [
   math,
   english,
   reading,
-  social_studies
+  social_studies,
+  arabic
 ];
 
 /**
@@ -76,7 +78,7 @@ export default {
   id: 'q1',
   shortName: 'Q1',
   title: 'First Quarter',
-  description: 'Term 1 Math, English, Reading, and Social Studies curriculum.',
+  description: 'Term 1 Math, English, Reading, Social Studies, and Arabic curriculum.',
   subjects: q1Subjects,
   reviewTopic
 };

@@ -1,0 +1,861 @@
+{
+  "weekId": "ar_sec4_words",
+  "weekTitle": "4. First Words & Blending (كلماتي الأولى)",
+  "weekSubtitle": "Put letters, sounds, and shapes together to read real Arabic words!",
+  "sectionIcon": "🌱",
+  "lessons": [
+    {
+      "id": "q1_ar_lesson_blending",
+      "title": "Lesson 1: Sound It Out! Blend 3-Letter Words",
+      "icon": "🧩",
+      "lang": "ar-EG",
+      "description": "Connect letter sounds from right to left to read 3-letter Arabic words!",
+      "hint": "Say each letter sound smoothly from right to left, then put them together fast!",
+      "cards": [
+        {
+          "id": "ar-blend-kataba",
+          "kind": "vocab",
+          "groupLabel": "Word Blending • دَمْج الحُرُوف",
+          "word": "كَتَبَ",
+          "wordLang": "ar-EG",
+          "emoji": "✍️",
+          "transcription": "كَـ + تَـ + ـبَ",
+          "translation": "He wrote",
+          "explanation": "Join the sounds from right to left: كَـ + تَـ + ـبَ = كَتَبَ (He wrote)!",
+          "example": "كَتَبَ",
+          "exampleLang": "ar-EG",
+          "highlightWords": [
+            "كَتَبَ"
+          ],
+          "exampleTranslation": "✍️ He wrote",
+          "arabicVisual": {
+            "type": "word_blend",
+            "letters": [
+              "كَـ",
+              "تَـ",
+              "ـبَ"
+            ],
+            "word": "كَتَبَ",
+            "emoji": "✍️",
+            "meaning": "He wrote"
+          },
+          "tip": "Read slowly tile by tile from right to left, then blend!"
+        },
+        {
+          "id": "ar-blend-qaraa",
+          "kind": "vocab",
+          "groupLabel": "Word Blending • دَمْج الحُرُوف",
+          "word": "قَرَأَ",
+          "wordLang": "ar-EG",
+          "emoji": "📖",
+          "transcription": "قَـ + ـرَ + أَ",
+          "translation": "He read",
+          "explanation": "Join the sounds from right to left: قَـ + ـرَ + أَ = قَرَأَ (He read)!",
+          "example": "قَرَأَ",
+          "exampleLang": "ar-EG",
+          "highlightWords": [
+            "قَرَأَ"
+          ],
+          "exampleTranslation": "📖 He read",
+          "arabicVisual": {
+            "type": "word_blend",
+            "letters": [
+              "قَـ",
+              "ـرَ",
+              "أَ"
+            ],
+            "word": "قَرَأَ",
+            "emoji": "📖",
+            "meaning": "He read"
+          },
+          "tip": "Read slowly tile by tile from right to left, then blend!"
+        },
+        {
+          "id": "ar-blend-jalasa",
+          "kind": "vocab",
+          "groupLabel": "Word Blending • دَمْج الحُرُوف",
+          "word": "جَلَسَ",
+          "wordLang": "ar-EG",
+          "emoji": "🪑",
+          "transcription": "جَـ + ـلَـ + ـسَ",
+          "translation": "He sat",
+          "explanation": "Join the sounds from right to left: جَـ + ـلَـ + ـسَ = جَلَسَ (He sat)!",
+          "example": "جَلَسَ",
+          "exampleLang": "ar-EG",
+          "highlightWords": [
+            "جَلَسَ"
+          ],
+          "exampleTranslation": "🪑 He sat",
+          "arabicVisual": {
+            "type": "word_blend",
+            "letters": [
+              "جَـ",
+              "ـلَـ",
+              "ـسَ"
+            ],
+            "word": "جَلَسَ",
+            "emoji": "🪑",
+            "meaning": "He sat"
+          },
+          "tip": "Read slowly tile by tile from right to left, then blend!"
+        },
+        {
+          "id": "ar-blend-dhahaba",
+          "kind": "vocab",
+          "groupLabel": "Word Blending • دَمْج الحُرُوف",
+          "word": "ذَهَبَ",
+          "wordLang": "ar-EG",
+          "emoji": "🚶",
+          "transcription": "ذَ + هَـ + ـبَ",
+          "translation": "He went",
+          "explanation": "Join the sounds from right to left: ذَ + هَـ + ـبَ = ذَهَبَ (He went)!",
+          "example": "ذَهَبَ",
+          "exampleLang": "ar-EG",
+          "highlightWords": [
+            "ذَهَبَ"
+          ],
+          "exampleTranslation": "🚶 He went",
+          "arabicVisual": {
+            "type": "word_blend",
+            "letters": [
+              "ذَ",
+              "هَـ",
+              "ـبَ"
+            ],
+            "word": "ذَهَبَ",
+            "emoji": "🚶",
+            "meaning": "He went"
+          },
+          "tip": "Read slowly tile by tile from right to left, then blend!"
+        },
+        {
+          "id": "ar-blend-asad",
+          "kind": "vocab",
+          "groupLabel": "Word Blending • دَمْج الحُرُوف",
+          "word": "أَسَد",
+          "wordLang": "ar-EG",
+          "emoji": "🦁",
+          "transcription": "أَ + سَـ + ـد",
+          "translation": "Lion",
+          "explanation": "Join the sounds from right to left: أَ + سَـ + ـد = أَسَد (Lion)!",
+          "example": "أَسَد",
+          "exampleLang": "ar-EG",
+          "highlightWords": [
+            "أَسَد"
+          ],
+          "exampleTranslation": "🦁 Lion",
+          "arabicVisual": {
+            "type": "word_blend",
+            "letters": [
+              "أَ",
+              "سَـ",
+              "ـد"
+            ],
+            "word": "أَسَد",
+            "emoji": "🦁",
+            "meaning": "Lion"
+          },
+          "tip": "Read slowly tile by tile from right to left, then blend!"
+        },
+        {
+          "id": "ar-blend-jamal",
+          "kind": "vocab",
+          "groupLabel": "Word Blending • دَمْج الحُرُوف",
+          "word": "جَمَل",
+          "wordLang": "ar-EG",
+          "emoji": "🐪",
+          "transcription": "جَـ + ـمَـ + ـل",
+          "translation": "Camel",
+          "explanation": "Join the sounds from right to left: جَـ + ـمَـ + ـل = جَمَل (Camel)!",
+          "example": "جَمَل",
+          "exampleLang": "ar-EG",
+          "highlightWords": [
+            "جَمَل"
+          ],
+          "exampleTranslation": "🐪 Camel",
+          "arabicVisual": {
+            "type": "word_blend",
+            "letters": [
+              "جَـ",
+              "ـمَـ",
+              "ـل"
+            ],
+            "word": "جَمَل",
+            "emoji": "🐪",
+            "meaning": "Camel"
+          },
+          "tip": "Read slowly tile by tile from right to left, then blend!"
+        },
+        {
+          "id": "ar-blend-qamar",
+          "kind": "vocab",
+          "groupLabel": "Word Blending • دَمْج الحُرُوف",
+          "word": "قَمَر",
+          "wordLang": "ar-EG",
+          "emoji": "🌙",
+          "transcription": "قَـ + ـمَـ + ـر",
+          "translation": "Moon",
+          "explanation": "Join the sounds from right to left: قَـ + ـمَـ + ـر = قَمَر (Moon)!",
+          "example": "قَمَر",
+          "exampleLang": "ar-EG",
+          "highlightWords": [
+            "قَمَر"
+          ],
+          "exampleTranslation": "🌙 Moon",
+          "arabicVisual": {
+            "type": "word_blend",
+            "letters": [
+              "قَـ",
+              "ـمَـ",
+              "ـر"
+            ],
+            "word": "قَمَر",
+            "emoji": "🌙",
+            "meaning": "Moon"
+          },
+          "tip": "Read slowly tile by tile from right to left, then blend!"
+        },
+        {
+          "id": "ar-blend-bayt",
+          "kind": "vocab",
+          "groupLabel": "Word Blending • دَمْج الحُرُوف",
+          "word": "بَيْت",
+          "wordLang": "ar-EG",
+          "emoji": "🏠",
+          "transcription": "بَـ + ـيْـ + ـت",
+          "translation": "House",
+          "explanation": "Join the sounds from right to left: بَـ + ـيْـ + ـت = بَيْت (House)!",
+          "example": "بَيْت",
+          "exampleLang": "ar-EG",
+          "highlightWords": [
+            "بَيْت"
+          ],
+          "exampleTranslation": "🏠 House",
+          "arabicVisual": {
+            "type": "word_blend",
+            "letters": [
+              "بَـ",
+              "ـيْـ",
+              "ـت"
+            ],
+            "word": "بَيْت",
+            "emoji": "🏠",
+            "meaning": "House"
+          },
+          "tip": "Read slowly tile by tile from right to left, then blend!"
+        }
+      ],
+      "activity": {
+        "type": "match_pairs",
+        "instruction": "Match each Arabic word to its English meaning!",
+        "title": "Match Blended Words! 🌱",
+        "leftTitle": "Arabic Word",
+        "rightTitle": "Meaning",
+        "leftLang": "ar-EG",
+        "rightLang": "en-US",
+        "pairCount": 4,
+        "successNoun": "Arabic Words",
+        "moreButtonLabel": "🔄 Match 4 More Words",
+        "allPairs": [
+          [
+            "كَتَبَ",
+            "✍️ He wrote"
+          ],
+          [
+            "قَرَأَ",
+            "📖 He read"
+          ],
+          [
+            "جَلَسَ",
+            "🪑 He sat"
+          ],
+          [
+            "ذَهَبَ",
+            "🚶 He went"
+          ],
+          [
+            "أَسَد",
+            "🦁 Lion"
+          ],
+          [
+            "جَمَل",
+            "🐪 Camel"
+          ],
+          [
+            "قَمَر",
+            "🌙 Moon"
+          ],
+          [
+            "بَيْت",
+            "🏠 House"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "q1_ar_lesson_everyday",
+      "title": "Lesson 2: Everyday Arabic Picture Words",
+      "icon": "🏫",
+      "lang": "ar-EG",
+      "description": "Learn fun Grade 2 words for school, family, nature, and colors!",
+      "hint": "Tap Listen 🔊 on each card to hear natural Arabic pronunciation!",
+      "cards": [
+        {
+          "id": "ar-voc-qalam",
+          "kind": "vocab",
+          "groupLabel": "Everyday Arabic • كَلِمَات يَوْمِيَّة",
+          "word": "قَلَم",
+          "wordLang": "ar-EG",
+          "emoji": "✏️",
+          "translation": "Pen / Pencil",
+          "explanation": "قَلَم means \"Pen / Pencil\" in English!",
+          "example": "قَلَم",
+          "exampleLang": "ar-EG",
+          "highlightWords": [
+            "قَلَم"
+          ],
+          "exampleTranslation": "✏️ Pen / Pencil"
+        },
+        {
+          "id": "ar-voc-kitaab",
+          "kind": "vocab",
+          "groupLabel": "Everyday Arabic • كَلِمَات يَوْمِيَّة",
+          "word": "كِتَاب",
+          "wordLang": "ar-EG",
+          "emoji": "📖",
+          "translation": "Book",
+          "explanation": "كِتَاب means \"Book\" in English!",
+          "example": "كِتَاب",
+          "exampleLang": "ar-EG",
+          "highlightWords": [
+            "كِتَاب"
+          ],
+          "exampleTranslation": "📖 Book"
+        },
+        {
+          "id": "ar-voc-madrasa",
+          "kind": "vocab",
+          "groupLabel": "Everyday Arabic • كَلِمَات يَوْمِيَّة",
+          "word": "مَدْرَسَة",
+          "wordLang": "ar-EG",
+          "emoji": "🏫",
+          "translation": "School",
+          "explanation": "مَدْرَسَة means \"School\" in English!",
+          "example": "مَدْرَسَة",
+          "exampleLang": "ar-EG",
+          "highlightWords": [
+            "مَدْرَسَة"
+          ],
+          "exampleTranslation": "🏫 School"
+        },
+        {
+          "id": "ar-voc-umm",
+          "kind": "vocab",
+          "groupLabel": "Everyday Arabic • كَلِمَات يَوْمِيَّة",
+          "word": "أُمّ",
+          "wordLang": "ar-EG",
+          "emoji": "👩",
+          "translation": "Mom",
+          "explanation": "أُمّ means \"Mom\" in English!",
+          "example": "أُمّ",
+          "exampleLang": "ar-EG",
+          "highlightWords": [
+            "أُمّ"
+          ],
+          "exampleTranslation": "👩 Mom"
+        },
+        {
+          "id": "ar-voc-ab",
+          "kind": "vocab",
+          "groupLabel": "Everyday Arabic • كَلِمَات يَوْمِيَّة",
+          "word": "أَب",
+          "wordLang": "ar-EG",
+          "emoji": "👨",
+          "translation": "Dad",
+          "explanation": "أَب means \"Dad\" in English!",
+          "example": "أَب",
+          "exampleLang": "ar-EG",
+          "highlightWords": [
+            "أَب"
+          ],
+          "exampleTranslation": "👨 Dad"
+        },
+        {
+          "id": "ar-voc-shams",
+          "kind": "vocab",
+          "groupLabel": "Everyday Arabic • كَلِمَات يَوْمِيَّة",
+          "word": "شَمْس",
+          "wordLang": "ar-EG",
+          "emoji": "☀️",
+          "translation": "Sun",
+          "explanation": "شَمْس means \"Sun\" in English!",
+          "example": "شَمْس",
+          "exampleLang": "ar-EG",
+          "highlightWords": [
+            "شَمْس"
+          ],
+          "exampleTranslation": "☀️ Sun"
+        },
+        {
+          "id": "ar-voc-ahmar",
+          "kind": "vocab",
+          "groupLabel": "Everyday Arabic • كَلِمَات يَوْمِيَّة",
+          "word": "أَحْمَر",
+          "wordLang": "ar-EG",
+          "emoji": "🔴",
+          "translation": "Red",
+          "explanation": "أَحْمَر means \"Red\" in English!",
+          "example": "أَحْمَر",
+          "exampleLang": "ar-EG",
+          "highlightWords": [
+            "أَحْمَر"
+          ],
+          "exampleTranslation": "🔴 Red"
+        },
+        {
+          "id": "ar-voc-azraq",
+          "kind": "vocab",
+          "groupLabel": "Everyday Arabic • كَلِمَات يَوْمِيَّة",
+          "word": "أَزْرَق",
+          "wordLang": "ar-EG",
+          "emoji": "🔵",
+          "translation": "Blue",
+          "explanation": "أَزْرَق means \"Blue\" in English!",
+          "example": "أَزْرَق",
+          "exampleLang": "ar-EG",
+          "highlightWords": [
+            "أَزْرَق"
+          ],
+          "exampleTranslation": "🔵 Blue"
+        }
+      ],
+      "activity": {
+        "type": "match_pairs",
+        "instruction": "Match each everyday Arabic word to its picture meaning!",
+        "title": "Picture Vocabulary Match! 🎨",
+        "leftTitle": "Arabic Word",
+        "rightTitle": "English Picture",
+        "leftLang": "ar-EG",
+        "rightLang": "en-US",
+        "pairCount": 4,
+        "successNoun": "Vocabulary Words",
+        "moreButtonLabel": "🔄 Match 4 More Words",
+        "allPairs": [
+          [
+            "قَلَم",
+            "✏️ Pen / Pencil"
+          ],
+          [
+            "كِتَاب",
+            "📖 Book"
+          ],
+          [
+            "مَدْرَسَة",
+            "🏫 School"
+          ],
+          [
+            "أُمّ",
+            "👩 Mom"
+          ],
+          [
+            "أَب",
+            "👨 Dad"
+          ],
+          [
+            "شَمْس",
+            "☀️ Sun"
+          ],
+          [
+            "أَحْمَر",
+            "🔴 Red"
+          ],
+          [
+            "أَزْرَق",
+            "🔵 Blue"
+          ]
+        ]
+      }
+    }
+  ],
+  "practices": [
+    {
+      "id": "q1_ar_practice_words",
+      "category": "",
+      "practiceLabel": "Reading & Blending Practice",
+      "title": "Practice: 🌱 Blend & Read Arabic Words",
+      "icon": "🌱",
+      "description": "Practice blending 3-letter words and matching everyday Arabic words to their meanings!",
+      "hint": "Read each letter tile from right to left and listen to the word!",
+      "questionCount": 10
+    }
+  ],
+  "quiz": {
+    "id": "q1_ar_quiz_words",
+    "title": "Section 4 Quiz: Arabic Word Superstar",
+    "icon": "🏆",
+    "description": "10 mixed questions testing word blending and everyday Arabic vocabulary!",
+    "hint": "Connect the sounds smoothly and check the picture clue!",
+    "questions": [
+      {
+        "id": "q1-ar-wrd-kataba",
+        "category": "blending",
+        "instruction": "Blend the Arabic letters from right to left to find the word:",
+        "text": "كَـ + تَـ + ـبَ = ?",
+        "speechText": "كَتَبَ",
+        "textLang": "ar-EG",
+        "optionsLang": "ar-EG",
+        "options": [
+          "كَتَبَ",
+          "قَرَأَ",
+          "ذَهَبَ",
+          "جَمَل"
+        ],
+        "answer": "كَتَبَ",
+        "hint": "First letter sound is كَـ, meaning \"He wrote\" (✍️).",
+        "explanation": "كَـ + تَـ + ـبَ blends together into كَتَبَ (He wrote)!",
+        "arabicVisual": {
+          "type": "word_blend",
+          "letters": [
+            "كَـ",
+            "تَـ",
+            "ـبَ"
+          ],
+          "emoji": "✍️",
+          "meaning": "He wrote"
+        }
+      },
+      {
+        "id": "q1-ar-wrd-qaraa",
+        "category": "blending",
+        "instruction": "Blend the Arabic letters from right to left to find the word:",
+        "text": "قَـ + ـرَ + أَ = ?",
+        "speechText": "قَرَأَ",
+        "textLang": "ar-EG",
+        "optionsLang": "ar-EG",
+        "options": [
+          "قَرَأَ",
+          "جَلَسَ",
+          "أَسَد",
+          "قَمَر"
+        ],
+        "answer": "قَرَأَ",
+        "hint": "First letter sound is قَـ, meaning \"He read\" (📖).",
+        "explanation": "قَـ + ـرَ + أَ blends together into قَرَأَ (He read)!",
+        "arabicVisual": {
+          "type": "word_blend",
+          "letters": [
+            "قَـ",
+            "ـرَ",
+            "أَ"
+          ],
+          "emoji": "📖",
+          "meaning": "He read"
+        }
+      },
+      {
+        "id": "q1-ar-wrd-jalasa",
+        "category": "blending",
+        "instruction": "Blend the Arabic letters from right to left to find the word:",
+        "text": "جَـ + ـلَـ + ـسَ = ?",
+        "speechText": "جَلَسَ",
+        "textLang": "ar-EG",
+        "optionsLang": "ar-EG",
+        "options": [
+          "جَلَسَ",
+          "ذَهَبَ",
+          "جَمَل",
+          "بَيْت"
+        ],
+        "answer": "جَلَسَ",
+        "hint": "First letter sound is جَـ, meaning \"He sat\" (🪑).",
+        "explanation": "جَـ + ـلَـ + ـسَ blends together into جَلَسَ (He sat)!",
+        "arabicVisual": {
+          "type": "word_blend",
+          "letters": [
+            "جَـ",
+            "ـلَـ",
+            "ـسَ"
+          ],
+          "emoji": "🪑",
+          "meaning": "He sat"
+        }
+      },
+      {
+        "id": "q1-ar-wrd-dhahaba",
+        "category": "blending",
+        "instruction": "Blend the Arabic letters from right to left to find the word:",
+        "text": "ذَ + هَـ + ـبَ = ?",
+        "speechText": "ذَهَبَ",
+        "textLang": "ar-EG",
+        "optionsLang": "ar-EG",
+        "options": [
+          "ذَهَبَ",
+          "أَسَد",
+          "قَمَر",
+          "كَتَبَ"
+        ],
+        "answer": "ذَهَبَ",
+        "hint": "First letter sound is ذَ, meaning \"He went\" (🚶).",
+        "explanation": "ذَ + هَـ + ـبَ blends together into ذَهَبَ (He went)!",
+        "arabicVisual": {
+          "type": "word_blend",
+          "letters": [
+            "ذَ",
+            "هَـ",
+            "ـبَ"
+          ],
+          "emoji": "🚶",
+          "meaning": "He went"
+        }
+      },
+      {
+        "id": "q1-ar-wrd-asad",
+        "category": "blending",
+        "instruction": "Blend the Arabic letters from right to left to find the word:",
+        "text": "أَ + سَـ + ـد = ?",
+        "speechText": "أَسَد",
+        "textLang": "ar-EG",
+        "optionsLang": "ar-EG",
+        "options": [
+          "أَسَد",
+          "جَمَل",
+          "بَيْت",
+          "قَرَأَ"
+        ],
+        "answer": "أَسَد",
+        "hint": "First letter sound is أَ, meaning \"Lion\" (🦁).",
+        "explanation": "أَ + سَـ + ـد blends together into أَسَد (Lion)!",
+        "arabicVisual": {
+          "type": "word_blend",
+          "letters": [
+            "أَ",
+            "سَـ",
+            "ـد"
+          ],
+          "emoji": "🦁",
+          "meaning": "Lion"
+        }
+      },
+      {
+        "id": "q1-ar-wrd-jamal",
+        "category": "blending",
+        "instruction": "Blend the Arabic letters from right to left to find the word:",
+        "text": "جَـ + ـمَـ + ـل = ?",
+        "speechText": "جَمَل",
+        "textLang": "ar-EG",
+        "optionsLang": "ar-EG",
+        "options": [
+          "جَمَل",
+          "قَمَر",
+          "كَتَبَ",
+          "جَلَسَ"
+        ],
+        "answer": "جَمَل",
+        "hint": "First letter sound is جَـ, meaning \"Camel\" (🐪).",
+        "explanation": "جَـ + ـمَـ + ـل blends together into جَمَل (Camel)!",
+        "arabicVisual": {
+          "type": "word_blend",
+          "letters": [
+            "جَـ",
+            "ـمَـ",
+            "ـل"
+          ],
+          "emoji": "🐪",
+          "meaning": "Camel"
+        }
+      },
+      {
+        "id": "q1-ar-wrd-qamar",
+        "category": "blending",
+        "instruction": "Blend the Arabic letters from right to left to find the word:",
+        "text": "قَـ + ـمَـ + ـر = ?",
+        "speechText": "قَمَر",
+        "textLang": "ar-EG",
+        "optionsLang": "ar-EG",
+        "options": [
+          "قَمَر",
+          "بَيْت",
+          "قَرَأَ",
+          "ذَهَبَ"
+        ],
+        "answer": "قَمَر",
+        "hint": "First letter sound is قَـ, meaning \"Moon\" (🌙).",
+        "explanation": "قَـ + ـمَـ + ـر blends together into قَمَر (Moon)!",
+        "arabicVisual": {
+          "type": "word_blend",
+          "letters": [
+            "قَـ",
+            "ـمَـ",
+            "ـر"
+          ],
+          "emoji": "🌙",
+          "meaning": "Moon"
+        }
+      },
+      {
+        "id": "q1-ar-wrd-bayt",
+        "category": "blending",
+        "instruction": "Blend the Arabic letters from right to left to find the word:",
+        "text": "بَـ + ـيْـ + ـت = ?",
+        "speechText": "بَيْت",
+        "textLang": "ar-EG",
+        "optionsLang": "ar-EG",
+        "options": [
+          "بَيْت",
+          "كَتَبَ",
+          "جَلَسَ",
+          "أَسَد"
+        ],
+        "answer": "بَيْت",
+        "hint": "First letter sound is بَـ, meaning \"House\" (🏠).",
+        "explanation": "بَـ + ـيْـ + ـت blends together into بَيْت (House)!",
+        "arabicVisual": {
+          "type": "word_blend",
+          "letters": [
+            "بَـ",
+            "ـيْـ",
+            "ـت"
+          ],
+          "emoji": "🏠",
+          "meaning": "House"
+        }
+      },
+      {
+        "id": "q1-ar-voc-qalam",
+        "category": "vocabulary",
+        "instruction": "Listen and choose the English meaning for the Arabic word:",
+        "text": "قَلَم",
+        "textLang": "ar-EG",
+        "optionsLang": "en-US",
+        "options": [
+          "✏️ Pen / Pencil",
+          "🏫 School",
+          "👨 Dad",
+          "🔴 Red"
+        ],
+        "answer": "✏️ Pen / Pencil",
+        "hint": "Look closely at the letters of قَلَم!",
+        "explanation": "قَلَم means Pen / Pencil (✏️)!"
+      },
+      {
+        "id": "q1-ar-voc-kitaab",
+        "category": "vocabulary",
+        "instruction": "Listen and choose the English meaning for the Arabic word:",
+        "text": "كِتَاب",
+        "textLang": "ar-EG",
+        "optionsLang": "en-US",
+        "options": [
+          "📖 Book",
+          "👩 Mom",
+          "☀️ Sun",
+          "🔵 Blue"
+        ],
+        "answer": "📖 Book",
+        "hint": "Look closely at the letters of كِتَاب!",
+        "explanation": "كِتَاب means Book (📖)!"
+      },
+      {
+        "id": "q1-ar-voc-madrasa",
+        "category": "vocabulary",
+        "instruction": "Listen and choose the English meaning for the Arabic word:",
+        "text": "مَدْرَسَة",
+        "textLang": "ar-EG",
+        "optionsLang": "en-US",
+        "options": [
+          "🏫 School",
+          "👨 Dad",
+          "🔴 Red",
+          "✏️ Pen / Pencil"
+        ],
+        "answer": "🏫 School",
+        "hint": "Look closely at the letters of مَدْرَسَة!",
+        "explanation": "مَدْرَسَة means School (🏫)!"
+      },
+      {
+        "id": "q1-ar-voc-umm",
+        "category": "vocabulary",
+        "instruction": "Listen and choose the English meaning for the Arabic word:",
+        "text": "أُمّ",
+        "textLang": "ar-EG",
+        "optionsLang": "en-US",
+        "options": [
+          "👩 Mom",
+          "☀️ Sun",
+          "🔵 Blue",
+          "📖 Book"
+        ],
+        "answer": "👩 Mom",
+        "hint": "Look closely at the letters of أُمّ!",
+        "explanation": "أُمّ means Mom (👩)!"
+      },
+      {
+        "id": "q1-ar-voc-ab",
+        "category": "vocabulary",
+        "instruction": "Listen and choose the English meaning for the Arabic word:",
+        "text": "أَب",
+        "textLang": "ar-EG",
+        "optionsLang": "en-US",
+        "options": [
+          "👨 Dad",
+          "🔴 Red",
+          "✏️ Pen / Pencil",
+          "🏫 School"
+        ],
+        "answer": "👨 Dad",
+        "hint": "Look closely at the letters of أَب!",
+        "explanation": "أَب means Dad (👨)!"
+      },
+      {
+        "id": "q1-ar-voc-shams",
+        "category": "vocabulary",
+        "instruction": "Listen and choose the English meaning for the Arabic word:",
+        "text": "شَمْس",
+        "textLang": "ar-EG",
+        "optionsLang": "en-US",
+        "options": [
+          "☀️ Sun",
+          "🔵 Blue",
+          "📖 Book",
+          "👩 Mom"
+        ],
+        "answer": "☀️ Sun",
+        "hint": "Look closely at the letters of شَمْس!",
+        "explanation": "شَمْس means Sun (☀️)!"
+      },
+      {
+        "id": "q1-ar-voc-ahmar",
+        "category": "vocabulary",
+        "instruction": "Listen and choose the English meaning for the Arabic word:",
+        "text": "أَحْمَر",
+        "textLang": "ar-EG",
+        "optionsLang": "en-US",
+        "options": [
+          "🔴 Red",
+          "✏️ Pen / Pencil",
+          "🏫 School",
+          "👨 Dad"
+        ],
+        "answer": "🔴 Red",
+        "hint": "Look closely at the letters of أَحْمَر!",
+        "explanation": "أَحْمَر means Red (🔴)!"
+      },
+      {
+        "id": "q1-ar-voc-azraq",
+        "category": "vocabulary",
+        "instruction": "Listen and choose the English meaning for the Arabic word:",
+        "text": "أَزْرَق",
+        "textLang": "ar-EG",
+        "optionsLang": "en-US",
+        "options": [
+          "🔵 Blue",
+          "📖 Book",
+          "👩 Mom",
+          "☀️ Sun"
+        ],
+        "answer": "🔵 Blue",
+        "hint": "Look closely at the letters of أَزْرَق!",
+        "explanation": "أَزْرَق means Blue (🔵)!"
+      }
+    ]
+  }
+}

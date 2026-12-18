@@ -47,6 +47,10 @@ DE_VOICE = "de-DE-AmalaNeural"
 DE_RATE = "-15%"
 DE_PITCH = "+0Hz"
 
+AR_VOICE = "ar-EG-SalmaNeural"
+AR_RATE = "-15%"
+AR_PITCH = "+0Hz"
+
 CONCURRENCY = 8
 MAX_RETRIES = 3
 
@@ -64,6 +68,8 @@ EMOJI_RE = re.compile(
 def normalize_lang(lang: str) -> str:
     if lang and str(lang).lower().startswith("de"):
         return "de"
+    if lang and str(lang).lower().startswith("ar"):
+        return "ar"
     return "en"
 
 
@@ -93,7 +99,12 @@ def add_text(bucket: dict, raw_text: str, lang: str = "en-US"):
         return
 
     lang_key = normalize_lang(lang)
-    manifest_key = f"de:{cleaned}" if lang_key == "de" else cleaned
+    if lang_key == "de":
+        manifest_key = f"de:{cleaned}"
+    elif lang_key == "ar":
+        manifest_key = f"ar:{cleaned}"
+    else:
+        manifest_key = cleaned
 
     if manifest_key not in bucket:
         sha1 = hashlib.sha1(manifest_key.encode("utf-8")).hexdigest()
@@ -112,8 +123,14 @@ def split_sentences(text: str):
 
 
 def collect_q2_content(bucket: dict):
-    q2_pattern = str(ROOT_DIR / "src" / "terms" / "q2" / "subjects" / "*" / "content" / "*.json")
-    for path_str in sorted(glob.glob(q2_pattern)):
+    patterns = [
+        str(ROOT_DIR / "src" / "terms" / "q2" / "subjects" / "*" / "content" / "*.json"),
+        str(ROOT_DIR / "src" / "terms" / "q1" / "subjects" / "arabic" / "content" / "*.json"),
+    ]
+    all_paths = []
+    for pat in patterns:
+        all_paths.extend(sorted(glob.glob(pat)))
+    for path_str in all_paths:
         with open(path_str, "r", encoding="utf-8") as f:
             data = json.load(f)
 
@@ -453,7 +470,7 @@ def collect_all_texts() -> dict:
 
 def get_voice_config_matches() -> dict:
     if not VOICE_META_PATH.exists():
-        return {"en": False, "de": False}
+        return {"en": False, "de": False, "ar": False}
     try:
         saved = json.loads(VOICE_META_PATH.read_text(encoding="utf-8"))
         en_ok = (
@@ -466,9 +483,15 @@ def get_voice_config_matches() -> dict:
             and saved.get("de_rate") == DE_RATE
             and saved.get("de_pitch") == DE_PITCH
         )
-        return {"en": en_ok, "de": de_ok}
+        ar_ok = (
+            saved.get("ar_voice") == AR_VOICE
+            and saved.get("ar_rate") == AR_RATE
+            and saved.get("ar_pitch") == AR_PITCH
+        )
+        # First run after adding Arabic shouldn't re-generate en/de; only ar needs check
+        return {"en": en_ok, "de": de_ok, "ar": ar_ok if "ar_voice" in saved else True}
     except Exception:
-        return {"en": False, "de": False}
+        return {"en": False, "de": False, "ar": False}
 
 
 async def generate_one(sem, edge_tts_mod, entry: dict, out_path: Path, force_item: bool, counters: dict):
@@ -478,9 +501,12 @@ async def generate_one(sem, edge_tts_mod, entry: dict, out_path: Path, force_ite
 
     text = entry["text"]
     lang_key = entry["lang"]
-    voice = DE_VOICE if lang_key == "de" else VOICE
-    rate = DE_RATE if lang_key == "de" else RATE
-    pitch = DE_PITCH if lang_key == "de" else PITCH
+    if lang_key == "de":
+        voice, rate, pitch = DE_VOICE, DE_RATE, DE_PITCH
+    elif lang_key == "ar":
+        voice, rate, pitch = AR_VOICE, AR_RATE, AR_PITCH
+    else:
+        voice, rate, pitch = VOICE, RATE, PITCH
 
     tmp_path = out_path.with_suffix(".mp3.tmp")
     async with sem:
@@ -512,14 +538,16 @@ async def run_generation(bucket: dict, dry_run: bool, force: bool):
     force_by_lang = {
         "en": force or not voice_matches["en"],
         "de": force or not voice_matches["de"],
+        "ar": force or not voice_matches.get("ar", True),
     }
 
-    if not force_by_lang["en"] and not force_by_lang["de"]:
-        print(f"Voice configs unchanged ({VOICE} / {DE_VOICE}). Existing MP3 files will be skipped.")
+    if not force_by_lang["en"] and not force_by_lang["de"] and not force_by_lang["ar"]:
+        print(f"Voice configs unchanged ({VOICE} / {DE_VOICE} / {AR_VOICE}). Existing MP3 files will be skipped.")
     else:
         print(
             f"Voice config status -> en={'regen' if force_by_lang['en'] else 'skip existing'} ({VOICE}), "
-            f"de={'regen' if force_by_lang['de'] else 'skip existing'} ({DE_VOICE})."
+            f"de={'regen' if force_by_lang['de'] else 'skip existing'} ({DE_VOICE}), "
+            f"ar={'regen' if force_by_lang['ar'] else 'skip existing'} ({AR_VOICE})."
         )
 
     AUDIO_DIR.mkdir(parents=True, exist_ok=True)
@@ -602,6 +630,9 @@ async def run_generation(bucket: dict, dry_run: bool, force: bool):
                     "de_voice": DE_VOICE,
                     "de_rate": DE_RATE,
                     "de_pitch": DE_PITCH,
+                    "ar_voice": AR_VOICE,
+                    "ar_rate": AR_RATE,
+                    "ar_pitch": AR_PITCH,
                 },
                 indent=2,
             ),
@@ -610,13 +641,15 @@ async def run_generation(bucket: dict, dry_run: bool, force: bool):
 
     size_mb = total_bytes / (1024 * 1024)
     de_clips = sum(1 for k in clean_manifest if k.startswith("de:"))
+    ar_clips = sum(1 for k in clean_manifest if k.startswith("ar:"))
     print("\n=== Audio Generation Summary ===")
     print(f"EN Voice  : {VOICE} (rate={RATE}, pitch={PITCH})")
     print(f"DE Voice  : {DE_VOICE} (rate={DE_RATE}, pitch={DE_PITCH})")
+    print(f"AR Voice  : {AR_VOICE} (rate={AR_RATE}, pitch={AR_PITCH})")
     print(f"Generated : {counters['generated']}")
     print(f"Skipped   : {counters['skipped']}")
     print(f"Failed    : {counters['failed']}")
-    print(f"Manifest  : {len(clean_manifest)} clips (de={de_clips}) -> {MANIFEST_PATH.relative_to(ROOT_DIR)}")
+    print(f"Manifest  : {len(clean_manifest)} clips (de={de_clips}, ar={ar_clips}) -> {MANIFEST_PATH.relative_to(ROOT_DIR)}")
     print(f"Disk Size : {size_mb:.2f} MB")
 
     if counters["errors"]:

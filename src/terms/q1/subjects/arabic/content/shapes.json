@@ -1,0 +1,527 @@
+{
+  "weekId": "ar_sec3_shapes",
+  "weekTitle": "3. Letter Shapes & Positions (الأشكال)",
+  "weekSubtitle": "See how letters transform at the Beginning, Middle, and End of words — plus the 6 One-Hand letters!",
+  "sectionIcon": "🧩",
+  "lessons": [
+    {
+      "id": "q1_ar_lesson_shapes",
+      "title": "Lesson: Beginning, Middle & End Letter Shapes",
+      "icon": "🧩",
+      "lang": "ar-EG",
+      "description": "Learn how Arabic letters connect in a word and spot the 6 special One-Hand letters (أ د ذ ر ز و)!",
+      "hint": "Arabic flows Right to Left: the Beginning is on the RIGHT, and the End is on the LEFT!",
+      "cards": [
+        {
+          "id": "ar-shp-guide",
+          "kind": "intro",
+          "groupLabel": "How Letters Hold Hands 🤝",
+          "frontTitle": "Beginning, Middle & End Shapes",
+          "emoji": "🧩🤝",
+          "frontHint": "Arabic letters change shape so they can hold hands in a word!",
+          "backTitle": "Friendly Connectors",
+          "explanation": "Most Arabic letters hold hands on BOTH sides! At the Start (بـ) they hold to the left; in the Middle (ـبـ) they hold both sides; at the End (ـب) they hold the right and close their curve!",
+          "example": "بَيْت  •  حَبْل  •  كَلْب",
+          "exampleLang": "ar-EG",
+          "exampleTranslation": "Bayt (Start بـ) • Habl (Middle ـبـ) • Kalb (End ـب)",
+          "arabicVisual": {
+            "type": "letter_shapes",
+            "letterName": "Baa (ب)",
+            "activePosition": "all",
+            "forms": {
+              "start": "بـ",
+              "middle": "ـبـ",
+              "end": "ـب",
+              "isolated": "ب"
+            },
+            "ruleNote": "Holds hands on both sides!"
+          },
+          "tip": "Remember: Arabic writes from RIGHT to LEFT!"
+        },
+        {
+          "id": "ar-shp-onehand",
+          "kind": "intro",
+          "groupLabel": "Special Rule • 6 One-Hand Letters ✋",
+          "frontTitle": "The 6 Friendly \"One-Hand\" Letters",
+          "emoji": "أ د ذ ر ز و",
+          "frontHint": "أ  د  ذ  ر  ز  و — They connect to the RIGHT, NEVER to the left!",
+          "backTitle": "6 Non-Left Connectors",
+          "explanation": "Six letters — أ، د، ذ، ر، ز، و — hold hands ONLY with the letter BEFORE them (on the right). The letter AFTER them starts fresh with a tiny space!",
+          "example": "أَرْنَب  •  وَرْدَة",
+          "exampleLang": "ar-EG",
+          "exampleTranslation": "Notice how أ، ر، و never connect to the next letter!",
+          "tip": "Memorize the 6 special letters: أ د ذ ر ز و!"
+        },
+        {
+          "id": "ar-shp-jeem",
+          "kind": "vocab",
+          "groupLabel": "Shape Explorer • Jeem (ج)",
+          "word": "جَمَل  •  شَجَرَة  •  ثَلْج",
+          "wordLang": "ar-EG",
+          "emoji": "🐪🌳❄️",
+          "transcription": "Start جـ • Middle ـجـ • End ـج",
+          "translation": "Camel • Tree • Snow",
+          "explanation": "When Jeem (ج) starts or sits in the middle, it drops its big tail to hold hands; at the end, it brings its tail back!",
+          "example": "شَجَرَة",
+          "exampleLang": "ar-EG",
+          "highlightWords": [
+            "شَجَرَة"
+          ],
+          "exampleTranslation": "In شَجَرَة (Tree), ج sits right in the middle (ـجـ)!",
+          "arabicVisual": {
+            "type": "letter_shapes",
+            "letterName": "Jeem (ج)",
+            "activePosition": "middle",
+            "forms": {
+              "start": "جـ",
+              "middle": "ـجـ",
+              "end": "ـج",
+              "isolated": "ج"
+            },
+            "ruleNote": "Tail tucks in at Start & Middle!"
+          }
+        },
+        {
+          "id": "ar-shp-seen",
+          "kind": "vocab",
+          "groupLabel": "Shape Explorer • Seen (س)",
+          "word": "سَمَكَة  •  عَسَل  •  شَمْس",
+          "wordLang": "ar-EG",
+          "emoji": "🐟🍯☀️",
+          "transcription": "Start سـ • Middle ـسـ • End ـس",
+          "translation": "Fish • Honey • Sun",
+          "explanation": "Seen (س) keeps its 3 little teeth! At the start or middle it stretches flat; at the end it finishes with a deep bowl.",
+          "example": "عَسَل",
+          "exampleLang": "ar-EG",
+          "highlightWords": [
+            "عَسَل"
+          ],
+          "exampleTranslation": "In عَسَل (Honey), س sits in the middle (ـسـ)!",
+          "arabicVisual": {
+            "type": "letter_shapes",
+            "letterName": "Seen (س)",
+            "activePosition": "all",
+            "forms": {
+              "start": "سـ",
+              "middle": "ـسـ",
+              "end": "ـس",
+              "isolated": "س"
+            },
+            "ruleNote": "3 teeth stay visible in all positions!"
+          }
+        },
+        {
+          "id": "ar-shp-ayn",
+          "kind": "vocab",
+          "groupLabel": "Shape Explorer • Ayn (ع)",
+          "word": "عَيْن  •  سَعِيد  •  رَبِيع",
+          "wordLang": "ar-EG",
+          "emoji": "👁️😄🌸",
+          "transcription": "Start عـ • Middle ـعـ • End ـع",
+          "translation": "Eye • Happy • Spring",
+          "explanation": "Ayn (ع) closes its loop like a little triangle in the middle (ـعـ) and end (ـع), and keeps an open hook at the start (عـ)!",
+          "example": "سَعِيد",
+          "exampleLang": "ar-EG",
+          "highlightWords": [
+            "سَعِيد"
+          ],
+          "exampleTranslation": "In سَعِيد (Happy), ع sits in the middle (ـعـ)!",
+          "arabicVisual": {
+            "type": "letter_shapes",
+            "letterName": "Ayn (ع)",
+            "activePosition": "middle",
+            "forms": {
+              "start": "عـ",
+              "middle": "ـعـ",
+              "end": "ـع",
+              "isolated": "ع"
+            },
+            "ruleNote": "Turns into a neat loop in the middle!"
+          }
+        },
+        {
+          "id": "ar-shp-kaaf",
+          "kind": "vocab",
+          "groupLabel": "Shape Explorer • Kaaf (ك)",
+          "word": "كَلْب  •  سَمَكَة  •  مَلِك",
+          "wordLang": "ar-EG",
+          "emoji": "🐶🐟👑",
+          "transcription": "Start كـ • Middle ـكـ • End ـك",
+          "translation": "Dog • Fish • King",
+          "explanation": "Kaaf (ك) has a sleek angled top at the start (كـ) and middle (ـكـ), and sits tall with its little mark inside at the end (ـك)!",
+          "example": "مَلِك",
+          "exampleLang": "ar-EG",
+          "highlightWords": [
+            "مَلِك"
+          ],
+          "exampleTranslation": "In مَلِك (King), ك sits at the end (ـك)!",
+          "arabicVisual": {
+            "type": "letter_shapes",
+            "letterName": "Kaaf (ك)",
+            "activePosition": "end",
+            "forms": {
+              "start": "كـ",
+              "middle": "ـكـ",
+              "end": "ـك",
+              "isolated": "ك"
+            },
+            "ruleNote": "Changes look between Start/Middle and End!"
+          }
+        },
+        {
+          "id": "ar-shp-haa",
+          "kind": "vocab",
+          "groupLabel": "Shape Explorer • Haa (هـ)",
+          "word": "هِرَّة  •  زَهْرَة  •  وَجْه",
+          "wordLang": "ar-EG",
+          "emoji": "🐱🌼😊",
+          "transcription": "Start هـ • Middle ـهـ • End ـه",
+          "translation": "Cat • Flower • Face",
+          "explanation": "Haa (هـ) looks like a cute bow or butterfly in the middle (ـهـ) and a little flag/drop at the end (ـه)!",
+          "example": "زَهْرَة",
+          "exampleLang": "ar-EG",
+          "highlightWords": [
+            "زَهْرَة"
+          ],
+          "exampleTranslation": "In زَهْرَة (Flower), هـ sits in the middle (ـهـ)!",
+          "arabicVisual": {
+            "type": "letter_shapes",
+            "letterName": "Haa (هـ)",
+            "activePosition": "start",
+            "forms": {
+              "start": "هـ",
+              "middle": "ـهـ",
+              "end": "ـه",
+              "isolated": "ه"
+            },
+            "ruleNote": "Look at its 4 fun shapes!"
+          }
+        }
+      ],
+      "activity": {
+        "type": "tap_choice",
+        "instruction": "Look at the word and spot where the letter sits or if it is a One-Hand letter!",
+        "title": "Shape & Position Detective! 🧩",
+        "itemLang": "ar-EG",
+        "optionsLang": "en-US",
+        "items": [
+          {
+            "id": "ar-mini-shp-1",
+            "prompt": "Where is the letter ب in:",
+            "targetText": "بَيْت",
+            "options": [
+              "Beginning (Right side)",
+              "Middle",
+              "End (Left side)"
+            ],
+            "answer": "Beginning (Right side)",
+            "explanation": "In بَيْت (House), بـ starts the word on the right side!"
+          },
+          {
+            "id": "ar-mini-shp-2",
+            "prompt": "Where is the letter ب in:",
+            "targetText": "حَبْل",
+            "options": [
+              "Middle",
+              "Beginning (Right side)",
+              "End (Left side)"
+            ],
+            "answer": "Middle",
+            "explanation": "In حَبْل (Rope), ـبـ holds hands in the middle!"
+          },
+          {
+            "id": "ar-mini-shp-3",
+            "prompt": "Where is the letter س in:",
+            "targetText": "شَمْس",
+            "options": [
+              "End (Left side)",
+              "Beginning (Right side)",
+              "Middle"
+            ],
+            "answer": "End (Left side)",
+            "explanation": "In شَمْس (Sun), ـس finishes the word at the end!"
+          },
+          {
+            "id": "ar-mini-shp-4",
+            "prompt": "Which letter in this word is one of the 6 One-Hand letters (never connects left)?",
+            "targetText": "وَرْدَة",
+            "options": [
+              "و (Waaw) and ر (Raa) and د (Daal)",
+              "ت (Taa)",
+              "س (Seen)"
+            ],
+            "answer": "و (Waaw) and ر (Raa) and د (Daal)",
+            "explanation": "و، ر، د are all part of أ د ذ ر ز و — notice none of them connect to the left!"
+          }
+        ]
+      }
+    }
+  ],
+  "practices": [
+    {
+      "id": "q1_ar_practice_shapes",
+      "category": "",
+      "practiceLabel": "Shapes Practice",
+      "title": "Practice: 🧩 Letter Positions & One-Hand Letters",
+      "icon": "🧩",
+      "description": "Practice spotting Beginning, Middle, and End shapes and the 6 non-left-connecting letters!",
+      "hint": "Remember: Right = Beginning, Center = Middle, Left = End! And أ د ذ ر ز و never connect left!",
+      "questionCount": 10
+    }
+  ],
+  "quiz": {
+    "id": "q1_ar_quiz_shapes",
+    "title": "Section 3 Quiz: Letter Shapes Champion",
+    "icon": "🏆",
+    "description": "10 mixed questions testing letter shapes, word positions, and One-Hand connector rules!",
+    "hint": "Check the arms sticking out of the letter: left arm = Start, both arms = Middle, right arm = End!",
+    "questions": [
+      {
+        "id": "q1-ar-shp-01",
+        "category": "positions",
+        "instruction": "Where is the letter ب in this word?",
+        "text": "بَيْت",
+        "textLang": "ar-EG",
+        "options": [
+          "Beginning (Start)",
+          "Middle",
+          "End",
+          "Standing Alone"
+        ],
+        "answer": "Beginning (Start)",
+        "hint": "Look on the RIGHT side — Arabic begins on the right!",
+        "explanation": "بـ is on the right side, so it is at the Beginning of بَيْت!",
+        "arabicVisual": {
+          "type": "letter_shapes",
+          "letterName": "Baa in بَيْت",
+          "activePosition": "start",
+          "forms": {
+            "start": "بـ",
+            "middle": "ـبـ",
+            "end": "ـب",
+            "isolated": "ب"
+          }
+        }
+      },
+      {
+        "id": "q1-ar-shp-02",
+        "category": "positions",
+        "instruction": "Where is the letter ب in this word?",
+        "text": "حَبْل",
+        "textLang": "ar-EG",
+        "options": [
+          "Middle",
+          "Beginning (Start)",
+          "End",
+          "Standing Alone"
+        ],
+        "answer": "Middle",
+        "hint": "Look between حـ and ـل!",
+        "explanation": "ـبـ holds hands on both sides in the Middle of حَبْل!",
+        "arabicVisual": {
+          "type": "letter_shapes",
+          "letterName": "Baa in حَبْل",
+          "activePosition": "middle",
+          "forms": {
+            "start": "بـ",
+            "middle": "ـبـ",
+            "end": "ـب",
+            "isolated": "ب"
+          }
+        }
+      },
+      {
+        "id": "q1-ar-shp-03",
+        "category": "positions",
+        "instruction": "Where is the letter ب in this word?",
+        "text": "كَلْب",
+        "textLang": "ar-EG",
+        "options": [
+          "End",
+          "Beginning (Start)",
+          "Middle",
+          "Standing Alone"
+        ],
+        "answer": "End",
+        "hint": "Look on the LEFT side where the word finishes!",
+        "explanation": "ـب closes the word at the End of كَلْب!",
+        "arabicVisual": {
+          "type": "letter_shapes",
+          "letterName": "Baa in كَلْب",
+          "activePosition": "end",
+          "forms": {
+            "start": "بـ",
+            "middle": "ـبـ",
+            "end": "ـب",
+            "isolated": "ب"
+          }
+        }
+      },
+      {
+        "id": "q1-ar-shp-04",
+        "category": "positions",
+        "instruction": "Where is the letter ج in this word?",
+        "text": "جَمَل",
+        "textLang": "ar-EG",
+        "options": [
+          "Beginning (Start)",
+          "Middle",
+          "End"
+        ],
+        "answer": "Beginning (Start)",
+        "hint": "It starts the word on the right!",
+        "explanation": "جـ is at the Beginning of جَمَل (Camel)!"
+      },
+      {
+        "id": "q1-ar-shp-05",
+        "category": "positions",
+        "instruction": "Where is the letter ج in this word?",
+        "text": "شَجَرَة",
+        "textLang": "ar-EG",
+        "options": [
+          "Middle",
+          "Beginning (Start)",
+          "End"
+        ],
+        "answer": "Middle",
+        "hint": "Between شـ and ـر!",
+        "explanation": "ـجـ is in the Middle of شَجَرَة (Tree)!"
+      },
+      {
+        "id": "q1-ar-shp-06",
+        "category": "positions",
+        "instruction": "Where is the letter ج in this word?",
+        "text": "ثَلْج",
+        "textLang": "ar-EG",
+        "options": [
+          "End",
+          "Beginning (Start)",
+          "Middle"
+        ],
+        "answer": "End",
+        "hint": "Notice it brings its big tail back at the left end!",
+        "explanation": "ـج is at the End of ثَلْج (Snow)!"
+      },
+      {
+        "id": "q1-ar-shp-07",
+        "category": "positions",
+        "instruction": "Where is the letter ع in this word?",
+        "text": "سَعِيد",
+        "textLang": "ar-EG",
+        "options": [
+          "Middle",
+          "Beginning (Start)",
+          "End"
+        ],
+        "answer": "Middle",
+        "hint": "Spot the small closed loop in the center!",
+        "explanation": "ـعـ is in the Middle of سَعِيد (Happy)!"
+      },
+      {
+        "id": "q1-ar-shp-08",
+        "category": "positions",
+        "instruction": "Where is the letter ك in this word?",
+        "text": "مَلِك",
+        "textLang": "ar-EG",
+        "options": [
+          "End",
+          "Beginning (Start)",
+          "Middle"
+        ],
+        "answer": "End",
+        "hint": "Notice the tall final Kaaf shape at the left!",
+        "explanation": "ـك is at the End of مَلِك (King)!"
+      },
+      {
+        "id": "q1-ar-shp-09",
+        "category": "one_hand",
+        "instruction": "One-Hand Letters Rule (أ د ذ ر ز و):",
+        "text": "Which set contains ONLY One-Hand letters (never connect to the left)?",
+        "optionsLang": "ar-EG",
+        "options": [
+          "أ  د  ذ  ر  ز  و",
+          "ب  ت  ث  ج  ح  خ",
+          "س  ش  ص  ض  ط  ظ",
+          "ف  ق  ك  ل  م  ن"
+        ],
+        "answer": "أ  د  ذ  ر  ز  و",
+        "hint": "Think of the 6 special letters that leave a tiny gap after them!",
+        "explanation": "أ د ذ ر ز و never connect to the letter that comes after them on the left!"
+      },
+      {
+        "id": "q1-ar-shp-10",
+        "category": "one_hand",
+        "instruction": "One-Hand Letters Rule (أ د ذ ر ز و):",
+        "text": "Which letter in \"أَسَد\" does NOT connect to the letter after it?",
+        "options": [
+          "أ (Alif)",
+          "س (Seen)",
+          "Both س and د connect left"
+        ],
+        "answer": "أ (Alif)",
+        "hint": "Look at the first letter on the right — it stands apart from س!",
+        "explanation": "أ is a One-Hand letter, so it never connects to س on its left!"
+      },
+      {
+        "id": "q1-ar-shp-11",
+        "category": "one_hand",
+        "instruction": "One-Hand Letters Rule (أ د ذ ر ز و):",
+        "text": "Which word has ALL One-Hand letters standing separately?",
+        "optionsLang": "ar-EG",
+        "options": [
+          "وَرْد",
+          "قَلَم",
+          "بَيْت",
+          "شَمْس"
+        ],
+        "answer": "وَرْد",
+        "hint": "Look for a word where none of the letters touch!",
+        "explanation": "In وَرْد (Roses), و، ر، د are all One-Hand letters!"
+      },
+      {
+        "id": "q1-ar-shp-12",
+        "category": "one_hand",
+        "instruction": "In the word \"رُمَّان\", why does ر NOT connect to م?",
+        "text": "Why is there a small space after ر in رُمَّان?",
+        "options": [
+          "Because ر is a One-Hand letter!",
+          "Because م cannot connect to anything",
+          "Because Arabic reads from left to right"
+        ],
+        "answer": "Because ر is a One-Hand letter!",
+        "hint": "Remember the 6 letters: أ د ذ ر ز و!",
+        "explanation": "ر only holds hands on its right side, never to the left!"
+      },
+      {
+        "id": "q1-ar-shp-13",
+        "category": "positions",
+        "instruction": "Which direction is Arabic read and written?",
+        "text": "Arabic starts from which side of the page?",
+        "options": [
+          "Right to Left",
+          "Left to Right",
+          "Bottom to Top"
+        ],
+        "answer": "Right to Left",
+        "hint": "When you look at بَيْت, ب is on the ___ side!",
+        "explanation": "Arabic is always read and written from Right to Left!"
+      },
+      {
+        "id": "q1-ar-shp-14",
+        "category": "one_hand",
+        "instruction": "Spot the One-Hand letter!",
+        "text": "Which of these letters connects on BOTH sides (NOT a One-Hand letter)?",
+        "optionsLang": "ar-EG",
+        "options": [
+          "م",
+          "د",
+          "ر",
+          "و"
+        ],
+        "answer": "م",
+        "hint": "د، ر، و are all One-Hand letters; one holds hands on both sides!",
+        "explanation": "م (Meem) connects on both sides (مـ، ـمـ، ـم)!"
+      }
+    ]
+  }
+}
